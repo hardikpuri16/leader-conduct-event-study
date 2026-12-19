@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001109357-22-000106",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "37e79cbbfb700a14097be5aa5770289a1aba54f3f0691b59e492870f64aadfa0",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO retires due to health reasons (spinal and hip issues needing treatment), which counts as ILLNESS, and he leaves in the same announcement."
+ },
+ "called_utc": "2026-12-18T16:12:47+00:00"
+}

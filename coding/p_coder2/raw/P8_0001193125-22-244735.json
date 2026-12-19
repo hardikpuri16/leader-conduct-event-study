@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-22-244735",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "d0af1ebdf6e2a1b0ad74b2b3a7d10d5c59a3307ca5a5db742111cc867309fae2",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CFO takes a temporary leave of absence for a medical condition with no diagnosis disclosed, and he is not leaving the role."
+ },
+ "called_utc": "2026-12-18T16:16:10+00:00"
+}

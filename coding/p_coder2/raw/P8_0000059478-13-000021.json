@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000059478-13-000021",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "52211e20e1b2471567cc83075e3e3132729512305691b757c63cb907670c4541",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "A named cardiovascular condition (dilated aorta) needs scheduled surgery and a temporary medical leave, with an acting CEO covering, so I coded it as ILLNESS."
+ },
+ "called_utc": "2026-12-18T16:14:07+00:00"
+}

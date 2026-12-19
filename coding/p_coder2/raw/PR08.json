@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR08",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "4a2f43d673d5f1957934e50d93dd40755c3c25bb73732d5b0f1ac7cedb2e233e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The headlines report the CEO has cancer, which is a named serious diagnosis, and they don't say he is leaving."
+ },
+ "called_utc": "2026-12-18T16:13:58+00:00"
+}

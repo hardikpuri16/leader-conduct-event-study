@@ -1,0 +1,470 @@
+packet_id,field,coder1,coder2_run1,coder2_run2,coder2_comment,coder1_comment,final,reason,text
+P002,severity,3,2,2,"Claim that he posed as a photographer to lure a woman is an allegation of improper conduct, not clearly harassment or a crime; the board's internal probe preceded the resignation. Sources are partly anonymous (""source""), but the board probe is reported openly.",Posing as a photographer to lure a woman coded HARASS; probe reported via an unnamed source.,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: [LEADER] Steps Down at [COMPANY]
+Headline: [COMPANY] CEO resigns in latest top level change at [COMPANY] owner
+Headline: CEO of luxury brands [COMPANY] and [COMPANY] resigns amid claim he posed as photographer to lure woman
+Headline: [COMPANY] Had Opened Probe Into CEO [LEADER] Prior to His Resignation
+Headline: [COMPANY] board had opened probe into CEO [LEADER] before he resigned
+Headline: [COMPANY] CEO resigns amid internal investigation: source"
+P002,credibility,anonymous,named,named,"Claim that he posed as a photographer to lure a woman is an allegation of improper conduct, not clearly harassment or a crime; the board's internal probe preceded the resignation. Sources are partly anonymous (""source""), but the board probe is reported openly.",Posing as a photographer to lure a woman coded HARASS; probe reported via an unnamed source.,anonymous,A1: only unattributed reports / unnamed accuser (claim; probe via 'source'),"Headline: [LEADER] Steps Down at [COMPANY]
+Headline: [COMPANY] CEO resigns in latest top level change at [COMPANY] owner
+Headline: CEO of luxury brands [COMPANY] and [COMPANY] resigns amid claim he posed as photographer to lure woman
+Headline: [COMPANY] Had Opened Probe Into CEO [LEADER] Prior to His Resignation
+Headline: [COMPANY] board had opened probe into CEO [LEADER] before he resigned
+Headline: [COMPANY] CEO resigns amid internal investigation: source"
+P003,conduct_type_2,NONE,VIRAL,VIRAL,Leader's own public words calling a relationship a mistake; no policy breach or firm response reported.,Non-romantic association with [PERSON] coded AFFAIR as a private relationship made public.,NONE,"A3: the leader's own words about the same relationship, not a viral incident","Headline: [LEADER] Calls Relationship With [PERSON] 'a Mistake', Says Divorce From [PERSON] is 'Sad Milestone'
+Headline: [LEADER]: My [PERSON] relationship was a huge mistake
+Headline: [LEADER] says [PERSON] relationship was 'a huge mistake'
+Headline: [LEADER] says relationship with [PERSON] was 'huge mistake'
+Headline: What Was the Real Relationship Between [PERSON] and [LEADER]?
+Headline: What Was Real Relationship Between [PERSON] and [LEADER]?"
+P004,credibility,anonymous,named,named,"Allegation by a flight attendant (likely civil, e.g. lawsuit); the leader denies it, no firm response is shown. Severity 3 is inferred from the accuser's allegation, and the packet does not mention a lawsuit explicitly.","Accuser unnamed in packet; leader denied personally, no firm response shown.",anonymous,A1: only unattributed reports / unnamed accuser; the leader's denial is not documentation,"Headline: [LEADER] denies he sexually harassed flight attendant on private jet
+Headline: [LEADER] ""Challenge To This Liar"" After Sex Harassment Allegation
+Headline: [LEADER] denies sexually harassing flight attendant on private jet
+Headline: [LEADER] denies he sexually harassed flight attendant on private jet
+Headline: Reveal tattoo, scars on my body: [LEADER] challenges sexual abuse accuser
+Headline: [LEADER] denies exposing himself and sexually harassing [COMPANY] flight attendant"
+P006,severity,1,2,2,"Spending over $1M on office redecoration is treated as misuse of company assets; ""Report:"" source is not named, and no firm response is shown.","Office spending reported but no rule breach stated, and ouster not explicitly tied to it.",1,"A5: nothing formal reported (spending reported, no rule breach stated)","Headline: Report: [COMPANY] CEO Spent Over $1M to Redecorate Office
+Headline: Former [COMPANY] boss ousted in bitter bank battle"
+P012,credibility,documented,named,named,Firm itself stated the reason (consensual relationship with employee); CEO fired with severance terms per filing.,,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] CEO steps down after relationship with employee
+Headline: [COMPANY] CEO [LEADER] Fired After Engaging in Relationship With Employee: Company
+Headline: [COMPANY] CEO pushed out after relationship with employee
+Headline: [COMPANY] fires CEO over relationship with employee
+Headline: [COMPANY] fires CEO [LEADER] over relationship with employee
+Headline: [COMPANY] CEO leaves company over consensual relationship with employee; new CEO named
+Company filing excerpt: [LEADER], which provides that he will be eligible for the severance benefits contemplated by the Company’s benefit plans upon a termination of employment. [LEADER] has agreed to a release of claims in favor of the Company, to cooperate with the Company following his termination and to various restrictive covenants, including nonsolicitation of employees and non-interference with business partners for two years post-termination and perpetual confidentiality and nondisparagement"
+P013,credibility,anonymous,named,anonymous,"The leader denies the drug use. The firm's own response is not shown. Severity is 1 because no formal rule breach or charge is reported. Illegal drug use could imply a criminal allegation, but none is stated.",Illegal drug use alleged in press only with no formal action; leader denied personally.,anonymous,A1: only unattributed reports / unnamed accuser; the leader's denial is not documentation,"Headline: [LEADER] Has Used Illegal Drugs, Worrying Leaders at [COMPANY] and [COMPANY]
+Headline: [LEADER] 'unhinged' behaviour raised concerns about drug use among [COMPANY] executives: [OTHER COMPANY]
+Headline: [LEADER] denies using illegal drugs after report about colleagues' concerns"
+P015,credibility,documented,named,named,"Conduct is never described, only ""personal conduct""; filing says it did not involve company associates and was unrelated to financial performance.",,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] says CEO [LEADER] has resigned
+Headline: [COMPANY] ousts long-time CEO after investigation over personal conduct
+Headline: [COMPANY] Chairman and CEO resigns following investigation into personal conduct
+Headline: [COMPANY] ousts CEO after investigation
+Headline: [COMPANY] CEO [LEADER] Resigns After Investigation Into Personal Conduct
+Headline: [COMPANY] CEO announces resignation after ethics investigation into personal conduct
+Company filing excerpt: On [DATE], the Company announced that [LEADER], the Company’s Chairman and Chief Executive Officer, has resigned from those positions, effective immediately. On [DATE], the Board of Directors (the “Board”) was made aware of certain personal conduct by Mr. [LEADER] and immediately retained outside independent counsel to conduct an investigation, which was overseen by a special Board committee. [LEADER] conduct is not related to the Company’s financial performance, operations or reporting, and it did not involve any [COMPANY] associates. [LEADER] will retain any equity awards that, as of the resignation date, are fully vested pursuant to their terms or for which the performance period is complete. The Board has formed a Search Committee and engaged a nationally recognized firm to conduct a search for the Company’s next Chief Executive Officer. There are no family"
+P015,firm_response,acknowledge,investigate,investigate,"Conduct is never described, only ""personal conduct""; filing says it did not involve company associates and was unrelated to financial performance.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] says CEO [LEADER] has resigned
+Headline: [COMPANY] ousts long-time CEO after investigation over personal conduct
+Headline: [COMPANY] Chairman and CEO resigns following investigation into personal conduct
+Headline: [COMPANY] ousts CEO after investigation
+Headline: [COMPANY] CEO [LEADER] Resigns After Investigation Into Personal Conduct
+Headline: [COMPANY] CEO announces resignation after ethics investigation into personal conduct
+Company filing excerpt: On [DATE], the Company announced that [LEADER], the Company’s Chairman and Chief Executive Officer, has resigned from those positions, effective immediately. On [DATE], the Board of Directors (the “Board”) was made aware of certain personal conduct by Mr. [LEADER] and immediately retained outside independent counsel to conduct an investigation, which was overseen by a special Board committee. [LEADER] conduct is not related to the Company’s financial performance, operations or reporting, and it did not involve any [COMPANY] associates. [LEADER] will retain any equity awards that, as of the resignation date, are fully vested pursuant to their terms or for which the performance period is complete. The Board has formed a Search Committee and engaged a nationally recognized firm to conduct a search for the Company’s next Chief Executive Officer. There are no family"
+P017,credibility,documented,named,documented,Remarks at a college talk drew criticism from students and activists; no firm response shown.,,documented,A1: leader's own public words are the conduct or admit it,"Headline: [COMPANY] CEO [LEADER] sparks fury from activists after 'calling the fossil fuel divestment movement ''stupid''' - as Hamilton College students accuse him of offering a 'racially-charged sentiment' during talk
+Headline: [COMPANY] CEO [LEADER] is accused of 'blatant ignorance and disrespect' by students at his alma mater
+Headline: [COMPANY] CEO [LEADER] accused of 'disrespect'
+Headline: [COMPANY] CEO [LEADER] Faces Backlash Amidst Bank's Struggles and Internal Criticisms"
+P019,conduct_type_2,POLICY,NONE,NONE,"Offensive remark (N-word used twice) led to firing; packet doesn't say how it spread, so VIRAL is the closest fit. Firm's firing is the acknowledgement.",Remark was internal rather than a public post; firing implies a policy breach.,NONE,"A3: same act re-described or a consequence of it, not a second type","Headline: [COMPANY] Fires Chief Communications Officer After Use of N-Word
+Headline: [COMPANY] fires official who used N-word
+Headline: [COMPANY] Just Fired Its Top PR Boss For Using The N-Word Twice
+Headline: [COMPANY] top spokesman fired over use of racial term"
+P020,conduct_type,POLICY,VIRAL,VIRAL,"Private jet use during mass cancellations; CEO apologized publicly. No rule breach reported, so coded as embarrassing/VIRAL (criticised conduct).","Private-jet use fits no category cleanly (coded as asset use, no breach); CEO apology treated as firm response.",VIRAL,§1.1: criticised personal behaviour that spread; no asset misuse stated,"Headline: Amid [COMPANY] operational meltdown, CEO apologises for private jet trip | News
+Headline: [COMPANY] CEO apologizes for private-jet flight amid cancellations
+Headline: [COMPANY] CEO apologizes for private jet use amidst flight cancellations and stranded passengers
+Headline: [COMPANY] CEO [LEADER] apologizes for taking a private jet amid airport chaos
+Headline: [COMPANY] CEO issues apology after taking a private jet as thousands of passengers stranded due to cancellations
+Headline: Flight Disruption In US: [COMPANY] CEO [LEADER] Apologizes For Hopping Private Plane"
+P020,credibility,documented,named,named,"Private jet use during mass cancellations; CEO apologized publicly. No rule breach reported, so coded as embarrassing/VIRAL (criticised conduct).","Private-jet use fits no category cleanly (coded as asset use, no breach); CEO apology treated as firm response.",documented,A1: leader's own public words are the conduct or admit it (apology),"Headline: Amid [COMPANY] operational meltdown, CEO apologises for private jet trip | News
+Headline: [COMPANY] CEO apologizes for private-jet flight amid cancellations
+Headline: [COMPANY] CEO apologizes for private jet use amidst flight cancellations and stranded passengers
+Headline: [COMPANY] CEO [LEADER] apologizes for taking a private jet amid airport chaos
+Headline: [COMPANY] CEO issues apology after taking a private jet as thousands of passengers stranded due to cancellations
+Headline: Flight Disruption In US: [COMPANY] CEO [LEADER] Apologizes For Hopping Private Plane"
+P021,credibility,documented,named,documented,"Packet only says the leader made an allegation (a public feud with a politician) linked to a file release; the conduct is a public remark, so coded VIRAL, though this is not clearly personal misconduct.",Conduct is the leader's own public allegation about another person.,documented,A1: leader's own public words are the conduct or admit it,Headline: Trump-[LEADER] feud: Democrats call for release of [PERSON] file; say 'kill the bill' after [COMPANY] CEO's allegation
+P023,severity,3,2,3,"Allegations by dozens of people reported; no lawsuit or criminal charge shown in the packet, and no firm response shown. Severity 2 is a judgment call because no formal status is stated.",Accusers not named in packet.,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: articles dozens of people recount pattern of sexual misconduct by las vegas mogul [LEADER]
+Headline: business leaders [LEADER] Dozens of people have accused [COMPANY] CEO of sexual misconduct [OTHER COMPANY]
+Headline: us [COMPANY] ceo sexual misconduct dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY] idUSKBN1FF2D9
+Headline: business dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: reuters dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: [LEADER] shaken by sexual misconduct allegations"
+P023,credibility,anonymous,named,anonymous,"Allegations by dozens of people reported; no lawsuit or criminal charge shown in the packet, and no firm response shown. Severity 2 is a judgment call because no formal status is stated.",Accusers not named in packet.,anonymous,A1: only unattributed reports / unnamed accuser,"Headline: articles dozens of people recount pattern of sexual misconduct by las vegas mogul [LEADER]
+Headline: business leaders [LEADER] Dozens of people have accused [COMPANY] CEO of sexual misconduct [OTHER COMPANY]
+Headline: us [COMPANY] ceo sexual misconduct dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY] idUSKBN1FF2D9
+Headline: business dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: reuters dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: [LEADER] shaken by sexual misconduct allegations"
+P024,severity,2,1,1,"Affair admitted; no policy breach stated. Board investigation also concerns reported foreign intelligence targeting, which is not a listed conduct type.",Severity 2 reflects the board probe; no breach found yet.,2,A5: open board investigation of the leader's conduct,"Headline: [COMPANY] board opens investigation into CEO [LEADER] after affair admission
+Headline: [COMPANY] Board opens investigation into reported foreign intelligence targeting of CEO
+Headline: [COMPANY] board launches independent probe after report links [LEADER] to alleged Chinese intelligence effort"
+P024,credibility,documented,named,named,"Affair admitted; no policy breach stated. Board investigation also concerns reported foreign intelligence targeting, which is not a listed conduct type.",Severity 2 reflects the board probe; no breach found yet.,documented,A1: leader's own public words are the conduct or admit it (affair admission),"Headline: [COMPANY] board opens investigation into CEO [LEADER] after affair admission
+Headline: [COMPANY] Board opens investigation into reported foreign intelligence targeting of CEO
+Headline: [COMPANY] board launches independent probe after report links [LEADER] to alleged Chinese intelligence effort"
+P025,credibility,documented,named,named,"Filing says only ""gross misconduct""; the specific conduct is never described.",,documented,A1: company filing excerpt in packet,"Company filing excerpt: [LEADER] is being terminated as an officer of the Company for gross misconduct retroactive to [DATE],"
+P027,conduct_type,POLICY,REL,REL,Relationship is a business relationship with a person whose role is under review; policy breach implied but not explicit. Coded REL as the closest fit.,Unclear whether leader is the owner or CEO; firm review targets [PERSON]'s role.,POLICY,"judgement: business ties the leader misrepresented; no employee relationship, so not REL","Headline: [COMPANY] Confirms It Will Review [PERSON] Role at Company
+Headline: [PERSON] business relationship with [COMPANY] owner [LEADER] was far deeper than the CEO led on, New York Times reports"
+P027,severity,1,2,2,Relationship is a business relationship with a person whose role is under review; policy breach implied but not explicit. Coded REL as the closest fit.,Unclear whether leader is the owner or CEO; firm review targets [PERSON]'s role.,1,"A5: nothing formal reported (the firm's review targets [PERSON], not the leader)","Headline: [COMPANY] Confirms It Will Review [PERSON] Role at Company
+Headline: [PERSON] business relationship with [COMPANY] owner [LEADER] was far deeper than the CEO led on, New York Times reports"
+P029,firm_response,none,deny,deny,Allegations of 'trysts' and an STD appear in an email from released files; the leader denies them. No policy breach or formal action is reported.,Leader responded personally; no firm response shown.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [LEADER] Denies Allegations in [PERSON] Email About 'Trysts' and STD
+Headline: [PERSON] [LEADER] responds to latest [LEADER] allegations in [PERSON] files
+Headline: 'Unbelievable sadness': [PERSON] [LEADER] responds to latest [LEADER] allegations in [PERSON] files
+Headline: [PERSON] breaks silence on newly revealed accusations against ex [LEADER] in [PERSON] files"
+P030,conduct_type,VIRAL,POLICY,POLICY,"Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only.","Backlash is to the hosting gig, not a specific remark.",VIRAL,judgement: the leader's public appearance drew wide backlash; the conduct is described,"Headline: SNL: [LEADER] Backlash Grows As 2 Cast Members Slam Hosting Decision
+Headline: Online Backlash Percolates Over [LEADER] 'SNL' Hosting Gig
+Headline: 'SNL' Cast Members [PERSON], [PERSON] Delete Posts Swiping at Upcoming Host [LEADER]"
+P030,conduct_unspecified,0,1,1,"Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only.","Backlash is to the hosting gig, not a specific remark.",0,A6: conduct described (the hosting gig),"Headline: SNL: [LEADER] Backlash Grows As 2 Cast Members Slam Hosting Decision
+Headline: Online Backlash Percolates Over [LEADER] 'SNL' Hosting Gig
+Headline: 'SNL' Cast Members [PERSON], [PERSON] Delete Posts Swiping at Upcoming Host [LEADER]"
+P030,credibility,named,documented,documented,"Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only.","Backlash is to the hosting gig, not a specific remark.",named,A1: named critics' posts ([PERSON]),"Headline: SNL: [LEADER] Backlash Grows As 2 Cast Members Slam Hosting Decision
+Headline: Online Backlash Percolates Over [LEADER] 'SNL' Hosting Gig
+Headline: 'SNL' Cast Members [PERSON], [PERSON] Delete Posts Swiping at Upcoming Host [LEADER]"
+P032,conduct_type,VIRAL,POLICY,POLICY,"Packet describes a violent passenger removal by the firm and the CEO's apology, not personal conduct by the leader; the closest fit is POLICY, and a government investigation is mentioned (not a criminal charge against the leader).",Underlying event is a company incident; leader's response drew criticism.,VIRAL,judgement: the leader's own statements amid outrage; the passenger removal itself is not his conduct,"Headline: world [COMPANY] boss apologises for truly horrific removal of passenger dragged screaming from
+Headline: [COMPANY] ceo apologises truly horrific incident chicago flight
+Headline: [LEADER] [COMPANY] latest apology
+Headline: world [COMPANY] ceo apologises fiasco be investigated us authorities
+Headline: [COMPANY] HOLDIN [COMPANY] CEO apologises for violent passenger removal
+Headline: business markets [COMPANY] [LEADER] amid outrage apologises for horrific event gvj48t"
+P032,severity,1,2,1,"Packet describes a violent passenger removal by the firm and the CEO's apology, not personal conduct by the leader; the closest fit is POLICY, and a government investigation is mentioned (not a criminal charge against the leader).",Underlying event is a company incident; leader's response drew criticism.,1,A5: nothing formal reported against the leader (authorities' probe is of the incident),"Headline: world [COMPANY] boss apologises for truly horrific removal of passenger dragged screaming from
+Headline: [COMPANY] ceo apologises truly horrific incident chicago flight
+Headline: [LEADER] [COMPANY] latest apology
+Headline: world [COMPANY] ceo apologises fiasco be investigated us authorities
+Headline: [COMPANY] HOLDIN [COMPANY] CEO apologises for violent passenger removal
+Headline: business markets [COMPANY] [LEADER] amid outrage apologises for horrific event gvj48t"
+P032,credibility,documented,named,named,"Packet describes a violent passenger removal by the firm and the CEO's apology, not personal conduct by the leader; the closest fit is POLICY, and a government investigation is mentioned (not a criminal charge against the leader).",Underlying event is a company incident; leader's response drew criticism.,documented,A1: leader's own public words are the conduct or admit it (apologies),"Headline: world [COMPANY] boss apologises for truly horrific removal of passenger dragged screaming from
+Headline: [COMPANY] ceo apologises truly horrific incident chicago flight
+Headline: [LEADER] [COMPANY] latest apology
+Headline: world [COMPANY] ceo apologises fiasco be investigated us authorities
+Headline: [COMPANY] HOLDIN [COMPANY] CEO apologises for violent passenger removal
+Headline: business markets [COMPANY] [LEADER] amid outrage apologises for horrific event gvj48t"
+P035,conduct_type_2,NONE,REL,NONE,"Misuse of company resources to suppress news about a then-boyfriend (an outside CEO); the relationship was not with an employee, so REL is only a weak secondary fit.",,NONE,"A3: the boyfriend was not an employee, so REL does not apply","Headline: [COMPANY] COO [LEADER] accused of squashing reporting about then-boyfriend [PERSON]
+Headline: [LEADER] Accused of Helping Bury [PERSON] News Story, [OTHER COMPANY] Reports
+Headline: [LEADER] accused of pressuring tabloid to kill stories on then-boyfriend [PERSON]
+Headline: [COMPANY] Investigating [LEADER] For Allegedly Using Company Resources to Help [OTHER COMPANY] CEO"
+P035,credibility,anonymous,named,named,"Misuse of company resources to suppress news about a then-boyfriend (an outside CEO); the relationship was not with an employee, so REL is only a weak secondary fit.",,anonymous,"A1: only unattributed reports / unnamed accuser (investigation reported, not attributed to the firm)","Headline: [COMPANY] COO [LEADER] accused of squashing reporting about then-boyfriend [PERSON]
+Headline: [LEADER] Accused of Helping Bury [PERSON] News Story, [OTHER COMPANY] Reports
+Headline: [LEADER] accused of pressuring tabloid to kill stories on then-boyfriend [PERSON]
+Headline: [COMPANY] Investigating [LEADER] For Allegedly Using Company Resources to Help [OTHER COMPANY] CEO"
+P041,credibility,documented,named,documented,One headline reports a relationship with a subordinate; the filing only cites a Code of Conduct breach. The board investigation led to the CEO's departure.,,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] chairman and CEO steps down following conduct investigation
+Headline: Who is [PERSON]? [COMPANY] names replacement for ousted CEO [LEADER]
+Headline: [COMPANY] CEO ousted for relationship with subordinate
+Headline: [COMPANY] CEO steps down after conduct investigation
+Headline: [COMPANY] names [PERSON] as new CEO after [LEADER] misconduct finding
+Headline: [COMPANY] fires CEO [LEADER] after conduct investigation
+Company filing excerpt: [PERSON] will also be eligible for limited personal use of corporate aircraft and assistance with financial planning and tax preparation. In addition, there are no family relationships between Mr. The Executive’s departure comes after an investigation conducted by the independent members of the Board, with the assistance of independent counsel. The Board determined that the Executive engaged in conduct that was not consistent with the values of the Company as outlined in its Code of Conduct. Such conduct did not involve, and has no impact on, the Company’s financial reporting, controls, customer relationships or operational performance, and the Executive’s resignation from the Company’s Board was not because of a disagreement with the Company on any matter relating to the Company’s operations, policies or"
+P041,firm_response,acknowledge,investigate,investigate,One headline reports a relationship with a subordinate; the filing only cites a Code of Conduct breach. The board investigation led to the CEO's departure.,,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] chairman and CEO steps down following conduct investigation
+Headline: Who is [PERSON]? [COMPANY] names replacement for ousted CEO [LEADER]
+Headline: [COMPANY] CEO ousted for relationship with subordinate
+Headline: [COMPANY] CEO steps down after conduct investigation
+Headline: [COMPANY] names [PERSON] as new CEO after [LEADER] misconduct finding
+Headline: [COMPANY] fires CEO [LEADER] after conduct investigation
+Company filing excerpt: [PERSON] will also be eligible for limited personal use of corporate aircraft and assistance with financial planning and tax preparation. In addition, there are no family relationships between Mr. The Executive’s departure comes after an investigation conducted by the independent members of the Board, with the assistance of independent counsel. The Board determined that the Executive engaged in conduct that was not consistent with the values of the Company as outlined in its Code of Conduct. Such conduct did not involve, and has no impact on, the Company’s financial reporting, controls, customer relationships or operational performance, and the Executive’s resignation from the Company’s Board was not because of a disagreement with the Company on any matter relating to the Company’s operations, policies or"
+P043,conduct_type,POLICY,VIRAL,POLICY,"Packet only says the leader responded to a person's accusations in an X post; the nature of the accusations is not stated, so the coding is a best guess.",Nature of the accusations never stated; only the leader's reply is shown.,POLICY,A6: accusations never described,Headline: [LEADER] responds to [PERSON] accusations in rare X post. What [COMPANY] billionaire said | Trending
+P043,conduct_unspecified,1,0,1,"Packet only says the leader responded to a person's accusations in an X post; the nature of the accusations is not stated, so the coding is a best guess.",Nature of the accusations never stated; only the leader's reply is shown.,1,A6: accusations never described,Headline: [LEADER] responds to [PERSON] accusations in rare X post. What [COMPANY] billionaire said | Trending
+P044,conduct_type,AFFAIR,POLICY,AFFAIR,"Packet reports only close ties to another person shown in emails; no rule breach stated, so the conduct is vague. POLICY is the closest fit, though AFFAIR is possible. Resignation is shown but no firm statement.",Ties to [PERSON] coded AFFAIR; resignation shown without a firm statement on the conduct.,AFFAIR,judgement: ties to [PERSON] coded AFFAIR as in the other packets about the same ties,"Headline: [COMPANY] top lawyer [PERSON] [LEADER] to resign after emails show close ties to [PERSON]
+Headline: [COMPANY] top lawyer to resign after release of [PERSON] emails
+Headline: [COMPANY] top lawyer resigns after emails show close ties to [PERSON]
+Headline: Top [COMPANY] lawyer [LEADER] resigns after [PERSON] disclosures
+Headline: [COMPANY] lawyer [LEADER] resigns after ties with [PERSON] surfaces
+Headline: [COMPANY] top lawyer [PERSON] [LEADER] resigns after emails show close ties to [PERSON]"
+P045,firm_response,none,deny,deny,"The conduct is the CEO's own public remarks dismissing company-wide harassment and toxic-workplace reports. The packet doesn't say the CEO personally harassed anyone, so I did not code HARASS.",Harassment was not by the leader; the conduct is his dismissive remark.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [COMPANY] CEO Brushes Off Company's Harassment Issues—Argues There Is No 'Systemic' Problem
+Headline: [COMPANY] CEO Brushes Off Company's Harassment Issues
+Headline: [COMPANY] CEO States Company Never Had a ""Systemic Issue With Harassment""
+Headline: [COMPANY] CEO Criticized for Dismissing Harassment Reports
+Headline: [COMPANY] CEO claims widespread toxic workplace allegations are 'mischaracterizations'"
+P046,credibility,documented,named,documented,"Packet does not state the conduct; the board asked for the CEO's resignation and says the circumstances remain under investigation. The excerpt is cut off, so the investigating body is unknown.",Board forced resignation while investigation continues.,documented,A1: company filing excerpt in packet,"Company filing excerpt: (b) On [DATE], the Board of Directors of the Company asked for and received the resignation of President and Chief Executive Officer [LEADER] C. [LEADER] resigned from the Company’s Board of Directors. [LEADER] resignation and retirement are included under  (c) On [DATE], the Board of Directors of the Company appointed Executive Vice President and Chief Financial Officer [PERSON]. The same circumstances remain under investigation by the"
+P046,firm_response,acknowledge,investigate,investigate,"Packet does not state the conduct; the board asked for the CEO's resignation and says the circumstances remain under investigation. The excerpt is cut off, so the investigating body is unknown.",Board forced resignation while investigation continues.,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate) (board asked for resignation),"Company filing excerpt: (b) On [DATE], the Board of Directors of the Company asked for and received the resignation of President and Chief Executive Officer [LEADER] C. [LEADER] resigned from the Company’s Board of Directors. [LEADER] resignation and retirement are included under  (c) On [DATE], the Board of Directors of the Company appointed Executive Vice President and Chief Financial Officer [PERSON]. The same circumstances remain under investigation by the"
+P047,credibility,documented,named,named,"Filing describes consensual but inappropriate personal communications with employees, found via external counsel investigation; leader resigned with separation agreement.",,documented,A1: company filing excerpt in packet,"Company filing excerpt: There is no family relationship between Ms. [LEADER], senior vice president and chief financial officer of the Company, informed the Company of his resignation from the Company. The Company was recently made aware of allegations of an inappropriate personal relationship between Mr. [COMPANY] immediately engaged external counsel to conduct a thorough, independent investigation. That investigation revealed consensual though inappropriate personal communications between Mr. [LEADER] and certain [COMPANY] employees and behavior that [COMPANY] leadership concluded exhibited poor judgment by Mr. [LEADER] conduct in question was not related to financial controls, financial statements or any other business matters or judgments. [LEADER] resignation, he and the Company entered into a Separation Agreement (the “Separation Agreement”), which provides that Mr. [LEADER] resignation is attached as Exhibit 99.1 to"
+P047,firm_response,acknowledge,investigate,investigate,"Filing describes consensual but inappropriate personal communications with employees, found via external counsel investigation; leader resigned with separation agreement.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Company filing excerpt: There is no family relationship between Ms. [LEADER], senior vice president and chief financial officer of the Company, informed the Company of his resignation from the Company. The Company was recently made aware of allegations of an inappropriate personal relationship between Mr. [COMPANY] immediately engaged external counsel to conduct a thorough, independent investigation. That investigation revealed consensual though inappropriate personal communications between Mr. [LEADER] and certain [COMPANY] employees and behavior that [COMPANY] leadership concluded exhibited poor judgment by Mr. [LEADER] conduct in question was not related to financial controls, financial statements or any other business matters or judgments. [LEADER] resignation, he and the Company entered into a Separation Agreement (the “Separation Agreement”), which provides that Mr. [LEADER] resignation is attached as Exhibit 99.1 to"
+P048,severity,1,2,2,"Packet only says ""scandal"" and a resignation; the conduct is never described.",'Scandal' never described and no formal status reported.,2,A6: conduct_unspecified = 1 means severity 2,"Headline: [LEADER] resigns as [COMPANY] CEO, and [PERSON] takes over immediately
+Headline: [COMPANY] CEO [LEADER] resigns after scandal
+Headline: [COMPANY] President [LEADER] Resigns, Board Names Interim CEO"
+P048,firm_response,none,acknowledge,acknowledge,"Packet only says ""scandal"" and a resignation; the conduct is never described.",'Scandal' never described and no formal status reported.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [LEADER] resigns as [COMPANY] CEO, and [PERSON] takes over immediately
+Headline: [COMPANY] CEO [LEADER] resigns after scandal
+Headline: [COMPANY] President [LEADER] Resigns, Board Names Interim CEO"
+P050,firm_response,acknowledge,investigate,investigate,"Probe found consensual relationship with an employee violating non-fraternization policy; CEO resigned, interim CEO appointed.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] ceo resigns after probe finds relationship employee
+Headline: [COMPANY] ceo [LEADER] to step down [PERSON] to step in as interim ceo
+Headline: [COMPANY] ceo [LEADER] resigns after violating companys non fraternization policy
+Headline: [COMPANY] CORPORATION [COMPANY] CEO [LEADER] Resigns Board Appoints [PERSON] as Interim CEO
+Headline: nation now [COMPANY] ceo [LEADER] resigns after consensual relationship with an [COMPANY] employee 2f1a 48bd a8c5
+Headline: [COMPANY] ceo [LEADER] resigns investigation finds past employee relationship"
+P051,conduct_unspecified,0,1,0,"Headline only mentions a land lawsuit about the environment in Hawaii; the conduct is not described and it appears business-related, not personal. Source type is unclear.",Single garbled headline; personal land lawsuit fits no category cleanly.,0,judgement: the packet names a land lawsuit; garbled but described,Headline: [LEADER] [COMPANY] hawaii land lawsuit environment
+P051,credibility,documented,anonymous,anonymous,"Headline only mentions a land lawsuit about the environment in Hawaii; the conduct is not described and it appears business-related, not personal. Source type is unclear.",Single garbled headline; personal land lawsuit fits no category cleanly.,documented,A1: lawsuit reported,Headline: [LEADER] [COMPANY] hawaii land lawsuit environment
+P052,credibility,documented,named,named,Civil lawsuit by a named anchor alleging sexual harassment; no firm response shown.,,documented,A1: lawsuit reported,"Headline: Former [COMPANY] Anchor [PERSON] Sues [LEADER] For Harassment
+Headline: [COMPANY] Host Sues [LEADER] Over Sexual Harassment
+Headline: [COMPANY] Anchor [PERSON] Files Sexual Harassment Lawsuit Against [COMPANY] CEO [LEADER]
+Headline: Ex-[COMPANY] anchor accuses former boss [LEADER] of sexual harassment"
+P053,credibility,documented,named,named,"Filing says the consensual relationship breached policy and was undisclosed; the firm investigated with outside counsel and then terminated him. The packet does not say who the relationship was with, but the policy breach is stated.",Partner's employee status not stated; breach was non-disclosure.,documented,A1: company filing excerpt in packet,"Company filing excerpt: On [DATE], [COMPANY] terminated [LEADER], Executive Vice President and Group President, U.S. (the “Company”), for violating company policy by engaging in a consensual personal relationship and failing to disclose it to the Company. [LEADER] conduct did not impact our consolidated financial statements or our internal controls over financial reporting. [LEADER] termination, he is not eligible for and will forfeit any severance benefits or future equity vesting. Operations and Global Diagnostics while the Company conducts a search for Mr. [COMPANY] was recently made aware of allegations of a consensual personal relationship between Mr. Immediately upon learning of the allegations, the Company initiated an investigation and retained independent outside counsel to assist in this process. Upon receiving the findings of the investigation, the Company moved quickly and terminated Mr. His"
+P053,firm_response,acknowledge,investigate,investigate,"Filing says the consensual relationship breached policy and was undisclosed; the firm investigated with outside counsel and then terminated him. The packet does not say who the relationship was with, but the policy breach is stated.",Partner's employee status not stated; breach was non-disclosure.,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Company filing excerpt: On [DATE], [COMPANY] terminated [LEADER], Executive Vice President and Group President, U.S. (the “Company”), for violating company policy by engaging in a consensual personal relationship and failing to disclose it to the Company. [LEADER] conduct did not impact our consolidated financial statements or our internal controls over financial reporting. [LEADER] termination, he is not eligible for and will forfeit any severance benefits or future equity vesting. Operations and Global Diagnostics while the Company conducts a search for Mr. [COMPANY] was recently made aware of allegations of a consensual personal relationship between Mr. Immediately upon learning of the allegations, the Company initiated an investigation and retained independent outside counsel to assist in this process. Upon receiving the findings of the investigation, the Company moved quickly and terminated Mr. His"
+P054,credibility,documented,named,documented,"Headline mentions a sex harassment suit (civil), so severity 3; no explicit firm statement shown beyond the resignation.",Resignation shown without a firm statement on the allegations.,documented,A1: lawsuit reported,"Headline: [LEADER] resigns as CEO of [COMPANY] amid sexual harassment claims
+Headline: [LEADER] Resigns as [COMPANY] Chief After Sexual Harassment Accusations
+Headline: [LEADER] Out as [COMPANY] Chairman
+Headline: [LEADER] quits as [COMPANY] boss amid sex harassment suit"
+P055,credibility,documented,named,named,"Packet never specifies the conduct; the firm's filing says an Audit Committee investigation found violations of the Code of Business Conduct and Ethics, and he resigned.",,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] forces executive VP to resign over allegations his 'personal conduct' violated policies
+Headline: [COMPANY] exec [LEADER] resigns
+Headline: [COMPANY] Executive [LEADER] Resigns After Conduct Probe
+Headline: [COMPANY] Chief Commercial Officer Resigns in Wake of Misconduct Allegations
+Headline: [COMPANY] reveals resignation of its EVP [LEADER] over ethics probe
+Headline: [COMPANY] Executive Resigns After Investigation Into Conduct and Ethics
+Company filing excerpt: COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS [LEADER], Executive Vice President and Chief Commercial Officer of the [COMPANY] Corporation, has resigned, effective [DATE], and will step down from his role immediately. [LEADER] resignation is unrelated to the Company’s financial reporting and business performance. [LEADER] personal conduct, the Audit Committee of the Board of Directors promptly launched an independent investigation with the assistance of outside counsel. Because the investigation revealed conduct that violated the Company’s Code of Business Conduct and Ethics and other policies, the Board concluded that Mr. [LEADER] resignation was"
+P055,firm_response,acknowledge,investigate,investigate,"Packet never specifies the conduct; the firm's filing says an Audit Committee investigation found violations of the Code of Business Conduct and Ethics, and he resigned.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] forces executive VP to resign over allegations his 'personal conduct' violated policies
+Headline: [COMPANY] exec [LEADER] resigns
+Headline: [COMPANY] Executive [LEADER] Resigns After Conduct Probe
+Headline: [COMPANY] Chief Commercial Officer Resigns in Wake of Misconduct Allegations
+Headline: [COMPANY] reveals resignation of its EVP [LEADER] over ethics probe
+Headline: [COMPANY] Executive Resigns After Investigation Into Conduct and Ethics
+Company filing excerpt: COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS [LEADER], Executive Vice President and Chief Commercial Officer of the [COMPANY] Corporation, has resigned, effective [DATE], and will step down from his role immediately. [LEADER] resignation is unrelated to the Company’s financial reporting and business performance. [LEADER] personal conduct, the Audit Committee of the Board of Directors promptly launched an independent investigation with the assistance of outside counsel. Because the investigation revealed conduct that violated the Company’s Code of Business Conduct and Ethics and other policies, the Board concluded that Mr. [LEADER] resignation was"
+P056,conduct_type_2,NONE,AFFAIR,AFFAIR,"Headline says he romances subordinates (REL), but no explicit policy breach or firm response is stated; a former employee details an alleged affair.",Accuser identified as a former employee but not named in packet.,NONE,"A3: same act re-described or a consequence of it, not a second type (relationship with subordinates = REL)","Headline: Ex-[COMPANY] Worker Elaborates on Claims About Executive [LEADER]
+Headline: [COMPANY] legal chief, [LEADER], comes under the spotlight following new allegations about his personal conduct
+Headline: [COMPANY] legal chief [LEADER] romances subordinates
+Headline: Top [COMPANY] exec faces renewed scrutiny after former employee details alleged affair"
+P057,conduct_type_2,POLICY,NONE,NONE,"Leader's own Instagram post with racial slur/meme; firm fired him. Severity 2 since termination implies policy breach, though no rule is explicitly cited.",,NONE,"A3: same act re-described or a consequence of it, not a second type","Headline: [COMPANY] fires senior executive for posting racial slur and joke about Covid-19 on his Instagram
+Headline: [COMPANY] terminates [COMPANY] exec over racial slur in Instagram post
+Headline: [COMPANY] Ousts Senior Executive [LEADER] After Meme Posting"
+P059,conduct_type_2,NONE,AFFAIR,AFFAIR,"Relationship with a direct-report executive; sourcing is ""said to""/""reportedly"" (NYT), no firm response shown; board weighing future.","Policy breach implied by reporting line, not stated.",NONE,"A3: same act re-described or a consequence of it, not a second type (relationship with a direct report = REL)","Headline: [LEADER] Said to Have Had Relationship With [COMPANY] Executive Who Reports to Him
+Headline: [COMPANY] CEO [LEADER] faces 2nd relationship report as NYT links him to senior executive
+Headline: [COMPANY] board reportedly weighs [LEADER] future amid affair scandal"
+P060,firm_response,acknowledge,investigate,investigate,"Conduct never described, only 'personal conduct'; internal investigation preceded resignation.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] CEO resigns amid internal investigation
+Headline: [COMPANY] CEO steps down following 'personal conduct' probe
+Headline: [COMPANY] CEO resigns under cloud
+Headline: CEO [LEADER] leaves [COMPANY] over 'personal conduct'"
+P065,credibility,named,anonymous,anonymous,Arrest reported but the reason for the arrest is not stated; coded CRIME as personal arrest. No sources named and no firm response shown.,Arrest reason not stated and leader had already retired.,named,A1: official action (arrest),"Headline: Former [COMPANY] CEO arrested before retirement
+Headline: Recently retired [COMPANY] CEO arrested a few days before [DATE] retirement announcement"
+P066,conduct_type_2,NONE,AFFAIR,AFFAIR,Affair with a company employee led to board resignation after a probe; the first headline's link to another person's investigation is unclear. Sources are not named; the firm's investigation is only reported secondhand.,"First headline concerns ties to [PERSON], not the staffer relationship.",NONE,"A3: same act re-described or a consequence of it, not a second type (affair with an employee = REL)","Headline: [LEADER] should reveal all ties to [PERSON] to help [PERSON] investigation, says victims' lawyer
+Headline: [LEADER] resigned from [COMPANY] board in [DATE] after female staffer claimed they had affair
+Headline: [LEADER] left [COMPANY] board amid probe into relationship: report
+Headline: [LEADER] years-long affair exposed | Sunshine Coast Daily
+Headline: [LEADER] years-long affair exposed
+Headline: [LEADER] divorce: Affair with [COMPANY] employee reason billionaire left board"
+P067,credibility,documented,named,named,Firm's own filing reports an independent investigation found a policy violation via a close relationship with a female employee; separation agreement announced.,,documented,A1: company filing excerpt in packet,"Company filing excerpt: On [DATE], the registrant issued a news release announcing the separation agreement referred to in  above and the completion of the independent investigation into personal conduct allegations involving Mr. In the news release, the registrant announced that the key findings of the independent investigation included the following: • Mr. [LEADER] violated the registrant's policy by engaging in an extremely close personal relationship with a female employee that negatively impacted the work environment; [LEADER] relationship with the female employee demonstrated extremely poor judgment and a lack of professionalism, but the inquiry revealed no misuse of the registrant's resources or aircraft; [PERSON] will continue to maintain an office at the Company's headquarters for his personal use, and he and his wife will continue to receive medical insurance benefits. The news release announcing the"
+P068,conduct_type_2,NONE,HARASS,NONE,"Inappropriate questions to women in hiring background checks by security contractors; sources not specified (""reportedly""), no firm response shown; HARASS as secondary is uncertain.",Conduct by security contractors for leader's personal hiring fits no category cleanly.,NONE,§1.1: HARASS needs allegations against the leader personally (contractors acted),"Headline: Security contractors for [LEADER] apparently performed some wildly inappropriate background checks.
+Headline: Women Reportedly Asked Inappropriate Questions Before Getting Hired by [LEADER]"
+P068,severity,1,2,2,"Inappropriate questions to women in hiring background checks by security contractors; sources not specified (""reportedly""), no firm response shown; HARASS as secondary is uncertain.",Conduct by security contractors for leader's personal hiring fits no category cleanly.,1,A5: nothing formal reported,"Headline: Security contractors for [LEADER] apparently performed some wildly inappropriate background checks.
+Headline: Women Reportedly Asked Inappropriate Questions Before Getting Hired by [LEADER]"
+P072,credibility,named,anonymous,named,"Arrest for domestic violence reported, though one headline says no charges laid; sources not specified (reports); no firm response shown.",Arrested but no charges laid.,named,A1: official action (arrest),"Headline: local michigan wayne [LEADER] arrested grosse pointe farms
+Headline: [LEADER] arrested michigan
+Headline: [LEADER] arrested michigan domestic violence reports finance
+Headline: articles jul [LEADER] arrested in michigan for domestic violence reports
+Headline: business local [LEADER] arrested in michigan for domestic violence 08eb a9f5
+Headline: [LEADER] arrested altercation no charges laid"
+P078,firm_response,acknowledge,none,none,"Leader's own tweet about India/colonialism criticised as racist; leader apologised, no firm response shown.",Leader is a board member; firm CEO publicly rebuked the remark.,acknowledge,A2: the firm's CEO publicly rebuked the remark,"Headline: india [COMPANY] [PERSON] responds to [LEADER] racist tweet about indians
+Headline: tech [PERSON] says [LEADER] comments on india deeply upsetting [LEADER] apologises
+Headline: scitech report [PERSON] says [LEADER] s comments on india deeply upsetting [LEADER] apologises
+Headline: [COMPANY] board member [LEADER] apologizes for offensive colonialism in india remarks
+Headline: [COMPANY] board member apologises anti colonialism tweet [PERSON] says comment deeply
+Headline: entertainment [COMPANY] Board Member [LEADER] Apologizes"
+P079,conduct_type,AFFAIR,POLICY,POLICY,Packet only reports a subpoena of the leader as a witness in a lawsuit against another company; no personal conduct by the leader is described. Severity is a best fit.,Leader subpoenaed as a witness in a civil suit over ties to [PERSON].,AFFAIR,judgement: ties to [PERSON] coded AFFAIR as in the other packets about the same ties,"Headline: Virgin Islands Issued Subpoena to [COMPANY] Co-Founder [LEADER] in Lawsuit Against [OTHER COMPANY] Chase Over [PERSON]
+Headline: [COMPANY] founder [LEADER] hit with subpoena in [PERSON] lawsuit
+Headline: Virgin Islands struggles to subpoena [COMPANY] [LEADER] in [PERSON] lawsuit against [OTHER COMPANY]"
+P079,conduct_unspecified,0,1,1,Packet only reports a subpoena of the leader as a witness in a lawsuit against another company; no personal conduct by the leader is described. Severity is a best fit.,Leader subpoenaed as a witness in a civil suit over ties to [PERSON].,0,judgement: the ties are the conduct and are described,"Headline: Virgin Islands Issued Subpoena to [COMPANY] Co-Founder [LEADER] in Lawsuit Against [OTHER COMPANY] Chase Over [PERSON]
+Headline: [COMPANY] founder [LEADER] hit with subpoena in [PERSON] lawsuit
+Headline: Virgin Islands struggles to subpoena [COMPANY] [LEADER] in [PERSON] lawsuit against [OTHER COMPANY]"
+P079,severity,3,2,2,Packet only reports a subpoena of the leader as a witness in a lawsuit against another company; no personal conduct by the leader is described. Severity is a best fit.,Leader subpoenaed as a witness in a civil suit over ties to [PERSON].,3,"judgement: subpoenaed in a civil lawsuit over the ties; no policy breach, so not 2","Headline: Virgin Islands Issued Subpoena to [COMPANY] Co-Founder [LEADER] in Lawsuit Against [OTHER COMPANY] Chase Over [PERSON]
+Headline: [COMPANY] founder [LEADER] hit with subpoena in [PERSON] lawsuit
+Headline: Virgin Islands struggles to subpoena [COMPANY] [LEADER] in [PERSON] lawsuit against [OTHER COMPANY]"
+P081,severity,1,2,1,"Packet only says the university and the leader's daughter are under fire over an MBA degree; the exact conduct is unclear (possible favoritism or credential issue), so coded as POLICY with low confidence.","Leader not tagged; degree controversy coded as misrepresentation, sourcing not shown.",1,A5: nothing formal reported,"Headline: MBA mystery in Morgantown
+Headline: WVU, [PERSON] Daughter Under Fire Over MBA Degree"
+P082,conduct_type_2,NONE,HARASS,HARASS,CEO's jab at a person (public remark) drew a bullying accusation from a named person; no firm response or formal action shown.,,NONE,"A3: same act re-described or a consequence of it, not a second type (the bullying accusation describes the same public jab)","Headline: ca [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: music [PERSON] accuses [COMPANY] ceo [LEADER] of bullying [PERSON]
+Headline: uk [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: 3am celebrity [PERSON] accuses [LEADER]
+Headline: showbiz celebrity [PERSON] accuses [LEADER]
+Headline: [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]"
+P082,credibility,documented,named,named,CEO's jab at a person (public remark) drew a bullying accusation from a named person; no firm response or formal action shown.,,documented,A1: leader's own public words are the conduct or admit it,"Headline: ca [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: music [PERSON] accuses [COMPANY] ceo [LEADER] of bullying [PERSON]
+Headline: uk [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: 3am celebrity [PERSON] accuses [LEADER]
+Headline: showbiz celebrity [PERSON] accuses [LEADER]
+Headline: [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]"
+P084,firm_response,acknowledge,investigate,investigate,Headlines report a probe into a relationship with an employee leading to resignation; firm's own investigation implied.,,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: business [COMPANY] CEO resigns after probe into employee
+Headline: [COMPANY] ceo resigns after probe employee relationship
+Headline: en us money companies [COMPANY] ceo steps down after investigation into personal relationship ar BBsntaW
+Headline: [COMPANY] ceo resigns probe employee relationship finance
+Headline: business [COMPANY] ceo resigns after probe into employee relationship
+Headline: business breaking [COMPANY] ceo resigns after probe into employee relationship"
+P085,conduct_type,POLICY,VIRAL,VIRAL,"The leader was fired over a staffer's racist ""Ghetto Day"" email/memo; it is unclear whether the leader wrote or only handled it. Coded as VIRAL because the controversy spread publicly, and the firing implies a policy breach.","Racist memo was by staff; leader fired over the fallout, not his own remark.",POLICY,§1.1: VIRAL needs the leader's own behaviour; the memo was by staff,"Headline: articles [COMPANY] ceo gets ax in midst of scandal involving racist ghetto day memo
+Headline: articles [COMPANY] ceo fired after employees racist email
+Headline: [COMPANY] fires [COMPANY] ceo [LEADER] amid staffers racist memo controversy
+Headline: region detroit [COMPANY] fires ceo after racist email controversy
+Headline: advertising branding [COMPANY] ceo has been fired amid fallout over staffers racist email
+Headline: [COMPANY] CEO fired just days office Ghetto Day email surfaced"
+P087,credibility,anonymous,named,named,"Office romance; the leader reportedly sought permission, so whether policy was breached is unclear. Coded as REL with severity 2 because the firm pushed him out. No explicit firm statement is shown.","Leader reportedly sought permission, so the breach is disputed.",anonymous,A1: only unattributed reports / unnamed accuser,"Headline: CEO Sought Nod for Romance
+Headline: [COMPANY] pushed out CEO despite his having sought permission for office romance
+Headline: Details emerge on ex-[COMPANY] CEO [LEADER] departure"
+P087,firm_response,acknowledge,none,none,"Office romance; the leader reportedly sought permission, so whether policy was breached is unclear. Coded as REL with severity 2 because the firm pushed him out. No explicit firm statement is shown.","Leader reportedly sought permission, so the breach is disputed.",acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate) (pushed out),"Headline: CEO Sought Nod for Romance
+Headline: [COMPANY] pushed out CEO despite his having sought permission for office romance
+Headline: Details emerge on ex-[COMPANY] CEO [LEADER] departure"
+P088,firm_response,none,acknowledge,acknowledge,Packet reports only a board departure with no misconduct described; conduct never stated.,Only a board departure shown; no conduct described.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [LEADER] steps down from [COMPANY] board of directors
+Headline: [LEADER] to step down from [COMPANY], [OTHER COMPANY] boards
+Headline: [LEADER] steps down from [COMPANY] and [OTHER COMPANY] boards
+Headline: [LEADER] steps down from [COMPANY] board
+Headline: [COMPANY] says [LEADER] steps down from board of directors
+Headline: [LEADER] steps down from [COMPANY] and Berkshire boards in historic milestone for technology pioneer"
+P089,severity,1,2,2,Packet only reports a resignation; no conduct is described.,Only a resignation shown; no conduct described.,2,A6: conduct_unspecified = 1 means severity 2,"Headline: [COMPANY] COO resigns from the company
+Headline: [COMPANY] COO resigns"
+P089,firm_response,none,acknowledge,none,Packet only reports a resignation; no conduct is described.,Only a resignation shown; no conduct described.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [COMPANY] COO resigns from the company
+Headline: [COMPANY] COO resigns"
+P090,severity,3,2,3,Headline cites a sexual misconduct claim; the firm confirmed the resignation followed a misconduct investigation. No lawsuit or criminal charge is reported.,,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: us [COMPANY] [COMPANY] ceo [LEADER] [COMPANY] ceo [LEADER] resigned after sexual misconduct claim source idUSKCN1NI1OP
+Headline: ceo of [COMPANY] owned [COMPANY] resigns after investigati
+Headline: n Business 1zjaqphgxj CEO of [COMPANY] India venture resigns after
+Headline: india [COMPANY] says [COMPANY] ceo [LEADER] resigned after misconduct investigation EAyCkjr4HVILjRWLNo6Z4K
+Headline: namnews international africa asia aus india [COMPANY] to rejig [COMPANY] after founder quits following allegations
+Headline: us [COMPANY] [COMPANY] ceo [COMPANY] group ceo [LEADER] resigns after misconduct probe idUSKCN1NI1DV"
+P090,firm_response,acknowledge,investigate,investigate,Headline cites a sexual misconduct claim; the firm confirmed the resignation followed a misconduct investigation. No lawsuit or criminal charge is reported.,,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: us [COMPANY] [COMPANY] ceo [LEADER] [COMPANY] ceo [LEADER] resigned after sexual misconduct claim source idUSKCN1NI1OP
+Headline: ceo of [COMPANY] owned [COMPANY] resigns after investigati
+Headline: n Business 1zjaqphgxj CEO of [COMPANY] India venture resigns after
+Headline: india [COMPANY] says [COMPANY] ceo [LEADER] resigned after misconduct investigation EAyCkjr4HVILjRWLNo6Z4K
+Headline: namnews international africa asia aus india [COMPANY] to rejig [COMPANY] after founder quits following allegations
+Headline: us [COMPANY] [COMPANY] ceo [COMPANY] group ceo [LEADER] resigns after misconduct probe idUSKCN1NI1DV"
+P092,credibility,named,anonymous,named,"Relationship with a former executive, claim from a tipster; firm says it is reviewing. Policy breach not explicit, but ""inappropriate relationship"" implies it.",,named,A1: the firm says it is reviewing,"Headline: [COMPANY] says it is reviewing allegations made against CEO
+Headline: [COMPANY] says it is reviewing allegations made against CEO – Red Deer Advocate
+Headline: [COMPANY] investigating inappropriate relationship between CEO [LEADER] and former executive
+Headline: [COMPANY] looking into allegations against CEO [LEADER]
+Headline: [COMPANY] Probes CEO [LEADER] After Relationship Claim From Tipster
+Headline: [COMPANY] says it is reviewing allegations made against CEO - Business News"
+P093,conduct_type,HARASS,REL,REL,Firm itself says CEO was fired after an outside-counsel probe corroborated harassment and a relationship with a female employee; no lawsuit or criminal allegation is reported.,,HARASS,A4: the firm states harassment as the cause,"Headline: [COMPANY] ousts [COMPANY] boss [LEADER] over inappropriate relationship
+Headline: [COMPANY] CEO [LEADER] Fired With Cause Over Harassment Claim, [COMPANY] Says
+Headline: [COMPANY] CEO [LEADER] fired after allegations of sexual harassment were corroborated, [COMPANY] says
+Headline: [COMPANY] [COMPANY] fires CEO [LEADER] for sexual relationship with [PERSON]
+Headline: [COMPANY] says [COMPANY] CEO [LEADER] leaving after probe into inappropriate conduct
+Headline: [COMPANY] CEO [LEADER] is leaving [COMPANY] over 'inappropriate conduct'
+Company filing excerpt: Following a complaint that [LEADER], CEO of [COMPANY], engaged in inappropriate conduct with a female employee, including allegations of sexual harassment, [COMPANY] Corporation (the “Company”) retained outside counsel to investigate the allegations. During the investigation, evidence was uncovered that corroborated the"
+P093,conduct_type_2,REL,HARASS,HARASS,Firm itself says CEO was fired after an outside-counsel probe corroborated harassment and a relationship with a female employee; no lawsuit or criminal allegation is reported.,,REL,A4: relationship with an employee also reported,"Headline: [COMPANY] ousts [COMPANY] boss [LEADER] over inappropriate relationship
+Headline: [COMPANY] CEO [LEADER] Fired With Cause Over Harassment Claim, [COMPANY] Says
+Headline: [COMPANY] CEO [LEADER] fired after allegations of sexual harassment were corroborated, [COMPANY] says
+Headline: [COMPANY] [COMPANY] fires CEO [LEADER] for sexual relationship with [PERSON]
+Headline: [COMPANY] says [COMPANY] CEO [LEADER] leaving after probe into inappropriate conduct
+Headline: [COMPANY] CEO [LEADER] is leaving [COMPANY] over 'inappropriate conduct'
+Company filing excerpt: Following a complaint that [LEADER], CEO of [COMPANY], engaged in inappropriate conduct with a female employee, including allegations of sexual harassment, [COMPANY] Corporation (the “Company”) retained outside counsel to investigate the allegations. During the investigation, evidence was uncovered that corroborated the"
+P093,severity,3,2,2,Firm itself says CEO was fired after an outside-counsel probe corroborated harassment and a relationship with a female employee; no lawsuit or criminal allegation is reported.,,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: [COMPANY] ousts [COMPANY] boss [LEADER] over inappropriate relationship
+Headline: [COMPANY] CEO [LEADER] Fired With Cause Over Harassment Claim, [COMPANY] Says
+Headline: [COMPANY] CEO [LEADER] fired after allegations of sexual harassment were corroborated, [COMPANY] says
+Headline: [COMPANY] [COMPANY] fires CEO [LEADER] for sexual relationship with [PERSON]
+Headline: [COMPANY] says [COMPANY] CEO [LEADER] leaving after probe into inappropriate conduct
+Headline: [COMPANY] CEO [LEADER] is leaving [COMPANY] over 'inappropriate conduct'
+Company filing excerpt: Following a complaint that [LEADER], CEO of [COMPANY], engaged in inappropriate conduct with a female employee, including allegations of sexual harassment, [COMPANY] Corporation (the “Company”) retained outside counsel to investigate the allegations. During the investigation, evidence was uncovered that corroborated the"
+P093,credibility,documented,named,documented,Firm itself says CEO was fired after an outside-counsel probe corroborated harassment and a relationship with a female employee; no lawsuit or criminal allegation is reported.,,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] ousts [COMPANY] boss [LEADER] over inappropriate relationship
+Headline: [COMPANY] CEO [LEADER] Fired With Cause Over Harassment Claim, [COMPANY] Says
+Headline: [COMPANY] CEO [LEADER] fired after allegations of sexual harassment were corroborated, [COMPANY] says
+Headline: [COMPANY] [COMPANY] fires CEO [LEADER] for sexual relationship with [PERSON]
+Headline: [COMPANY] says [COMPANY] CEO [LEADER] leaving after probe into inappropriate conduct
+Headline: [COMPANY] CEO [LEADER] is leaving [COMPANY] over 'inappropriate conduct'
+Company filing excerpt: Following a complaint that [LEADER], CEO of [COMPANY], engaged in inappropriate conduct with a female employee, including allegations of sexual harassment, [COMPANY] Corporation (the “Company”) retained outside counsel to investigate the allegations. During the investigation, evidence was uncovered that corroborated the"
+P100,conduct_type,POLICY,HARASS,POLICY,"The packet says the CEO disclosed that employees were fired for sexual harassment. It does not say the leader personally harassed anyone, so the HARASS coding is uncertain.",Misconduct was by other employees; fits no category for the leader.,POLICY,§1.1: HARASS needs allegations against the leader personally (other staff fired),"Headline: [COMPANY] ceo memo says fired for sexual misconduct
+Headline: [COMPANY] sexual harassment people fired [LEADER] years ceo
+Headline: [COMPANY] sacked people over sexual harassment boss says
+Headline: [COMPANY] ceo memo to employees nyt sexual misconduct [LEADER]
+Headline: tech [COMPANY] ceo reveals employees were fired for sexual misconduct
+Headline: world [COMPANY] sacks staff over sexual harassment ceo says"
+P101,conduct_type,AFFAIR,REL,AFFAIR,"Relationship with a top executive reported by Business Insider; no policy breach stated, so could be AFFAIR (severity 1).","Partner is his own executive but no policy breach reported, so AFFAIR not REL.",AFFAIR,"§1.1: no policy breach reported, so not REL","Headline: [LEADER] had twins last year with one of his top executives: Business Insider
+Headline: [LEADER] had twins last with one of [COMPANY] top executives last year: Report
+Headline: [LEADER] Secretly Fathered Twins With His Company's Executive: Report"
+P101,credibility,anonymous,named,named,"Relationship with a top executive reported by Business Insider; no policy breach stated, so could be AFFAIR (severity 1).","Partner is his own executive but no policy breach reported, so AFFAIR not REL.",anonymous,"A1: only unattributed reports / unnamed accuser (outlet named, source not)","Headline: [LEADER] had twins last year with one of his top executives: Business Insider
+Headline: [LEADER] had twins last with one of [COMPANY] top executives last year: Report
+Headline: [LEADER] Secretly Fathered Twins With His Company's Executive: Report"
+P103,conduct_type_2,POLICY,NONE,NONE,"The firm itself sued the ousted CEO, alleging he hid sexual relationships with employees. Severity is 3 because of the lawsuit.",,POLICY,A3: hiding the relationships from the board is a separate POLICY act,"Headline: [COMPANY] Alleges Fired CEO Actually Had Several Sexual Relationships with Employees, Covered It Up
+Headline: [COMPANY] Sues Fired CEO [LEADER], Says He Hid Sexual Relationships : NPR
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships :: WRAL.com
+Headline: 'Silence And Lies': [COMPANY] Sues Fired CEO, Says He Hid Sexual Relationships
+Headline: [COMPANY] is suing its ousted CEO"
+P103,credibility,documented,named,named,"The firm itself sued the ousted CEO, alleging he hid sexual relationships with employees. Severity is 3 because of the lawsuit.",,documented,A1: lawsuit reported,"Headline: [COMPANY] Alleges Fired CEO Actually Had Several Sexual Relationships with Employees, Covered It Up
+Headline: [COMPANY] Sues Fired CEO [LEADER], Says He Hid Sexual Relationships : NPR
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships :: WRAL.com
+Headline: 'Silence And Lies': [COMPANY] Sues Fired CEO, Says He Hid Sexual Relationships
+Headline: [COMPANY] is suing its ousted CEO"
+P106,credibility,documented,named,named,Filing says leader placed on paid leave pending investigation related to corporate policies; the conduct itself is not described.,,documented,A1: company filing excerpt in packet,"Company filing excerpt: (the “Company”), was placed on a paid leave pending completion of an investigation related to corporate policies. The conduct that prompted this review does not relate to, and does not impact, the Company’s financial statements or financial"
+P107,credibility,documented,named,named,Filing says the leader violated the Guiding Principles and Code of (Conduct); the excerpt is truncated and never states the specific conduct.,,documented,A1: company filing excerpt in packet,"Company filing excerpt: [COMPANY] Corporation (the “Company”) terminated the employment of [LEADER] as Senior Vice President, President of A. [LEADER] termination is related to an internal investigation initiated in the fourth quarter of [DATE] by the Company, with the assistance of outside counsel and under the oversight of the Board of Directors, which concluded that Mr. [LEADER] violated the Company’s Guiding Principles and Code of"
+P108,conduct_type_2,NONE,HARASS,HARASS,"Alleged racist/classist rant, reported via a lawsuit; unclear whether it was recorded or spread widely, so VIRAL is a judgment call. No firm response shown.",Unclear whether the rant was public or internal.,NONE,"A3: same act re-described or a consequence of it, not a second type (the rant itself)","Headline: [COMPANY] VP Slammed In Lawsuit After Alleged Racist, Classist Rant About Coworkers And Products"
+P112,conduct_type_2,NONE,REL,AFFAIR,"Dating a company employee is reported, but no policy breach is stated, so severity is 1; the sourcing is unspecified, so anonymous was chosen as the default.",New partner was an employee but no policy breach reported.,NONE,"A3: same act re-described or a consequence of it, not a second type","Headline: [COMPANY] co-founders, husband and wife, split then comes 'a new romance'
+Headline: [OTHER COMPANY] founder dumps [COMPANY] co-founder after he starts dating [COMPANY] employee
+Headline: [COMPANY] [LEADER] Splits With Wife"
+P120,firm_response,acknowledge,investigate,investigate,"Conduct described only as ""unspecified inappropriate behavior""; an investigation is mentioned in one headline and the exit is reported.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: articles [COMPANY] s north american chief exits after inappropriate behavior
+Headline: head [COMPANY] north america leaving immediately inappropriate behavior
+Headline: nation now [COMPANY] north america president [LEADER] out for unspecified inappropriate behavior 34cc 4f6c abd8
+Headline: money cars [COMPANY] north america president [LEADER] out unspecified inappropriate behavior
+Headline: [COMPANY] [LEADER] president investigation inappropriate behavior
+Headline: cmo strategy [COMPANY] exec leaves inappropriate behavior"
+P122,severity,3,2,2,"Firm itself says it investigated and the probe did not support the allegation of inappropriate touching of a former employee; no lawsuit or criminal charge is mentioned, so severity is a judgment call.",Firm investigated and found the allegation unsupported.,3,"A5: accuser's allegation of sexual misconduct/harassment = civil allegation (made, though not supported)","Headline: [COMPANY] Probed Harassment Claim Against CEO [LEADER]
+Headline: [COMPANY] Says CEO Was Investigated Over Sexual Misconduct Claim But Probe ""Did Not Support the Allegation""
+Headline: [COMPANY] probed, cleared CEO on misconduct allegation
+Headline: [COMPANY] says investigation did not support allegation that CEO [LEADER] inappropriately touched former employee"
+P122,firm_response,deny,investigate,deny,"Firm itself says it investigated and the probe did not support the allegation of inappropriate touching of a former employee; no lawsuit or criminal charge is mentioned, so severity is a judgment call.",Firm investigated and found the allegation unsupported.,deny,A2: the firm says its probe did not support the allegation,"Headline: [COMPANY] Probed Harassment Claim Against CEO [LEADER]
+Headline: [COMPANY] Says CEO Was Investigated Over Sexual Misconduct Claim But Probe ""Did Not Support the Allegation""
+Headline: [COMPANY] probed, cleared CEO on misconduct allegation
+Headline: [COMPANY] says investigation did not support allegation that CEO [LEADER] inappropriately touched former employee"
+P124,credibility,documented,named,documented,Remarks on Holocaust deniers criticised; no firm response or rule breach shown. Credibility coded as named since the leader's own remarks are reported publicly.,,documented,A1: leader's own public words are the conduct or admit it,"Headline: [LEADER] faces backlash for comments on Holocaust deniers
+Headline: [LEADER] at center of Holocaust denial controversy
+Headline: [COMPANY] CEO [LEADER] Draws Fire Over Holocaust Remarks
+Headline: [LEADER] criticised for 'highly problematic' Holocaust denial remarks"
+P125,credibility,documented,named,named,"The CEO defends a company campaign that drew backlash. It is not clearly the leader's own remark, but it is the closest fit to VIRAL.",Backlash is to a company campaign the leader championed.,documented,A1: leader's own public words are the conduct or admit it (his defence of the campaign),"Headline: [COMPANY] CEO defends aposRace Togetherapos after backlash
+Headline: [COMPANY] ceo defends race together after backlash
+Headline: mar [COMPANY] ceo defends race together after backlash
+Headline: wire headlines [COMPANY] ceo defends race together after backlash 18d0 87c2
+Headline: business [COMPANY] ceo defends race together after backlash 88f5 58ec
+Headline: markets [COMPANY] ceo defends race together push after swift backlash"
+P125,firm_response,none,acknowledge,none,"The CEO defends a company campaign that drew backlash. It is not clearly the leader's own remark, but it is the closest fit to VIRAL.",Backlash is to a company campaign the leader championed.,none,"A2: only the leader's own statement or departure, no firm response shown","Headline: [COMPANY] CEO defends aposRace Togetherapos after backlash
+Headline: [COMPANY] ceo defends race together after backlash
+Headline: mar [COMPANY] ceo defends race together after backlash
+Headline: wire headlines [COMPANY] ceo defends race together after backlash 18d0 87c2
+Headline: business [COMPANY] ceo defends race together after backlash 88f5 58ec
+Headline: markets [COMPANY] ceo defends race together push after swift backlash"
+P126,severity,1,2,2,Packet only describes the leader's resignation from all roles; the underlying conduct is never stated.,Filing gives no reason for the resignation.,2,A6: conduct_unspecified = 1 means severity 2,"Company filing excerpt: [LEADER], Chairman of the Board of Directors (the “Board”) of [COMPANY] and [COMPANY] Chief Executive Officer and President, resigned as Chairman, Chief Executive Officer and President of [COMPANY] and as a member of the Board, effective immediately. [LEADER] resignation from [COMPANY], [COMPANY] and Mr. [LEADER] Agreement Regarding Confidential Information and Proprietary Developments, which will continue in effect following his resignation, also contains various restrictive covenants, including covenants relating to non-solicitation, confidentiality, and cooperation. [LEADER] resignation from the Board. [LEADER] resignation (i) amend Section 3.2 of Article III to reduce the size of the Board from 11 to ten directors"
+P126,credibility,documented,named,named,Packet only describes the leader's resignation from all roles; the underlying conduct is never stated.,Filing gives no reason for the resignation.,documented,A1: company filing excerpt in packet,"Company filing excerpt: [LEADER], Chairman of the Board of Directors (the “Board”) of [COMPANY] and [COMPANY] Chief Executive Officer and President, resigned as Chairman, Chief Executive Officer and President of [COMPANY] and as a member of the Board, effective immediately. [LEADER] resignation from [COMPANY], [COMPANY] and Mr. [LEADER] Agreement Regarding Confidential Information and Proprietary Developments, which will continue in effect following his resignation, also contains various restrictive covenants, including covenants relating to non-solicitation, confidentiality, and cooperation. [LEADER] resignation from the Board. [LEADER] resignation (i) amend Section 3.2 of Article III to reduce the size of the Board from 11 to ten directors"
+P126,firm_response,none,acknowledge,acknowledge,Packet only describes the leader's resignation from all roles; the underlying conduct is never stated.,Filing gives no reason for the resignation.,none,"A2: the filing gives no reason, so no link to conduct","Company filing excerpt: [LEADER], Chairman of the Board of Directors (the “Board”) of [COMPANY] and [COMPANY] Chief Executive Officer and President, resigned as Chairman, Chief Executive Officer and President of [COMPANY] and as a member of the Board, effective immediately. [LEADER] resignation from [COMPANY], [COMPANY] and Mr. [LEADER] Agreement Regarding Confidential Information and Proprietary Developments, which will continue in effect following his resignation, also contains various restrictive covenants, including covenants relating to non-solicitation, confidentiality, and cooperation. [LEADER] resignation from the Board. [LEADER] resignation (i) amend Section 3.2 of Article III to reduce the size of the Board from 11 to ten directors"
+P128,firm_response,acknowledge,investigate,investigate,"Firm reviewed the CEO's relationship, found it improper, and imposed a pay cut and demotion; the partner's status is not specified.",Partner's role not stated.,acknowledge,"A2: firm forced out / fired / acted over the conduct (outcome beats investigate) (demotion, pay cut)","Headline: [COMPANY] Says [PERSON] to Lead [COMPANY] as CEO Relationship Probed
+Headline: [COMPANY] Demotes [COMPANY] Head for Improper Relationship
+Headline: [COMPANY] Names Executive Chairman for [COMPANY] as CEO's Relationship Reviewed
+Headline: [LEADER] Has Pay Cut After Probe in Latest [COMPANY] Setback
+Headline: [COMPANY] CEO Punished"
+P129,firm_response,acknowledge,investigate,investigate,Relationship with a subordinate; the firm ousted the leader after an ethics investigation.,,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),"Headline: [COMPANY] [LEADER] resigns after ethics investigation
+Headline: [COMPANY] CEO-elect [LEADER] resigns after ethics probe
+Headline: [COMPANY] Incoming CEO Resigns Over Relationship With Subordinate
+Headline: [COMPANY] ousts incoming CEO over alleged improper relationship"
+P130,credibility,documented,named,named,Company filing states the undisclosed relationships with colleagues violated policy after a board-led investigation; the leader resigned.,,documented,A1: company filing excerpt in packet,"Headline: [COMPANY] CEO [LEADER] Resigns Over Undisclosed Personal Relationships
+Headline: [COMPANY] Chairman & CEO [LEADER] Resigns Over Personal Relationships With Colleagues - [COMPANY] (BATS:[COMPANY])
+Headline: [COMPANY] CEO Resigns Over Undisclosed Personal Relationships
+Headline: [COMPANY] CEO resigns after failing to disclose personal relationships with colleagues
+Headline: [LEADER], [COMPANY] CEO, Resigns Over Undisclosed Relationships
+Company filing excerpt: [LEADER] also resigned from the Company’s Board of Directors (the “Board”), effective as of the Effective Date. [LEADER] resignation follows the conclusion of an investigation led by the Board and outside independent counsel that was launched in late August [DATE]. [LEADER] did not disclose personal relationships with colleagues, which violated Company policies, and stands in stark contrast to the Company’s values. The conduct was not related to and does not impact the Company’s strategy, financial performance, technology and market operations, reporting or internal controls. [LEADER] resignation without Good Reason. [LEADER] is otherwise contractually entitled to receive in connection with a voluntary termination of employment under the terms of his employment agreement and the award agreements governing his outstanding equity awards. [LEADER] resignation, the appointment of Fredric J. There are no"
+P131,conduct_type_2,NONE,POLICY,NONE,"CEO's online posts under a pseudonym bashing a rival; no rule breach or firm response is reported, so POLICY as a second type is tentative.","Pseudonymous posts, so 'own remark' but not under his name.",NONE,"A3: same act re-described or a consequence of it, not a second type","Headline: [COMPANY] CEO panned rival online
+Headline: [COMPANY] CEO [LEADER] wacky Web rants
+Headline: Using Pseudonym, [COMPANY] CEO Bashes [OTHER COMPANY]"
+P133,severity,3,2,3,"Sexual misconduct allegations; leader takes leave citing ""missteps"" (acknowledged). No lawsuit or criminal charge reported, so severity set at 2.",Leave announced via leader's own memo; no separate firm response shown.,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: articles [COMPANY] s [LEADER] on misconduct leave [OTHER COMPANY] says
+Headline: nation world [COMPANY] [COMPANY] animation executive [LEADER] to take a leave of absence citing missteps
+Headline: newsy [COMPANY] exec [LEADER] steps aside amid sexual misconduct claims
+Headline: business wp [COMPANY] animation guru [LEADER] takes leave after sexual misconduct allegations
+Headline: currency [COMPANY] animation head takes leave amid misconduct allegations
+Headline: [LEADER] [COMPANY] animation [COMPANY] sexual misconduct allegations"
+P133,credibility,documented,named,named,"Sexual misconduct allegations; leader takes leave citing ""missteps"" (acknowledged). No lawsuit or criminal charge reported, so severity set at 2.",Leave announced via leader's own memo; no separate firm response shown.,documented,A1: leader's own public words are the conduct or admit it (memo citing missteps),"Headline: articles [COMPANY] s [LEADER] on misconduct leave [OTHER COMPANY] says
+Headline: nation world [COMPANY] [COMPANY] animation executive [LEADER] to take a leave of absence citing missteps
+Headline: newsy [COMPANY] exec [LEADER] steps aside amid sexual misconduct claims
+Headline: business wp [COMPANY] animation guru [LEADER] takes leave after sexual misconduct allegations
+Headline: currency [COMPANY] animation head takes leave amid misconduct allegations
+Headline: [LEADER] [COMPANY] animation [COMPANY] sexual misconduct allegations"
+P133,firm_response,none,acknowledge,acknowledge,"Sexual misconduct allegations; leader takes leave citing ""missteps"" (acknowledged). No lawsuit or criminal charge reported, so severity set at 2.",Leave announced via leader's own memo; no separate firm response shown.,none,"A2: only the leader's own statement or departure, no firm response shown (leave announced in his own memo)","Headline: articles [COMPANY] s [LEADER] on misconduct leave [OTHER COMPANY] says
+Headline: nation world [COMPANY] [COMPANY] animation executive [LEADER] to take a leave of absence citing missteps
+Headline: newsy [COMPANY] exec [LEADER] steps aside amid sexual misconduct claims
+Headline: business wp [COMPANY] animation guru [LEADER] takes leave after sexual misconduct allegations
+Headline: currency [COMPANY] animation head takes leave amid misconduct allegations
+Headline: [LEADER] [COMPANY] animation [COMPANY] sexual misconduct allegations"
+P134,conduct_type_2,NONE,VIRAL,VIRAL,"Affair with TV anchor and divorce; one headline mentions leaked photos (""dick pics""), which is ambiguous as to whether it is the leader's own spreading content. No firm response or policy breach shown.",,NONE,"A3: same act re-described or a consequence of it, not a second type (photos leaked by others, not his post)","Headline: entertainment [COMPANY] founder [LEADER] relationship [PERSON] estranged wife hollywood mogul
+Headline: lifestyle [COMPANY] ceo [LEADER] announces divorce to make his affair with tv anchor public
+Headline: science and technology [COMPANY] ceo [LEADER] worlds richest man set to divorce wife [PERSON] amid reports of his affair with a tv anchorc
+Headline: [COMPANY] [LEADER] affair wife divorce
+Headline: celebrity [LEADER] [COMPANY] divorce dick pics photos scandal
+Headline: world donald trump wishes [COMPANY] founder [LEADER] luck in his divorce amid affair buzz"
+P134,credibility,documented,anonymous,anonymous,"Affair with TV anchor and divorce; one headline mentions leaked photos (""dick pics""), which is ambiguous as to whether it is the leader's own spreading content. No firm response or policy breach shown.",,documented,A1: leader's own public words are the conduct or admit it (his announcement),"Headline: entertainment [COMPANY] founder [LEADER] relationship [PERSON] estranged wife hollywood mogul
+Headline: lifestyle [COMPANY] ceo [LEADER] announces divorce to make his affair with tv anchor public
+Headline: science and technology [COMPANY] ceo [LEADER] worlds richest man set to divorce wife [PERSON] amid reports of his affair with a tv anchorc
+Headline: [COMPANY] [LEADER] affair wife divorce
+Headline: celebrity [LEADER] [COMPANY] divorce dick pics photos scandal
+Headline: world donald trump wishes [COMPANY] founder [LEADER] luck in his divorce amid affair buzz"
+P135,severity,3,2,2,Only allegations of sexual misconduct are reported; no lawsuit or criminal charge is mentioned. The resignation statement is treated as the firm acknowledging it.,Firm statement announced resignation; no response to allegations shown.,3,A5: accuser's allegation of sexual misconduct/harassment = civil allegation,"Headline: Casino mogul [LEADER] resigns as CEO of [COMPANY] according to statement
+Headline: [LEADER] resigns as CEO of [COMPANY] after sexual misconduct allegations"
+P135,firm_response,none,acknowledge,acknowledge,Only allegations of sexual misconduct are reported; no lawsuit or criminal charge is mentioned. The resignation statement is treated as the firm acknowledging it.,Firm statement announced resignation; no response to allegations shown.,none,A2: the firm's statement announced the resignation without addressing the allegations,"Headline: Casino mogul [LEADER] resigns as CEO of [COMPANY] according to statement
+Headline: [LEADER] resigns as CEO of [COMPANY] after sexual misconduct allegations"
+P136,credibility,named,anonymous,anonymous,"Packet only says code of conduct violation; the nature of the conduct, the source and any firm statement are not given.",,named,A1: public firm action with a stated reason (ousted over violation),Headline: [LEADER] exec ousted over code of conduct violation
+P136,firm_response,acknowledge,none,none,"Packet only says code of conduct violation; the nature of the conduct, the source and any firm statement are not given.",,acknowledge,A2: firm forced out / fired / acted over the conduct (outcome beats investigate),Headline: [LEADER] exec ousted over code of conduct violation
+P141,credibility,anonymous,documented,documented,"Headlines imply the leader's remarks or company sizing policy drew criticism, but the packet never states the leader's own words; VIRAL is a best fit, POLICY is possible.",Leader not named in packet; backlash targets brand sizing and sourcing is not shown.,anonymous,A1: only unattributed reports / unnamed accuser (the leader's words are not shown),"Headline: [COMPANY] Refuses To Make Clothes For Large Women
+Headline: Why Doesn't [COMPANY] Sell Larger Sizes For Women?"
+P143,firm_response,none,acknowledge,acknowledge,"Leader's own apology to staff admitting affairs and ties to [PERSON]; no policy breach or legal allegation reported. Firm response is the leader's own apology (foundation/staff), coded as acknowledge.","Apology was to foundation staff, not a firm response.",none,"A2: only the leader's own statement or departure, no firm response shown (apology to foundation staff)","Headline: [LEADER] admits he had affairs with two Russian women but insists they were not '[PERSON] victims' and he 'did nothing illicit' in apology to his employees
+Headline: [LEADER] apologizes to foundation for [PERSON] ties, says he 'saw nothing illicit'
+Headline: [LEADER] Apologizes to Staff Over [PERSON] Ties: 'Huge Mistake' – [OTHER COMPANY] | Latest Celebrity News, Pictures & Entertainment
+Headline: 'Did nothing illicit, saw nothing illicit': [LEADER] apologises over [PERSON] links
+Headline: [LEADER] apologizes over ties to [PERSON]
+Headline: 'Huge Mistake, I Apologize': [LEADER] Breaks Silence On Links With [PERSON], Billionaire Apologizes To Staff During Town Hall Meeting"
+P145,credibility,documented,named,named,Leader accuses tabloid of blackmail over intimate photos; no policy breach reported. Leader's own public accusation is the source; firm response not shown.,Leader is the alleged extortion victim; underlying conduct is the affair.,documented,A1: leader's own public words are the conduct or admit it (his public accusation),"Headline: [COMPANY] ceo [LEADER] accuses [OTHER COMPANY] publisher extortion
+Headline: high tech patron [COMPANY] [LEADER] accuse tabloid chantage sexpic
+Headline: world us [COMPANY] ceo [LEADER] accuses enquirer of blackmail over intimate photos articleshow
+Headline: us [COMPANY] founder [LEADER] accuses tabloid of extortion bid
+Headline: info monde detail [LEADER] le patron d [COMPANY] accuse le [OTHER COMPANY] de chantage
+Headline: en [COMPANY] ceo [LEADER] accuses [OTHER COMPANY] newspaper of blackmail a"

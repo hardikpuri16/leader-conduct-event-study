@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001169232-05-004808",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "d30ceb7792c9dfb404283fad3f95580c83217cdd5d7d00e8d1fc398a3b7fa2ea",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "John Walton, a Walmart director, died in an aircraft accident, so this is a death."
+ },
+ "called_utc": "2026-12-18T16:15:49+00:00"
+}

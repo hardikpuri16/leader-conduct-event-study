@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-08-027466",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "db316381787b591c5f7bbd610e5e29f8854a9f495f7951c78794e57ec2383a19",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "A Varian board member, Steven Leibel, died unexpectedly on February 7, 2008, and the packet gives no sign of misconduct."
+ },
+ "called_utc": "2026-12-18T16:16:27+00:00"
+}

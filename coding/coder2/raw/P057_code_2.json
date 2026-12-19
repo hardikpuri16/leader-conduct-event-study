@@ -1,0 +1,134 @@
+{
+ "packet_id": "P057",
+ "task": "code_2",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "80506c1eac13e815b32e3b55b085aad333f501abe9c06ce4ffdce3b91e193b55",
+ "seconds": 3.3,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "VIRAL",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 1,
+  "credibility": "documented",
+  "firm_response": "acknowledge",
+  "comment": "Leader's own Instagram post with racial slur/meme; firm fired him. Severity 1 as no formal rule breach is stated, though the firing could imply a policy violation."
+ },
+ "cost_usd_reported": 0.0042011,
+ "called_utc": "2026-11-23T10:04:08+00:00",
+ "cli_output": {
+  "duration_api_ms": 1928,
+  "stop_reason": "tool_use",
+  "session_id": "c9fb0b6d-9f54-489d-97e4-329005e8aef6",
+  "total_cost_usd": 0.0042011,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 340,
+   "cache_read_input_tokens": 1871,
+   "output_tokens": 265,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 340,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 265,
+     "cache_read_input_tokens": 1871,
+     "cache_creation_input_tokens": 340,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 340
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 265,
+    "cacheReadInputTokens": 1871,
+    "cacheCreationInputTokens": 340,
+    "webSearchRequests": 0,
+    "costUSD": 0.0042011,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 340,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"VIRAL\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":1,\"credibility\":\"documented\",\"firm_response\":\"acknowledge\",\"comment\":\"Leader's own Instagram post with racial slur/meme; firm fired him. Severity 1 as no formal rule breach is stated, though the firing could imply a policy violation.\"}",
+  "structured_output": {
+   "conduct_type": "VIRAL",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 1,
+   "credibility": "documented",
+   "firm_response": "acknowledge",
+   "comment": "Leader's own Instagram post with racial slur/meme; firm fired him. Severity 1 as no formal rule breach is stated, though the firing could imply a policy violation."
+  },
+  "ttft_ms": 2214,
+  "type": "result",
+  "duration_ms": 2233,
+  "uuid": "50122b4b-39f8-4149-b3b8-1cbac6bb0158",
+  "ttft_stream_ms": 970,
+  "time_to_request_ms": 305,
+  "first_content_frame_ms": 970,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

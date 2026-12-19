@@ -1,0 +1,17 @@
+{
+ "packet_id": "PG18",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1a5b27acff36842036e1a14fbcbc957f253c8cd94c5deda615850bb82aa1c65e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO hospitalized after an apparent stroke, a named serious diagnosis; no departure announced in the packet."
+ },
+ "called_utc": "2026-12-18T16:14:29+00:00"
+}

@@ -1,0 +1,42 @@
+# Based on research.gitignore (research-paper-writing skill). Read `git status --ignored` after changing it.
+
+# --- secrets: .env holds API keys and the EDGAR contact; .env.example (empty values) is committed ---
+.env
+.env.*
+!.env.example
+
+# --- licensed data and anything computed from it at row level (CRSP, Compustat, ExecuComp via WRDS) ---
+data/raw/
+data/interim/
+data/sealed/
+data/comparison_list_locked.csv
+*.parquet
+
+# --- logs with local paths or account details (download log, BigQuery cost log) ---
+logs/*.jsonl
+logs/*.log
+
+# --- Python ---
+.venv*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- LaTeX build files (paper.tex and paper.pdf are committed) ---
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# --- local only: old drafts, tool output, links into the private writing skill ---
+paper/archive/
+graphify-out/
+paper/WRITING_GUIDE.md
+paper/RECRUITER_GUIDE.md
+
+# --- OS and editors ---
+.DS_Store
+.vscode/
+.idea/

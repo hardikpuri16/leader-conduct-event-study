@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000915913-20-000032",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3d166a87428abf2e5fca77b19db54d944e70c0552d666089a29d6f9e9d7b21eb",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO/chair retires for health reasons and discloses a non-Hodgkin's lymphoma diagnosis, announced together with his departure."
+ },
+ "called_utc": "2026-12-18T16:15:06+00:00"
+}

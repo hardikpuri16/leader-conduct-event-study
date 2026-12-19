@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW010",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "829b453109f36f431b1059436ae89f7fb99a9c2b52cdba1e3fe32ba945a02a0a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that the co-founder Mel Simon died at 82."
+ },
+ "called_utc": "2026-12-18T16:12:19+00:00"
+}

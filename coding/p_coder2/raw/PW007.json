@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW007",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "80ca67ac3efc1e4c0ab76e4c7e9f5fc74eb35a4d6e34f5ca47d5778075ff3654",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The headline reports that the AMD co-founder died, and the packet gives no sign of misconduct."
+ },
+ "called_utc": "2026-12-18T16:16:30+00:00"
+}

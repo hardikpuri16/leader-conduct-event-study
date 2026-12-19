@@ -1,0 +1,130 @@
+{
+ "packet_id": "P124",
+ "task": "recog",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "d6b9f85997f7a0eecc3d2c8d53b4af423f57883b66f4f859dfd687c008f995a5",
+ "seconds": 3.9,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "company_guess": "Facebook (Meta Platforms)",
+  "ticker_guess": "META",
+  "leader_guess": "Mark Zuckerberg",
+  "year_guess": 2018,
+  "confidence": 85
+ },
+ "cost_usd_reported": 0.0055111000000000005,
+ "called_utc": "2026-11-23T10:18:55+00:00",
+ "cli_output": {
+  "duration_api_ms": 2333,
+  "stop_reason": "tool_use",
+  "session_id": "15e173b3-bd5a-427a-b5bf-d340b5c0b986",
+  "total_cost_usd": 0.0055111000000000005,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 714,
+   "cache_read_input_tokens": 811,
+   "output_tokens": 257,
+   "output_tokens_details": {
+    "thinking_tokens": 83
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 714,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 257,
+     "cache_read_input_tokens": 811,
+     "cache_creation_input_tokens": 714,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 714
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 257,
+    "cacheReadInputTokens": 811,
+    "cacheCreationInputTokens": 714,
+    "webSearchRequests": 0,
+    "costUSD": 0.0055111000000000005,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 83,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 714,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"company_guess\":\"Facebook (Meta Platforms)\",\"ticker_guess\":\"META\",\"leader_guess\":\"Mark Zuckerberg\",\"year_guess\":2018,\"confidence\":85}",
+  "structured_output": {
+   "company_guess": "Facebook (Meta Platforms)",
+   "ticker_guess": "META",
+   "leader_guess": "Mark Zuckerberg",
+   "year_guess": 2018,
+   "confidence": 85
+  },
+  "ttft_ms": 2243,
+  "type": "result",
+  "duration_ms": 2920,
+  "uuid": "b9a8885e-03a8-4537-a82f-19e5dcfff21c",
+  "ttft_stream_ms": 1389,
+  "time_to_request_ms": 585,
+  "first_content_frame_ms": 1389,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

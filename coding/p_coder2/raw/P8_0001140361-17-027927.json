@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001140361-17-027927",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "540992d6883e6f11df76222097cf573f89d1d8eb11f92109db52188f45526b33",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO Mark Light retires due to health reasons/health issues, which counts as ILLNESS, and he leaves the role in the same announcement."
+ },
+ "called_utc": "2026-12-18T16:14:37+00:00"
+}

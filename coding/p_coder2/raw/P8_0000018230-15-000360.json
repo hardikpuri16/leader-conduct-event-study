@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000018230-15-000360",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "7d9883e8ea12cc21a2dbb4c4da1197c634d86a6f1094db71933dfd0db83fc8f2",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Group president disclosed an ALS diagnosis and is retiring for health reasons, effective early 2016, as part of the same announcement."
+ },
+ "called_utc": "2026-12-18T16:16:18+00:00"
+}

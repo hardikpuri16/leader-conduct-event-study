@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW017",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1349af1a76d4df92b456c87eae59ce44acafc959ae9656d2f45728e99a0c74e0",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports the Citrix co-founder died in Florida; no misconduct is indicated."
+ },
+ "called_utc": "2026-12-18T16:18:02+00:00"
+}

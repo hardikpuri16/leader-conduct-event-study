@@ -1,0 +1,27 @@
+\begin{table}[tbp]
+\centering\linespread{1}\selectfont
+{\normalsize Table 4: Severity of Conduct and the Price Reaction (H2)}\par\medskip
+\footnotesize
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Variable & From July 2015 & Year effects & Clean only & All years & All years, clean \\
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+Severity (1--4) & \textminus{}1.46 & \textminus{}1.41 & \textminus{}0.42 & \textminus{}0.85 & \textminus{}0.05 \\
+ & (0.055) & (0.105) & (0.753) & (0.146) & (0.932) \\
+Founder CEO & +0.87 & +0.80 & +1.20 & +0.08 & +0.36 \\
+ & (0.346) & (0.422) & (0.374) & (0.944) & (0.692) \\
+Media share (SD) & \textminus{}0.89 & \textminus{}0.81 & \textminus{}0.62 &  &  \\
+ & (0.046) & (0.413) & (0.299) &  &  \\
+Log market value & \textminus{}0.93 & \textminus{}0.86 & \textminus{}0.68 & \textminus{}0.84 & \textminus{}0.45 \\
+ & (0.007) & (0.096) & (0.049) & (0.014) & (0.125) \\
+Time effects & Period & Year & Period & Period & Period \\
+Observations & 47 & 47 & 26 & 55 & 33 \\
+Firms & 24 & 24 & 21 & 31 & 27 \\
+R\textsuperscript{2} & 0.35 & 0.41 & 0.15 & 0.26 & 0.07 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize OLS regressions of the market-model CAR[\textminus{}1, +1] (percentage points) on first reports in the core tier by core leaders. Column (1) is the primary specification, fixed in advance, on events from July 2015, when media share becomes available; column (2) replaces period dummies (2005--14, 2015--19, 2020--25) with year fixed effects; columns (3) and (5) keep clean events only; columns (4) and (5) use all years without media share. Severity runs from 1 (embarrassing only) to 4 (criminal); Founder CEO is 1 if the leader founded the firm; Media share is the share of the firm's news coverage naming the leader, standardized within period; Log market value is measured on day \textminus{}30. Wild-cluster restricted bootstrap p-values (Webb weights, 9,999 draws, clustered by firm) in parentheses.\end{minipage}
+\end{table}

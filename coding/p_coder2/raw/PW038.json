@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW038",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "b80a98229d8802456690e122819f3984e58e153d4115afcc25913a483051d860",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Wayne Huizenga, who led Waste Management, died at 80."
+ },
+ "called_utc": "2026-12-18T16:17:45+00:00"
+}

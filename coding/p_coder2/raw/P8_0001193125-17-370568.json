@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-17-370568",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "f1706b44b2b9576b96c7b9eb1b4339adfa985044f6ac94d0f3ebab946e441bc4",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO on medical leave due to complications from a recent illness, with no diagnosis disclosed and an acting CEO named temporarily."
+ },
+ "called_utc": "2026-12-18T16:13:28+00:00"
+}

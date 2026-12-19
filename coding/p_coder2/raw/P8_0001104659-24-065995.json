@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001104659-24-065995",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "73f595d427b9808f6d2691a615509fe9c6c54004a589c2a48b5209a05901bd26",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO disclosed he is undergoing cancer treatment, a named serious diagnosis, and intends to remain in his roles."
+ },
+ "called_utc": "2026-12-18T16:12:23+00:00"
+}

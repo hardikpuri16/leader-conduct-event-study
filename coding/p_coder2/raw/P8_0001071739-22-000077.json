@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001071739-22-000077",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "6f0dfbf0522d9c90bc4edf1738a8013fe114e0fe8dd37cc5c14c894adc2ebff4",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Chairman/CEO takes a medical leave for an undiagnosed \"treatable medical condition\"; no named diagnosis, and he is temporarily away, not leaving."
+ },
+ "called_utc": "2026-12-18T16:12:38+00:00"
+}

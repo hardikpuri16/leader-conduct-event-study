@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001104659-08-005183",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "ac238451e5360a5e9e61bb06e60e8629ce9800da21bffa01d1f2ebd2bb832421",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The SEC filing says Chairman Richard Darman died on January 25, 2008."
+ },
+ "called_utc": "2026-12-18T16:14:50+00:00"
+}

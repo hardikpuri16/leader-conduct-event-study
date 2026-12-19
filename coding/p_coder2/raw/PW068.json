@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW068",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3302d04bac2d82826eac3f576b0f072be164d6c8fc471ed5bff3ea8b98ab21d6",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports that Charles Weissmann, a molecular biologist tied to Biogen, died."
+ },
+ "called_utc": "2026-12-18T16:17:59+00:00"
+}

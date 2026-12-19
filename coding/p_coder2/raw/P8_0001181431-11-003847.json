@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001181431-11-003847",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "d8588f3538baa444b08037926d95ca0230c684e1d108408b92f2de82e3323f48",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO granted a medical leave of absence to focus on his health with no diagnosis disclosed, and he remains involved in major decisions."
+ },
+ "called_utc": "2026-12-18T16:13:35+00:00"
+}

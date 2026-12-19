@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW048",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "ea16d9856996a7672745a13a1f4d0a48f105c78a02f676919ee48ceda5e63b28",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports the company's founder died at age 95."
+ },
+ "called_utc": "2026-12-18T16:15:39+00:00"
+}

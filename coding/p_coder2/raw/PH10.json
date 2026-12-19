@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH10",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "573b4f4efb03a183775f6e0c5da1165600351f4e5f2782999119dfa0af501b2e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "UNCLEAR",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headlines only show an F-35 head temporarily taking over aeronautics; no reason such as illness or leave is given."
+ },
+ "called_utc": "2026-12-18T16:19:04+00:00"
+}

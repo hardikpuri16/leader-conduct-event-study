@@ -1,0 +1,13 @@
+Variable,From July 2015,Year effects,Clean only,All years,"All years, clean"
+Severity (1–4),−1.46,−1.41,−0.42,−0.85,−0.05
+,(0.055),(0.105),(0.753),(0.146),(0.932)
+Founder CEO,+0.87,+0.80,+1.20,+0.08,+0.36
+,(0.346),(0.422),(0.374),(0.944),(0.692)
+Media share (SD),−0.89,−0.81,−0.62,,
+,(0.046),(0.413),(0.299),,
+Log market value,−0.93,−0.86,−0.68,−0.84,−0.45
+,(0.007),(0.096),(0.049),(0.014),(0.125)
+Time effects,Period,Year,Period,Period,Period
+Observations,47,47,26,55,33
+Firms,24,24,21,31,27
+R²,0.35,0.41,0.15,0.26,0.07

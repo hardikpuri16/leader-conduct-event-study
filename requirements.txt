@@ -1,0 +1,12 @@
+pandas>=2.2
+requests>=2.32
+openpyxl>=3.1
+python-dotenv>=1.0
+pyarrow>=16
+lxml>=5
+google-cloud-bigquery
+db-dtypes
+google-cloud-bigquery-storage
+exchange_calendars  # NYSE trading days incl. special closures (event-date rules, codebook §7)
+matplotlib>=3.8  # Phase 5 figures
+python-docx>=1.1  # Phase 5 Word export

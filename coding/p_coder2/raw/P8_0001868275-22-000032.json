@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001868275-22-000032",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8089ac7f465e106ffe763c6525c54beb8bb0cb9d3b404b2785a3dcf862f46de4",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Board director Rhonda Ferguson passed away unexpectedly, per the SEC filing."
+ },
+ "called_utc": "2026-12-18T16:16:23+00:00"
+}

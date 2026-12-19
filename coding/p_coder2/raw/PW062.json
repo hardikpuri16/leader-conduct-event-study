@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW062",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8a4b3adbccdba64b892af5478c7100c433e4951aaf7407e23f1c0f5a807c8052",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports that Bernie Marcus died at 95."
+ },
+ "called_utc": "2026-12-18T16:16:43+00:00"
+}

@@ -1,0 +1,134 @@
+{
+ "packet_id": "P030",
+ "task": "code_1",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "ca1d0c30cbc139855eea8d4b93a0e458b7622bea1c20c853487f58fe57daad16",
+ "seconds": 3.8,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "POLICY",
+  "conduct_type_2": null,
+  "conduct_unspecified": 1,
+  "severity": 1,
+  "credibility": "documented",
+  "firm_response": "none",
+  "comment": "Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only."
+ },
+ "cost_usd_reported": 0.005784900000000001,
+ "called_utc": "2026-11-23T09:58:03+00:00",
+ "cli_output": {
+  "duration_api_ms": 2096,
+  "stop_reason": "tool_use",
+  "session_id": "dc9c32ee-cdec-4ed7-a42c-b3084b7e1777",
+  "total_cost_usd": 0.005784900000000001,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 720,
+   "cache_read_input_tokens": 1509,
+   "output_tokens": 275,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 720,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 275,
+     "cache_read_input_tokens": 1509,
+     "cache_creation_input_tokens": 720,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 720
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 275,
+    "cacheReadInputTokens": 1509,
+    "cacheCreationInputTokens": 720,
+    "webSearchRequests": 0,
+    "costUSD": 0.005784900000000001,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 720,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"POLICY\",\"conduct_type_2\":null,\"conduct_unspecified\":1,\"severity\":1,\"credibility\":\"documented\",\"firm_response\":\"none\",\"comment\":\"Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only.\"}",
+  "structured_output": {
+   "conduct_type": "POLICY",
+   "conduct_type_2": null,
+   "conduct_unspecified": 1,
+   "severity": 1,
+   "credibility": "documented",
+   "firm_response": "none",
+   "comment": "Packet does not describe the leader's conduct; backlash concerns the hosting decision itself, and no rule breach is reported. Cast members' posts (since deleted) are the source. Severity 1 as embarrassing only."
+  },
+  "ttft_ms": 2701,
+  "type": "result",
+  "duration_ms": 2728,
+  "uuid": "4378dced-2abd-4b86-bd97-c5d33f9bdd51",
+  "ttft_stream_ms": 1420,
+  "time_to_request_ms": 631,
+  "first_content_frame_ms": 1420,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

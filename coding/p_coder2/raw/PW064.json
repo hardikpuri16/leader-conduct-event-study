@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW064",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "85e220541e1857af668fd7cddb46b11bbd2bb1191deac63a40602e077de30a3a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that FedEx founder Frederick Smith died at 80."
+ },
+ "called_utc": "2026-12-18T16:12:16+00:00"
+}

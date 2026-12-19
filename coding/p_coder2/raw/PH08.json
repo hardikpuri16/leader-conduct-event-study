@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH08",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "e242488ed70147edbc6c9e231f52c9264197811c50d4f1414d86f9b88178bd53",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline discloses a named cancer diagnosis (non-Hodgkin's lymphoma returned), with no indication of leaving the role."
+ },
+ "called_utc": "2026-12-18T16:18:57+00:00"
+}

@@ -1,0 +1,28 @@
+Step,Events
+"Panel A: Conduct sample, 2005–2025",
+Screened events on the locked list,179
+  Excluded: outside the scope rules,18
+"  Excluded: borderline case, ruled out by the author",9
+  Excluded: firm not in the S&P 500 on day 0,4
+  Excluded: fails the two-source rule,3
+  Excluded: split into separate events,1
+  Excluded: withdrawn,1
+Included events,143
+"  Dated in 2026, after the end of CRSP data",11
+  Fewer than 120 estimation-window returns,2
+"Events with returns, all stages",130
+First reports with returns,113
+"  Core tier, core leader",55
+"  Headline sample (core tier, core leader, clean)",33
+"Panel B: Comparison sample of ordinary CEO departures, 2005–2023",
+"S&P 500 CEO departures in the Gentry et al. (2021) data, codes 1–3, 5 and 6",782
+"  Excluded: planned, or timing unknown",70
+  Excluded: outside 2005–2023,15
+  Excluded by hand check: interim or returning CEO,4
+  Excluded by hand check: exit under a pending takeover,4
+  Excluded by hand check: data error,1
+  Excluded: already in the conduct sample,1
+Included departures,687
+  Linked to CRSP,686
+Departures with returns,683
+  Of which forced,229

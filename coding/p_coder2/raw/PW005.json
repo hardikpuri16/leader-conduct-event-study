@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW005",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "b94d3793b5dacdfd67c6be95f3ab7b861298030af22803609f987bc071142a89",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports that co-founder Martin Kimmel died at 92, with no sign of misconduct."
+ },
+ "called_utc": "2026-12-18T16:18:05+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW053",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "ff5c1864fd6f7b038ee233763cd7a6b439236c2b744388b9f79db59931cafe3e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The headline announces the passing of the co-founder and chairman emeritus, so the leader died."
+ },
+ "called_utc": "2026-12-18T16:16:02+00:00"
+}

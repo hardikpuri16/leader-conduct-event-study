@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW045",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "02e4fb707975aacce35e3bdfc02b1b63b6bdc827d757c1f0dd60d9d74e3859a6",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report the Royal Caribbean founder Arne Wilhelmsen died at age 90, with no sign of misconduct."
+ },
+ "called_utc": "2026-12-18T16:18:15+00:00"
+}

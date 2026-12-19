@@ -1,0 +1,597 @@
+packet_id,packet_kind,text
+P001,headlines,"Headline: [LEADER] wants to save Western civilization from empathy
+Headline: Fact Check: Yes, [LEADER] said 'The fundamental weakness of Western civilization is empathy.' Here's context"
+P002,headlines,"Headline: [LEADER] Steps Down at [COMPANY]
+Headline: [COMPANY] CEO resigns in latest top level change at [COMPANY] owner
+Headline: CEO of luxury brands [COMPANY] and [COMPANY] resigns amid claim he posed as photographer to lure woman
+Headline: [COMPANY] Had Opened Probe Into CEO [LEADER] Prior to His Resignation
+Headline: [COMPANY] board had opened probe into CEO [LEADER] before he resigned
+Headline: [COMPANY] CEO resigns amid internal investigation: source"
+P003,headlines,"Headline: [LEADER] Calls Relationship With [PERSON] 'a Mistake', Says Divorce From [PERSON] is 'Sad Milestone'
+Headline: [LEADER]: My [PERSON] relationship was a huge mistake
+Headline: [LEADER] says [PERSON] relationship was 'a huge mistake'
+Headline: [LEADER] says relationship with [PERSON] was 'huge mistake'
+Headline: What Was the Real Relationship Between [PERSON] and [LEADER]?
+Headline: What Was Real Relationship Between [PERSON] and [LEADER]?"
+P004,headlines,"Headline: [LEADER] denies he sexually harassed flight attendant on private jet
+Headline: [LEADER] ""Challenge To This Liar"" After Sex Harassment Allegation
+Headline: [LEADER] denies sexually harassing flight attendant on private jet
+Headline: [LEADER] denies he sexually harassed flight attendant on private jet
+Headline: Reveal tattoo, scars on my body: [LEADER] challenges sexual abuse accuser
+Headline: [LEADER] denies exposing himself and sexually harassing [COMPANY] flight attendant"
+P005,headlines,"Headline: [LEADER] Vs [LEADER]: [LEADER] accuses [LEADER] of delaying cage fight, suggests moving on, [LEADER] calls him out"
+P006,headlines,"Headline: Report: [COMPANY] CEO Spent Over $1M to Redecorate Office
+Headline: Former [COMPANY] boss ousted in bitter bank battle"
+P007,headlines,"Headline: Why Is [LEADER] Stepping Down From Her Leadership Role at [COMPANY]?
+Headline: After COO [LEADER] exit, [COMPANY] now investigating her use of company resources
+Headline: [COMPANY] Investigation Into [LEADER] Use Of Company Resources Reaches Back Several Years, Report Says
+Headline: [COMPANY] lawyers are reportedly investigating [LEADER] use of company resources
+Headline: [COMPANY] investigating [LEADER] use of [COMPANY] resources going back years: report
+Headline: [COMPANY] investigates [LEADER] use of company resources: Report"
+P008,headlines,"Headline: [COMPANY] CFO resigns over ""personal conduct"" issues
+Headline: [COMPANY] CFO [LEADER] steps down over personal conduct issue"
+P009,headlines,"Headline: ""Inevitable"" compra de [COMPANY]: El meme de [LEADER] con Trump y Kanye
+Headline: [LEADER] posts then deletes a meme showing him, Trump, and Kanye West as the Three Musketeers, each with their own social network
+Headline: [LEADER] Deletes Trump, Kanye West Alliance Meme
+Headline: Three Horsemen of the Idiot-pocalypse in [LEADER] New Meme
+Headline: [LEADER] Deletes Meme of Him, Trump, Ye As Three Musketeers
+Headline: [LEADER] Tweets, Deletes 'Dragon Ball Z' Meme Featuring Himself and Kanye West"
+P010,headlines,"Headline: [LEADER] CFO Arrested for Public Intoxication, Criminal Trespassing
+Headline: [COMPANY] CFO [LEADER] Charged With Public Intoxication
+Headline: [COMPANY] CFO arrested after drunkenly entering random woman's home and sleeping in her bed, police say
+Headline: [COMPANY] CFO arrested for public intoxication, trespassing
+Headline: [LEADER] CFO Arrested for Public Intoxication and Trespassing – NBC New York
+Headline: [LEADER] CFO Arrested for Public Intoxication and Trespassing – NBC4 Washington"
+P011,headlines,"Headline: [COMPANY] CEO [LEADER] investigated for alleged misconduct
+Headline: [COMPANY] confirms probe of alleged CEO misconduct
+Headline: [COMPANY] launches investigation into CEO [LEADER]
+Headline: [COMPANY] investigates possible misconduct by CEO
+Headline: [COMPANY] railroad says its CEO is under investigation for alleged ethical lapses
+Headline: [COMPANY] Investigates Misconduct Allegations Against CEO [LEADER]"
+P012,headlines+8k,"Headline: [COMPANY] CEO steps down after relationship with employee
+Headline: [COMPANY] CEO [LEADER] Fired After Engaging in Relationship With Employee: Company
+Headline: [COMPANY] CEO pushed out after relationship with employee
+Headline: [COMPANY] fires CEO over relationship with employee
+Headline: [COMPANY] fires CEO [LEADER] over relationship with employee
+Headline: [COMPANY] CEO leaves company over consensual relationship with employee; new CEO named
+Company filing excerpt: [LEADER], which provides that he will be eligible for the severance benefits contemplated by the Company’s benefit plans upon a termination of employment. [LEADER] has agreed to a release of claims in favor of the Company, to cooperate with the Company following his termination and to various restrictive covenants, including nonsolicitation of employees and non-interference with business partners for two years post-termination and perpetual confidentiality and nondisparagement"
+P013,headlines,"Headline: [LEADER] Has Used Illegal Drugs, Worrying Leaders at [COMPANY] and [COMPANY]
+Headline: [LEADER] 'unhinged' behaviour raised concerns about drug use among [COMPANY] executives: [OTHER COMPANY]
+Headline: [LEADER] denies using illegal drugs after report about colleagues' concerns"
+P014,headlines,"Headline: world the latest public figure to face backlash from his tweets [COMPANY] ceo [LEADER]
+Headline: viral [COMPANY] boss [LEADER] criticised for burma tweets
+Headline: n Technology 1zjb796vxi [COMPANY] CEO [LEADER] is facing backlash for
+Headline: n Lifestyle 1zjb79739p [COMPANY] chief [LEADER] faces backlash after promoting
+Headline: business technology [LEADER] posting about burma on [COMPANY] is accused of being tone deaf
+Headline: [PERSON] [COMPANY] investigators minutes"
+P015,headlines+8k,"Headline: [COMPANY] says CEO [LEADER] has resigned
+Headline: [COMPANY] ousts long-time CEO after investigation over personal conduct
+Headline: [COMPANY] Chairman and CEO resigns following investigation into personal conduct
+Headline: [COMPANY] ousts CEO after investigation
+Headline: [COMPANY] CEO [LEADER] Resigns After Investigation Into Personal Conduct
+Headline: [COMPANY] CEO announces resignation after ethics investigation into personal conduct
+Company filing excerpt: On [DATE], the Company announced that [LEADER], the Company’s Chairman and Chief Executive Officer, has resigned from those positions, effective immediately. On [DATE], the Board of Directors (the “Board”) was made aware of certain personal conduct by Mr. [LEADER] and immediately retained outside independent counsel to conduct an investigation, which was overseen by a special Board committee. [LEADER] conduct is not related to the Company’s financial performance, operations or reporting, and it did not involve any [COMPANY] associates. [LEADER] will retain any equity awards that, as of the resignation date, are fully vested pursuant to their terms or for which the performance period is complete. The Board has formed a Search Committee and engaged a nationally recognized firm to conduct a search for the Company’s next Chief Executive Officer. There are no family"
+P016,headlines,"Headline: [OTHER COMPANY] cofounder calls on [LEADER] to resign after [COMPANY] CEO calls antisemitic tweet 'the actual truth'
+Headline: Backlash spreads over [LEADER] endorsement of antisemitic post
+Headline: White House blasts [LEADER] for promoting 'antisemitic and racist hate'
+Headline: Backlash spreads over [LEADER] endorsement of antisemitic post | Tribune
+Headline: 'It Was An Honour...' [LEADER] Apologises For Not Meeting Piyush Goyal At [COMPANY] Factory
+Headline: [LEADER]: 'My apologies ...' [LEADER] regrets missing out Piyush Goyal's [COMPANY] factory visit, says he looks forward to meeting commerce minister later"
+P017,headlines,"Headline: [COMPANY] CEO [LEADER] sparks fury from activists after 'calling the fossil fuel divestment movement ''stupid''' - as Hamilton College students accuse him of offering a 'racially-charged sentiment' during talk
+Headline: [COMPANY] CEO [LEADER] is accused of 'blatant ignorance and disrespect' by students at his alma mater
+Headline: [COMPANY] CEO [LEADER] accused of 'disrespect'
+Headline: [COMPANY] CEO [LEADER] Faces Backlash Amidst Bank's Struggles and Internal Criticisms"
+P018,headlines,"Headline: report [COMPANY] ceo [LEADER] accused of sexual misconduct
+Headline: [COMPANY] CORPORATION [COMPANY] probes misconduct claims against CEO [LEADER] amid legal battle
+Headline: [COMPANY] CORPORATION [COMPANY] Board to Probe Allegations of Misconduct by CEO [LEADER] 3rd Update
+Headline: [COMPANY] CORPORATION [COMPANY] to Investigate Allegations of Sexual Harassment Against CEO [LEADER] [OTHER COMPANY]
+Headline: [COMPANY] says it will investigate claims of improper conduct against ceo [LEADER]"
+P019,headlines,"Headline: [COMPANY] Fires Chief Communications Officer After Use of N-Word
+Headline: [COMPANY] fires official who used N-word
+Headline: [COMPANY] Just Fired Its Top PR Boss For Using The N-Word Twice
+Headline: [COMPANY] top spokesman fired over use of racial term"
+P020,headlines,"Headline: Amid [COMPANY] operational meltdown, CEO apologises for private jet trip | News
+Headline: [COMPANY] CEO apologizes for private-jet flight amid cancellations
+Headline: [COMPANY] CEO apologizes for private jet use amidst flight cancellations and stranded passengers
+Headline: [COMPANY] CEO [LEADER] apologizes for taking a private jet amid airport chaos
+Headline: [COMPANY] CEO issues apology after taking a private jet as thousands of passengers stranded due to cancellations
+Headline: Flight Disruption In US: [COMPANY] CEO [LEADER] Apologizes For Hopping Private Plane"
+P021,headlines,Headline: Trump-[LEADER] feud: Democrats call for release of [PERSON] file; say 'kill the bill' after [COMPANY] CEO's allegation
+P022,headlines,Headline: [COMPANY] Employees Demand CEO [LEADER] Cut Ties With ICE After Controversial Joke Sparks Backlash: Report
+P023,headlines,"Headline: articles dozens of people recount pattern of sexual misconduct by las vegas mogul [LEADER]
+Headline: business leaders [LEADER] Dozens of people have accused [COMPANY] CEO of sexual misconduct [OTHER COMPANY]
+Headline: us [COMPANY] ceo sexual misconduct dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY] idUSKBN1FF2D9
+Headline: business dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: reuters dozens of people have accused [COMPANY] ceo of sexual misconduct [OTHER COMPANY]
+Headline: [LEADER] shaken by sexual misconduct allegations"
+P024,headlines,"Headline: [COMPANY] board opens investigation into CEO [LEADER] after affair admission
+Headline: [COMPANY] Board opens investigation into reported foreign intelligence targeting of CEO
+Headline: [COMPANY] board launches independent probe after report links [LEADER] to alleged Chinese intelligence effort"
+P025,8k,"Company filing excerpt: [LEADER] is being terminated as an officer of the Company for gross misconduct retroactive to [DATE],"
+P026,headlines,"Headline: [LEADER] Slams Bitcoin as a 'Fraud'
+Headline: [COMPANY] [LEADER] says bitcoin is a fraud
+Headline: 'I would fire any employee trading Bitcoin for being stupid': [COMPANY] CEO
+Headline: [COMPANY] CEO [LEADER] Trashes Bitcoin as Fraud"
+P027,headlines,"Headline: [COMPANY] Confirms It Will Review [PERSON] Role at Company
+Headline: [PERSON] business relationship with [COMPANY] owner [LEADER] was far deeper than the CEO led on, New York Times reports"
+P028,headlines,"Headline: viral [COMPANY] ceo [LEADER] lady [COMPANY] with less crunch residue
+Headline: [COMPANY] ceo faces backlash lady chips idea
+Headline: weird [COMPANY] ceo faces backlash for lady chips idea
+Headline: content [COMPANY] CEO faces backlash for lady chips idea"
+P029,headlines,"Headline: [LEADER] Denies Allegations in [PERSON] Email About 'Trysts' and STD
+Headline: [PERSON] [LEADER] responds to latest [LEADER] allegations in [PERSON] files
+Headline: 'Unbelievable sadness': [PERSON] [LEADER] responds to latest [LEADER] allegations in [PERSON] files
+Headline: [PERSON] breaks silence on newly revealed accusations against ex [LEADER] in [PERSON] files"
+P030,headlines,"Headline: SNL: [LEADER] Backlash Grows As 2 Cast Members Slam Hosting Decision
+Headline: Online Backlash Percolates Over [LEADER] 'SNL' Hosting Gig
+Headline: 'SNL' Cast Members [PERSON], [PERSON] Delete Posts Swiping at Upcoming Host [LEADER]"
+P031,headlines,"Headline: Critics slam [COMPANY] CEO's text message about the shooting deaths of 2 children as 'ignorant, racist, and unacceptable'
+Headline: [COMPANY] CEO Slammed For 'Racist, Ignorant' Text Message About Shooting Deaths
+Headline: '[COMPANY]: [COMPANY] CEO blasted for 'racist' text blaming parents for Chicago shootings
+Headline: [COMPANY] CEO Labeled a Racist for Calling Out Parents of Dead Kids
+Headline: 'Racist' texts from [COMPANY] CEO to [PERSON] on Chicago shootings met with swift backlash"
+P032,headlines,"Headline: world [COMPANY] boss apologises for truly horrific removal of passenger dragged screaming from
+Headline: [COMPANY] ceo apologises truly horrific incident chicago flight
+Headline: [LEADER] [COMPANY] latest apology
+Headline: world [COMPANY] ceo apologises fiasco be investigated us authorities
+Headline: [COMPANY] HOLDIN [COMPANY] CEO apologises for violent passenger removal
+Headline: business markets [COMPANY] [LEADER] amid outrage apologises for horrific event gvj48t"
+P033,headlines,"Headline: [LEADER] had a closer relationship with [PERSON] than he admitted
+Headline: [LEADER] relationship with [PERSON] deeper than originally reported
+Headline: [LEADER], who said he had no relationship with [PERSON], reportedly met with the disgraced financier multiple times, including a [DATE] meeting with billionaire [PERSON] and her teenage daughter
+Headline: Report: [LEADER] Met Pedophile [PERSON] Multiple Times Despite Denying Relationship"
+P034,headlines,"Headline: entry [COMPANY] [COMPANY] [LEADER] leaving sexual harassment allegations us
+Headline: online [LEADER] exiting [COMPANY] at the end of the year after sexual misconduct allegations surface
+Headline: actu international accuse de harcelement sexuel le directeur artistique de [COMPANY] animation quitte ses fonctions
+Headline: world [COMPANY] co founder [LEADER] to exit [COMPANY] following sexual harassment scandal
+Headline: films [COMPANY] co founder [LEADER] leave [COMPANY] accusations sexual
+Headline: [LEADER] permanently stepping down from [COMPANY] and [COMPANY] at the end of"
+P035,headlines,"Headline: [COMPANY] COO [LEADER] accused of squashing reporting about then-boyfriend [PERSON]
+Headline: [LEADER] Accused of Helping Bury [PERSON] News Story, [OTHER COMPANY] Reports
+Headline: [LEADER] accused of pressuring tabloid to kill stories on then-boyfriend [PERSON]
+Headline: [COMPANY] Investigating [LEADER] For Allegedly Using Company Resources to Help [OTHER COMPANY] CEO"
+P036,headlines,"Headline: [LEADER] mocks [PERSON] with meme; Here's why the world's richest man is furious with [OTHER COMPANY] founder | Technology News
+Headline: La viral rajada de [LEADER] sobre [PERSON] en [COMPANY]
+Headline: [LEADER] Accuses [PERSON] Of Betting Against [COMPANY]"
+P037,headlines,"Headline: [COMPANY] CFO [LEADER] resigns after violating conduct code
+Headline: [COMPANY] CFO resigns amid misconduct allegations
+Headline: [COMPANY] Asks for Resignation of Chief Financial Officer, Appoints CFO
+Headline: [COMPANY] Executive Resigns; Company Cites Conduct Violation"
+P038,headlines,"Headline: local [COMPANY] CEO [LEADER] Gets Backlash For Eating at Chick fil A
+Headline: [COMPANY] CEO [LEADER] sparks backlash revealing eats Chick fil A
+Headline: content [COMPANY] ceo kowtows to pc pressure apologizes for chick fil a visit
+Headline: alt newswire [COMPANY] ceo [LEADER] apologizes for eating chick fil a rt us
+Headline: [COMPANY] ceo apology chick fil a gay pride month
+Headline: featured [PERSON] content [COMPANY] ceo apologizes for eating chick fil a"
+P039,headlines,"Headline: [LEADER] Had Affair With [COMPANY] Founder [PERSON] Wife, Causing Their Divorce (Report) | [LEADER], [PERSON], [PERSON]
+Headline: [LEADER] Reportedly Had Affair With [PERSON] Wife—Ending Billionaires' Friendship
+Headline: [LEADER] Allegedly Had 'Brief' Affair with [COMPANY] Co-Founder [PERSON] Wife [PERSON]: Report
+Headline: WHAT?! [LEADER] Reportedly Had An Affair With The Wife Of [COMPANY] Co-Founder & Friend [PERSON] - Leading To Their Divorce!
+Headline: [LEADER] accused of affair with [COMPANY] co-founder [PERSON] wife [PERSON]
+Headline: [LEADER] accused of affair with [PERSON] wife [PERSON]"
+P040,headlines,"Headline: [COMPANY] CEO resigns for violating code of conduct, less than 4 months after being appointed
+Headline: [COMPANY] CEO [LEADER] Resigns; [PERSON] Reappointed As CEO
+Headline: [COMPANY] CEO [LEADER] Resigns After Code of Conduct Violations
+Headline: [COMPANY] CEO Resigns on Code of Conduct Violations After Four Months in Role
+Headline: Mystery Resignation: [COMPANY] CEO Resigns Months Into Job After Conduct Violation
+Headline: [COMPANY] CEO resigns over 'violations' to company's code of conduct"
+P041,headlines+8k,"Headline: [COMPANY] chairman and CEO steps down following conduct investigation
+Headline: Who is [PERSON]? [COMPANY] names replacement for ousted CEO [LEADER]
+Headline: [COMPANY] CEO ousted for relationship with subordinate
+Headline: [COMPANY] CEO steps down after conduct investigation
+Headline: [COMPANY] names [PERSON] as new CEO after [LEADER] misconduct finding
+Headline: [COMPANY] fires CEO [LEADER] after conduct investigation
+Company filing excerpt: [PERSON] will also be eligible for limited personal use of corporate aircraft and assistance with financial planning and tax preparation. In addition, there are no family relationships between Mr. The Executive’s departure comes after an investigation conducted by the independent members of the Board, with the assistance of independent counsel. The Board determined that the Executive engaged in conduct that was not consistent with the values of the Company as outlined in its Code of Conduct. Such conduct did not involve, and has no impact on, the Company’s financial reporting, controls, customer relationships or operational performance, and the Executive’s resignation from the Company’s Board was not because of a disagreement with the Company on any matter relating to the Company’s operations, policies or"
+P042,headlines,"Headline: The [COMPANY] Alternative to ObamaCare
+Headline: Boycott [COMPANY]
+Headline: Health Care Stirs Up [COMPANY] CEO [LEADER], Customers Boycott Organic Grocery Store"
+P043,headlines,Headline: [LEADER] responds to [PERSON] accusations in rare X post. What [COMPANY] billionaire said | Trending
+P044,headlines,"Headline: [COMPANY] top lawyer [PERSON] [LEADER] to resign after emails show close ties to [PERSON]
+Headline: [COMPANY] top lawyer to resign after release of [PERSON] emails
+Headline: [COMPANY] top lawyer resigns after emails show close ties to [PERSON]
+Headline: Top [COMPANY] lawyer [LEADER] resigns after [PERSON] disclosures
+Headline: [COMPANY] lawyer [LEADER] resigns after ties with [PERSON] surfaces
+Headline: [COMPANY] top lawyer [PERSON] [LEADER] resigns after emails show close ties to [PERSON]"
+P045,headlines,"Headline: [COMPANY] CEO Brushes Off Company's Harassment Issues—Argues There Is No 'Systemic' Problem
+Headline: [COMPANY] CEO Brushes Off Company's Harassment Issues
+Headline: [COMPANY] CEO States Company Never Had a ""Systemic Issue With Harassment""
+Headline: [COMPANY] CEO Criticized for Dismissing Harassment Reports
+Headline: [COMPANY] CEO claims widespread toxic workplace allegations are 'mischaracterizations'"
+P046,8k,"Company filing excerpt: (b) On [DATE], the Board of Directors of the Company asked for and received the resignation of President and Chief Executive Officer [LEADER] C. [LEADER] resigned from the Company’s Board of Directors. [LEADER] resignation and retirement are included under  (c) On [DATE], the Board of Directors of the Company appointed Executive Vice President and Chief Financial Officer [PERSON]. The same circumstances remain under investigation by the"
+P047,8k,"Company filing excerpt: There is no family relationship between Ms. [LEADER], senior vice president and chief financial officer of the Company, informed the Company of his resignation from the Company. The Company was recently made aware of allegations of an inappropriate personal relationship between Mr. [COMPANY] immediately engaged external counsel to conduct a thorough, independent investigation. That investigation revealed consensual though inappropriate personal communications between Mr. [LEADER] and certain [COMPANY] employees and behavior that [COMPANY] leadership concluded exhibited poor judgment by Mr. [LEADER] conduct in question was not related to financial controls, financial statements or any other business matters or judgments. [LEADER] resignation, he and the Company entered into a Separation Agreement (the “Separation Agreement”), which provides that Mr. [LEADER] resignation is attached as Exhibit 99.1 to"
+P048,headlines,"Headline: [LEADER] resigns as [COMPANY] CEO, and [PERSON] takes over immediately
+Headline: [COMPANY] CEO [LEADER] resigns after scandal
+Headline: [COMPANY] President [LEADER] Resigns, Board Names Interim CEO"
+P049,headlines,"Headline: [COMPANY] fires CEO [LEADER] for an inappropriate relationship with an employee
+Headline: [COMPANY] fires CEO over 'consensual relationship' with chief legal officer
+Headline: [COMPANY] fires CEO and chief legal officer over consensual workplace relationship"
+P050,headlines,"Headline: [COMPANY] ceo resigns after probe finds relationship employee
+Headline: [COMPANY] ceo [LEADER] to step down [PERSON] to step in as interim ceo
+Headline: [COMPANY] ceo [LEADER] resigns after violating companys non fraternization policy
+Headline: [COMPANY] CORPORATION [COMPANY] CEO [LEADER] Resigns Board Appoints [PERSON] as Interim CEO
+Headline: nation now [COMPANY] ceo [LEADER] resigns after consensual relationship with an [COMPANY] employee 2f1a 48bd a8c5
+Headline: [COMPANY] ceo [LEADER] resigns investigation finds past employee relationship"
+P051,headlines,Headline: [LEADER] [COMPANY] hawaii land lawsuit environment
+P052,headlines,"Headline: Former [COMPANY] Anchor [PERSON] Sues [LEADER] For Harassment
+Headline: [COMPANY] Host Sues [LEADER] Over Sexual Harassment
+Headline: [COMPANY] Anchor [PERSON] Files Sexual Harassment Lawsuit Against [COMPANY] CEO [LEADER]
+Headline: Ex-[COMPANY] anchor accuses former boss [LEADER] of sexual harassment"
+P053,8k,"Company filing excerpt: On [DATE], [COMPANY] terminated [LEADER], Executive Vice President and Group President, U.S. (the “Company”), for violating company policy by engaging in a consensual personal relationship and failing to disclose it to the Company. [LEADER] conduct did not impact our consolidated financial statements or our internal controls over financial reporting. [LEADER] termination, he is not eligible for and will forfeit any severance benefits or future equity vesting. Operations and Global Diagnostics while the Company conducts a search for Mr. [COMPANY] was recently made aware of allegations of a consensual personal relationship between Mr. Immediately upon learning of the allegations, the Company initiated an investigation and retained independent outside counsel to assist in this process. Upon receiving the findings of the investigation, the Company moved quickly and terminated Mr. His"
+P054,headlines,"Headline: [LEADER] resigns as CEO of [COMPANY] amid sexual harassment claims
+Headline: [LEADER] Resigns as [COMPANY] Chief After Sexual Harassment Accusations
+Headline: [LEADER] Out as [COMPANY] Chairman
+Headline: [LEADER] quits as [COMPANY] boss amid sex harassment suit"
+P055,headlines+8k,"Headline: [COMPANY] forces executive VP to resign over allegations his 'personal conduct' violated policies
+Headline: [COMPANY] exec [LEADER] resigns
+Headline: [COMPANY] Executive [LEADER] Resigns After Conduct Probe
+Headline: [COMPANY] Chief Commercial Officer Resigns in Wake of Misconduct Allegations
+Headline: [COMPANY] reveals resignation of its EVP [LEADER] over ethics probe
+Headline: [COMPANY] Executive Resigns After Investigation Into Conduct and Ethics
+Company filing excerpt: COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS [LEADER], Executive Vice President and Chief Commercial Officer of the [COMPANY] Corporation, has resigned, effective [DATE], and will step down from his role immediately. [LEADER] resignation is unrelated to the Company’s financial reporting and business performance. [LEADER] personal conduct, the Audit Committee of the Board of Directors promptly launched an independent investigation with the assistance of outside counsel. Because the investigation revealed conduct that violated the Company’s Code of Business Conduct and Ethics and other policies, the Board concluded that Mr. [LEADER] resignation was"
+P056,headlines,"Headline: Ex-[COMPANY] Worker Elaborates on Claims About Executive [LEADER]
+Headline: [COMPANY] legal chief, [LEADER], comes under the spotlight following new allegations about his personal conduct
+Headline: [COMPANY] legal chief [LEADER] romances subordinates
+Headline: Top [COMPANY] exec faces renewed scrutiny after former employee details alleged affair"
+P057,headlines,"Headline: [COMPANY] fires senior executive for posting racial slur and joke about Covid-19 on his Instagram
+Headline: [COMPANY] terminates [COMPANY] exec over racial slur in Instagram post
+Headline: [COMPANY] Ousts Senior Executive [LEADER] After Meme Posting"
+P058,headlines,"Headline: [LEADER] Praises German Far-Right AfD As 'Only' Party That Can 'Save' Country
+Headline: [LEADER] post angers Germans
+Headline: Backlash builds as [LEADER] endorses Germany's far right"
+P059,headlines,"Headline: [LEADER] Said to Have Had Relationship With [COMPANY] Executive Who Reports to Him
+Headline: [COMPANY] CEO [LEADER] faces 2nd relationship report as NYT links him to senior executive
+Headline: [COMPANY] board reportedly weighs [LEADER] future amid affair scandal"
+P060,headlines,"Headline: [COMPANY] CEO resigns amid internal investigation
+Headline: [COMPANY] CEO steps down following 'personal conduct' probe
+Headline: [COMPANY] CEO resigns under cloud
+Headline: CEO [LEADER] leaves [COMPANY] over 'personal conduct'"
+P061,headlines,"Headline: press release [PERSON] to reassume president and ceo roles in addition to his current role as chairman [LEADER] resigned as ceo
+Headline: [COMPANY] ceo [LEADER] resigns for violating code of conduct
+Headline: [COMPANY] [COMPANY] CEO [LEADER] resigns
+Headline: markets [COMPANY] ceo resigns after
+Headline: en us finance companies [COMPANY] ceo [LEADER] resigns ar AAAdHYL
+Headline: articles [COMPANY] ceo [LEADER] ousted for code of conduct breach"
+P062,headlines,Headline: [COMPANY] CEO [LEADER] Defends [PERSON] Amid Comedy Special Backlash
+P063,headlines,"Headline: [LEADER] says 'only AfD can save Germany' in talk with German populist leader
+Headline: [LEADER] promotes German far-right leader in latest European intervention
+Headline: [LEADER] latest foray into politics: a live chat with Germany's far-right candidate"
+P064,headlines,Headline: [LEADER] returns to [COMPANY] to endorse meme crypto Dogecoin
+P065,headlines,"Headline: Former [COMPANY] CEO arrested before retirement
+Headline: Recently retired [COMPANY] CEO arrested a few days before [DATE] retirement announcement"
+P066,headlines,"Headline: [LEADER] should reveal all ties to [PERSON] to help [PERSON] investigation, says victims' lawyer
+Headline: [LEADER] resigned from [COMPANY] board in [DATE] after female staffer claimed they had affair
+Headline: [LEADER] left [COMPANY] board amid probe into relationship: report
+Headline: [LEADER] years-long affair exposed | Sunshine Coast Daily
+Headline: [LEADER] years-long affair exposed
+Headline: [LEADER] divorce: Affair with [COMPANY] employee reason billionaire left board"
+P067,8k,"Company filing excerpt: On [DATE], the registrant issued a news release announcing the separation agreement referred to in  above and the completion of the independent investigation into personal conduct allegations involving Mr. In the news release, the registrant announced that the key findings of the independent investigation included the following: • Mr. [LEADER] violated the registrant's policy by engaging in an extremely close personal relationship with a female employee that negatively impacted the work environment; [LEADER] relationship with the female employee demonstrated extremely poor judgment and a lack of professionalism, but the inquiry revealed no misuse of the registrant's resources or aircraft; [PERSON] will continue to maintain an office at the Company's headquarters for his personal use, and he and his wife will continue to receive medical insurance benefits. The news release announcing the"
+P068,headlines,"Headline: Security contractors for [LEADER] apparently performed some wildly inappropriate background checks.
+Headline: Women Reportedly Asked Inappropriate Questions Before Getting Hired by [LEADER]"
+P069,headlines,"Headline: [LEADER] sued by former household employees over abuse by 'racist and sexist' aide
+Headline: Former [LEADER] staff sue companies that run CEO's family office; allege harassment, discrimination
+Headline: [COMPANY] Former House Staff Sue [LEADER] and Wife Over Accusations of Harassment and Discrimination
+Headline: [COMPANY] CEO [LEADER] and Wife [PERSON] Face Lawsuit From Ex-Household Staffers for Allowing 'Sexism and Racial Discrimination'
+Headline: Lawsuit: [LEADER] and Wife's Family Companies Allowed Sexual Harassment, Discrimination
+Headline: [LEADER] & [PERSON] Former Home Workers Sue Over Alleged Failure to Pay, Harassment"
+P070,headlines,"Headline: [COMPANY] executive [LEADER] arrested on assault, arson charges
+Headline: [COMPANY] exec arrested after his wife told police he assaulted her and threatened to burn 2 of her Hermes purses with a butane torch"
+P071,headlines,"Headline: Everyone Is Making Fun of [LEADER] for Hydrofoil Video
+Headline: [LEADER] spends [DATE] by carrying American flag while surfboarding in bizarre holiday video
+Headline: [LEADER] Glides on Water for 4th of July Celebration, Explains Use of Hydrofoil Tech! [VIDEO]
+Headline: [LEADER] Trolled Over Fourth of July Video on Electric Surfboard
+Headline: Un nou meme devenit viral pe internet. Îl întruchipează pe CEO-ul [COMPANY], [LEADER]
+Headline: Trump Sues [COMPANY], Twitter, Google, [LEADER] and Jack Dorsey Over Allegations of Social Media Censorship"
+P072,headlines,"Headline: local michigan wayne [LEADER] arrested grosse pointe farms
+Headline: [LEADER] arrested michigan
+Headline: [LEADER] arrested michigan domestic violence reports finance
+Headline: articles jul [LEADER] arrested in michigan for domestic violence reports
+Headline: business local [LEADER] arrested in michigan for domestic violence 08eb a9f5
+Headline: [LEADER] arrested altercation no charges laid"
+P073,headlines,"Headline: ians [COMPANY] india apologises on [LEADER] poster row
+Headline: [COMPANY] india apologises [LEADER] poster row
+Headline: international [COMPANY] india apologises on [LEADER] poster row
+Headline: [COMPANY] india apologises on [LEADER] poster row
+Headline: india [COMPANY] india apologises over ceo [LEADER] smash brahminical patriarchy poster rowver
+Headline: technology [COMPANY] apologizes for ceo [LEADER] s photo with smash brahminical patriarchy poster"
+P074,headlines,"Headline: 'Too much focus on past guilt': [LEADER] appears on video at German far-right rally
+Headline: Amid 'Nazi salute' allegations, [LEADER] tells German crowd there's 'too much focus on past guilt'
+Headline: [LEADER] tells Germans to 'move beyond' past guilt in right-wing party speech"
+P075,headlines,"Headline: Zelenskyy, [LEADER] in [COMPANY] showdown over Ukraine 'peace' plan
+Headline: [LEADER] suggests Ukraine should cede Crimea, draws rebuke from Zelenskyy
+Headline: [LEADER] in row with Zelensky over Russia 'peace plan'"
+P076,headlines,"Headline: [COMPANY] rocked by 'Godfather of Silicon Valley' resignation after once-woke billionaire CEO called for Trump to clean-up San Francisco
+Headline: [COMPANY] CEO apologizes for saying Trump should send troops to SF
+Headline: [COMPANY] CEO [LEADER] apologizes after saying he wanted National Guard in San Francisco
+Headline: [COMPANY] CEO apologizes for saying Trump should send National Guard to San Francisco
+Headline: [COMPANY] CEO Walks Back SF National Guard Suggestion: 'I Sincerely Apologize'
+Headline: [COMPANY] fallout: [LEADER] says he no longer believes National Guard is needed in San Francisco, issues apology after backlash"
+P077,headlines,"Headline: [COMPANY] CEO isn't sure why his corporate culture memo went viral, but he says it has spurred 'the right kind of dialogue'
+Headline: Is employer loyalty dead? [COMPANY] CEO memo raises big questions"
+P078,headlines,"Headline: india [COMPANY] [PERSON] responds to [LEADER] racist tweet about indians
+Headline: tech [PERSON] says [LEADER] comments on india deeply upsetting [LEADER] apologises
+Headline: scitech report [PERSON] says [LEADER] s comments on india deeply upsetting [LEADER] apologises
+Headline: [COMPANY] board member [LEADER] apologizes for offensive colonialism in india remarks
+Headline: [COMPANY] board member apologises anti colonialism tweet [PERSON] says comment deeply
+Headline: entertainment [COMPANY] Board Member [LEADER] Apologizes"
+P079,headlines,"Headline: Virgin Islands Issued Subpoena to [COMPANY] Co-Founder [LEADER] in Lawsuit Against [OTHER COMPANY] Chase Over [PERSON]
+Headline: [COMPANY] founder [LEADER] hit with subpoena in [PERSON] lawsuit
+Headline: Virgin Islands struggles to subpoena [COMPANY] [LEADER] in [PERSON] lawsuit against [OTHER COMPANY]"
+P080,headlines,"Headline: [LEADER] Says Most Companies Need More 'Masculine Energy'
+Headline: [LEADER] stirs debate with 'masculine energy' comments and criticism of Biden's Policies
+Headline: [LEADER]: 'Feminine Energy' Has 'Gone Too Far'"
+P081,headlines,"Headline: MBA mystery in Morgantown
+Headline: WVU, [PERSON] Daughter Under Fire Over MBA Degree"
+P082,headlines,"Headline: ca [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: music [PERSON] accuses [COMPANY] ceo [LEADER] of bullying [PERSON]
+Headline: uk [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]
+Headline: 3am celebrity [PERSON] accuses [LEADER]
+Headline: showbiz celebrity [PERSON] accuses [LEADER]
+Headline: [PERSON] accuses [LEADER] of promoting bullying after [COMPANY] ceo takes jab at [PERSON]"
+P083,headlines,"Headline: [COMPANY] director resigns after internal probe
+Headline: [COMPANY] [LEADER] Out"
+P084,headlines,"Headline: business [COMPANY] CEO resigns after probe into employee
+Headline: [COMPANY] ceo resigns after probe employee relationship
+Headline: en us money companies [COMPANY] ceo steps down after investigation into personal relationship ar BBsntaW
+Headline: [COMPANY] ceo resigns probe employee relationship finance
+Headline: business [COMPANY] ceo resigns after probe into employee relationship
+Headline: business breaking [COMPANY] ceo resigns after probe into employee relationship"
+P085,headlines,"Headline: articles [COMPANY] ceo gets ax in midst of scandal involving racist ghetto day memo
+Headline: articles [COMPANY] ceo fired after employees racist email
+Headline: [COMPANY] fires [COMPANY] ceo [LEADER] amid staffers racist memo controversy
+Headline: region detroit [COMPANY] fires ceo after racist email controversy
+Headline: advertising branding [COMPANY] ceo has been fired amid fallout over staffers racist email
+Headline: [COMPANY] CEO fired just days office Ghetto Day email surfaced"
+P086,headlines,"Headline: [COMPANY] Founder's Diversity Comments Spark Backlash, Boycott Calls
+Headline: [COMPANY] Founder's Full Rant Against Yoga Retailer Skewers 'Appalling' Men's Line, DEI And More
+Headline: [COMPANY] founder faces backlash for blasting company's diversity, inclusion efforts
+Headline: What [COMPANY] founder backlash can teach brands"
+P087,headlines,"Headline: CEO Sought Nod for Romance
+Headline: [COMPANY] pushed out CEO despite his having sought permission for office romance
+Headline: Details emerge on ex-[COMPANY] CEO [LEADER] departure"
+P088,headlines,"Headline: [LEADER] steps down from [COMPANY] board of directors
+Headline: [LEADER] to step down from [COMPANY], [OTHER COMPANY] boards
+Headline: [LEADER] steps down from [COMPANY] and [OTHER COMPANY] boards
+Headline: [LEADER] steps down from [COMPANY] board
+Headline: [COMPANY] says [LEADER] steps down from board of directors
+Headline: [LEADER] steps down from [COMPANY] and Berkshire boards in historic milestone for technology pioneer"
+P089,headlines,"Headline: [COMPANY] COO resigns from the company
+Headline: [COMPANY] COO resigns"
+P090,headlines,"Headline: us [COMPANY] [COMPANY] ceo [LEADER] [COMPANY] ceo [LEADER] resigned after sexual misconduct claim source idUSKCN1NI1OP
+Headline: ceo of [COMPANY] owned [COMPANY] resigns after investigati
+Headline: n Business 1zjaqphgxj CEO of [COMPANY] India venture resigns after
+Headline: india [COMPANY] says [COMPANY] ceo [LEADER] resigned after misconduct investigation EAyCkjr4HVILjRWLNo6Z4K
+Headline: namnews international africa asia aus india [COMPANY] to rejig [COMPANY] after founder quits following allegations
+Headline: us [COMPANY] [COMPANY] ceo [COMPANY] group ceo [LEADER] resigns after misconduct probe idUSKCN1NI1DV"
+P091,headlines,"Headline: [LEADER] sued for $258 billion over alleged Dogecoin pyramid scheme
+Headline: [LEADER], [COMPANY] and [COMPANY] Hit With $258 Billion Dogecoin Lawsuit
+Headline: [LEADER] sued for $258 billion over dogecoin tweets"
+P092,headlines,"Headline: [COMPANY] says it is reviewing allegations made against CEO
+Headline: [COMPANY] says it is reviewing allegations made against CEO – Red Deer Advocate
+Headline: [COMPANY] investigating inappropriate relationship between CEO [LEADER] and former executive
+Headline: [COMPANY] looking into allegations against CEO [LEADER]
+Headline: [COMPANY] Probes CEO [LEADER] After Relationship Claim From Tipster
+Headline: [COMPANY] says it is reviewing allegations made against CEO - Business News"
+P093,headlines+8k,"Headline: [COMPANY] ousts [COMPANY] boss [LEADER] over inappropriate relationship
+Headline: [COMPANY] CEO [LEADER] Fired With Cause Over Harassment Claim, [COMPANY] Says
+Headline: [COMPANY] CEO [LEADER] fired after allegations of sexual harassment were corroborated, [COMPANY] says
+Headline: [COMPANY] [COMPANY] fires CEO [LEADER] for sexual relationship with [PERSON]
+Headline: [COMPANY] says [COMPANY] CEO [LEADER] leaving after probe into inappropriate conduct
+Headline: [COMPANY] CEO [LEADER] is leaving [COMPANY] over 'inappropriate conduct'
+Company filing excerpt: Following a complaint that [LEADER], CEO of [COMPANY], engaged in inappropriate conduct with a female employee, including allegations of sexual harassment, [COMPANY] Corporation (the “Company”) retained outside counsel to investigate the allegations. During the investigation, evidence was uncovered that corroborated the"
+P094,headlines,"Headline: [COMPANY] boss had 'close relationship' with glamorous female spy who CIA believes was smuggling advanced US microchips to China
+Headline: Alleged Chinese spy had 'close relationship' with [COMPANY] boss [LEADER]: report
+Headline: [COMPANY] responds to accusations that [LEADER] was Chinese target
+Headline: US investigated Chinese spy plot aimed at [COMPANY] CEO
+Headline: 'Investigated and debunked': [COMPANY] rejects report on [LEADER] ties to suspected Chinese intelligence asset
+Headline: Chinese woman close to [COMPANY] CEO [LEADER] accused of passing information to Beijing: Report"
+P095,headlines,"Headline: i ultimately am not afraid to get fired [COMPANY] ceo [LEADER] describes clashes with [COMPANY] in leaked audio from an internal meeting articleshow
+Headline: finance i ultimately am not afraid to get fired leaked audio captures [COMPANY] ceo [LEADER] describing clashes with [COMPANY]
+Headline: technology report [COMPANY] ceo [LEADER] has clashed with [COMPANY] says not afraid get fired tuJitrXsORtkhU5BTmUwMI
+Headline: [COMPANY] ceo says hes not afraid to get fired over clashes with [COMPANY]"
+P096,headlines,"Headline: entertainment [COMPANY] boss [LEADER] suspended after sex harassment accusations surface
+Headline: movies [COMPANY] president suspended sexual harassment allegations
+Headline: magazines panache [COMPANY] boss [LEADER] suspended following harassment allegation articleshow
+Headline: [COMPANY] boss fired over sexual assault allegations
+Headline: blog [COMPANY] boss [LEADER] suspended following sexual harassment claims
+Headline: [PERSON] blinks [COMPANY] suspends top movie exec over sexual harassment allegations"
+P097,headlines,"Headline: [COMPANY] tries to recover from Donald Trump compliment
+Headline: [PERSON] Blasts [COMPANY] CEO For Praising Donald Trump
+Headline: Now [COMPANY] has a Trump problem, too"
+P098,headlines,"Headline: [COMPANY] suspends CFO [LEADER] after second arrest
+Headline: [LEADER] Suspends CFO After Arrest for Alleged Intoxicated Driving
+Headline: [COMPANY] suspende al CFO [LEADER] después de su segundo arresto. – Periódico HOY
+Headline: [COMPANY] suspends CFO after second arrest
+Headline: [COMPANY] heir suspended as CFO after second alcohol-related arrest
+Headline: [COMPANY] Suspends CFO [LEADER] [LEADER] After Arrest"
+P099,headlines,"Headline: [LEADER] Warns Of 'Jihadis,' Says [COMPANY] Fired Muslim Austin Gunman Over Prayer Rug Assault"
+P100,headlines,"Headline: [COMPANY] ceo memo says fired for sexual misconduct
+Headline: [COMPANY] sexual harassment people fired [LEADER] years ceo
+Headline: [COMPANY] sacked people over sexual harassment boss says
+Headline: [COMPANY] ceo memo to employees nyt sexual misconduct [LEADER]
+Headline: tech [COMPANY] ceo reveals employees were fired for sexual misconduct
+Headline: world [COMPANY] sacks staff over sexual harassment ceo says"
+P101,headlines,"Headline: [LEADER] had twins last year with one of his top executives: Business Insider
+Headline: [LEADER] had twins last with one of [COMPANY] top executives last year: Report
+Headline: [LEADER] Secretly Fathered Twins With His Company's Executive: Report"
+P102,headlines,"Headline: [COMPANY] CEO [LEADER] Presents Hitler Meme in Canadian Vaccine Tweets
+Headline: [COMPANY] CEO [LEADER] blasts US market regulator for 'unrelenting investigation'
+Headline: [LEADER] tweets, then deletes, meme comparing Trudeau to Hitler
+Headline: [LEADER] Ratchets Up Trudeau Criticism With Hitler Comparison Meme
+Headline: [LEADER] ratchets up Trudeau criticism with Hitler comparison meme
+Headline: Amid Canada's trucker protests, [COMPANY] CEO [LEADER] posts meme comparing Justin Trudeau to Adolf Hitler"
+P103,headlines,"Headline: [COMPANY] Alleges Fired CEO Actually Had Several Sexual Relationships with Employees, Covered It Up
+Headline: [COMPANY] Sues Fired CEO [LEADER], Says He Hid Sexual Relationships : NPR
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships
+Headline: [COMPANY] sues ousted CEO, alleging employee relationships :: WRAL.com
+Headline: 'Silence And Lies': [COMPANY] Sues Fired CEO, Says He Hid Sexual Relationships
+Headline: [COMPANY] is suing its ousted CEO"
+P104,headlines,"Headline: Now [LEADER] apologizes suggesting Obama not real black president calls president Ben Carson charming
+Headline: politics first draft [LEADER] apologizes for suggesting obama is not a real black president
+Headline: [LEADER] apologizes for real black president ben carson tweet barack obama charming
+Headline: [LEADER] wants a real black president later apologized for tweet
+Headline: [LEADER] apologizes for real black president tweet
+Headline: [LEADER] apologises tweet comparing carson obama real black president"
+P105,headlines,"Headline: [COMPANY] fires head of consumer lending for misconduct
+Headline: business national and world business [COMPANY] fires head of consumer lending for misconduct
+Headline: money [COMPANY] fires head of consumer lending for misconduct
+Headline: economy [COMPANY] fires head of consumer lending for misconduct
+Headline: business [COMPANY] fires head of consumer lending for misconduct
+Headline: nation economy [COMPANY] fires head of consumer lending for misconduct"
+P106,8k,"Company filing excerpt: (the “Company”), was placed on a paid leave pending completion of an investigation related to corporate policies. The conduct that prompted this review does not relate to, and does not impact, the Company’s financial statements or financial"
+P107,8k,"Company filing excerpt: [COMPANY] Corporation (the “Company”) terminated the employment of [LEADER] as Senior Vice President, President of A. [LEADER] termination is related to an internal investigation initiated in the fourth quarter of [DATE] by the Company, with the assistance of outside counsel and under the oversight of the Board of Directors, which concluded that Mr. [LEADER] violated the Company’s Guiding Principles and Code of"
+P108,headlines,"Headline: [COMPANY] VP Slammed In Lawsuit After Alleged Racist, Classist Rant About Coworkers And Products"
+P109,headlines,Headline: [COMPANY] ceo goes on anti dc rant
+P110,headlines,"Headline: [LEADER] raises eyebrows with salute gesture at Trump rally
+Headline: [LEADER] 'Salute' Causes Controversy at Trump Inauguration
+Headline: [LEADER] facing pushback for post-inauguration arm gesture, with some comparing it to Nazi salute"
+P111,headlines,Headline: [LEADER] Sets Off Backlash After Suggesting Rich Countries Should Eat Only Synthetic Beef
+P112,headlines,"Headline: [COMPANY] co-founders, husband and wife, split then comes 'a new romance'
+Headline: [OTHER COMPANY] founder dumps [COMPANY] co-founder after he starts dating [COMPANY] employee
+Headline: [COMPANY] [LEADER] Splits With Wife"
+P113,headlines,"Headline: [COMPANY] CEO Accidentally Emails Homeowner, Calls His Plea For Help ""Disgusting""
+Headline: [COMPANY] CEO criticizes customer e-mail
+Headline: Compassion Just Ain't [LEADER] Thing
+Headline: [COMPANY], [LEADER] in hot water over troubled borrower flap"
+P114,headlines,"Headline: [COMPANY] ceo [LEADER] resigns after less than months on the job
+Headline: Management Changes [COMPANY] ([COMPANY]) CEO [LEADER] Resigns
+Headline: lan wan [COMPANY] brings back retired exec after ceo resigns over personal conduct
+Headline: [COMPANY] brings back retired exec after ceo resigns over personal conduct
+Headline: networking [COMPANY] brings back retired exec after ceo resigns over personal conduct
+Headline: president and ceo [COMPANY] resigns npjt3"
+P115,headlines,"Headline: [COMPANY] employee who questioned [LEADER] RTO mandate says he was fired—then told he could stay—after testy town hall
+Headline: [LEADER] Unplugged: More Comments From [COMPANY] Viral Town Hall
+Headline: [COMPANY] employee fired after questioning CEO [LEADER] about return-to-office. Then…
+Headline: [COMPANY] employee fired for questioning [LEADER] return-to-office policy; What happens next will surprise you
+Headline: [COMPANY] CEO Rant: Calls [PERSON] ""Son of a B****"" - IndiaWest Journal News"
+P116,headlines,"Headline: [COMPANY] Slapped With Federal Civil Rights Complaint After Racist CEO's ""Obviously Illegal"" Hiring Practices Leak"
+P117,headlines,"Headline: Report: [COMPANY] CEO [LEADER] knew of sexual harassment claims
+Headline: Report Alleges [COMPANY] CEO [LEADER] Hid Knowledge Of Misconduct
+Headline: [COMPANY] workers walk out and demand CEO [LEADER] resignation
+Headline: [COMPANY] employees walk out, demand CEO [LEADER] resign
+Headline: [COMPANY] employees walk out over report CEO knew of rape allegation
+Headline: [COMPANY] shareholders call for CEO [LEADER] resignation"
+P118,headlines,"Headline: A 'Thicc' [LEADER] Covered In Sunscreen Becomes a New Meme
+Headline: [LEADER] Sunscreen-Smothered Face While Surfing in Hawaii Goes Viral
+Headline: [LEADER] Surfs With Way Too Much Sunscreen on, Goes Viral!
+Headline: [LEADER] Hawaii Sunscreen Meme Was Destined to Exist
+Headline: [LEADER] surfs with a sunscreen 'mask' in Hawaii, becomes latest meme fixation
+Headline: [COMPANY] CEO [LEADER] Now a Trending Meme for Wearing Too Much Sunscreen While Surfing"
+P119,headlines,"Headline: [COMPANY] ceo [LEADER] resigns executive chairman and former ceo [PERSON] appointed interim ceo
+Headline: releases [COMPANY] ceo [LEADER] resigns executive chairman and former ceo [PERSON] appointed interim ceo
+Headline: [COMPANY] ceo resigns after poor judgment with respect to an employee matter
+Headline: [COMPANY] [COMPANY] ceo resigns after mishandling employee matter
+Headline: [COMPANY] INC [COMPANY] Redwood City tech firm [COMPANY] s CEO resigns over poor judgment on employee matter
+Headline: content tracks colo cloud [COMPANY] ceo resigns over poor judgment in employee matter"
+P120,headlines,"Headline: articles [COMPANY] s north american chief exits after inappropriate behavior
+Headline: head [COMPANY] north america leaving immediately inappropriate behavior
+Headline: nation now [COMPANY] north america president [LEADER] out for unspecified inappropriate behavior 34cc 4f6c abd8
+Headline: money cars [COMPANY] north america president [LEADER] out unspecified inappropriate behavior
+Headline: [COMPANY] [LEADER] president investigation inappropriate behavior
+Headline: cmo strategy [COMPANY] exec leaves inappropriate behavior"
+P121,headlines,"Headline: [LEADER] sparks outrage after accusing thailands residents illegally stealing electricity
+Headline: pattaya ebill [LEADER] sparks outrage accusing thailands residents stealing electricity"
+P122,headlines,"Headline: [COMPANY] Probed Harassment Claim Against CEO [LEADER]
+Headline: [COMPANY] Says CEO Was Investigated Over Sexual Misconduct Claim But Probe ""Did Not Support the Allegation""
+Headline: [COMPANY] probed, cleared CEO on misconduct allegation
+Headline: [COMPANY] says investigation did not support allegation that CEO [LEADER] inappropriately touched former employee"
+P123,headlines,"Headline: [COMPANY] [COMPANY] brand president resigns company probes workplace complaints
+Headline: us [COMPANY] ceo [COMPANY] brand president resigns company probes workplace complaints idUSKCN1GR3E1
+Headline: [COMPANY] brand president resigns company probes workplace complaints
+Headline: business [COMPANY] brand president resigns company probes workplace complaints
+Headline: industry [COMPANY] brand president [LEADER] resigns company probes workplace complaints
+Headline: partner reuters [COMPANY] brand president resigns company probes workplace complaints [OTHER COMPANY]"
+P124,headlines,"Headline: [LEADER] faces backlash for comments on Holocaust deniers
+Headline: [LEADER] at center of Holocaust denial controversy
+Headline: [COMPANY] CEO [LEADER] Draws Fire Over Holocaust Remarks
+Headline: [LEADER] criticised for 'highly problematic' Holocaust denial remarks"
+P125,headlines,"Headline: [COMPANY] CEO defends aposRace Togetherapos after backlash
+Headline: [COMPANY] ceo defends race together after backlash
+Headline: mar [COMPANY] ceo defends race together after backlash
+Headline: wire headlines [COMPANY] ceo defends race together after backlash 18d0 87c2
+Headline: business [COMPANY] ceo defends race together after backlash 88f5 58ec
+Headline: markets [COMPANY] ceo defends race together push after swift backlash"
+P126,8k,"Company filing excerpt: [LEADER], Chairman of the Board of Directors (the “Board”) of [COMPANY] and [COMPANY] Chief Executive Officer and President, resigned as Chairman, Chief Executive Officer and President of [COMPANY] and as a member of the Board, effective immediately. [LEADER] resignation from [COMPANY], [COMPANY] and Mr. [LEADER] Agreement Regarding Confidential Information and Proprietary Developments, which will continue in effect following his resignation, also contains various restrictive covenants, including covenants relating to non-solicitation, confidentiality, and cooperation. [LEADER] resignation from the Board. [LEADER] resignation (i) amend Section 3.2 of Article III to reduce the size of the Board from 11 to ten directors"
+P127,headlines,"Headline: [COMPANY] fires COO [LEADER] for unspecified code of conduct violation
+Headline: [COMPANY] fires COO for ""personal behavior""
+Headline: [COMPANY] boots out COO for ""personal behavior"" violations"
+P128,headlines,"Headline: [COMPANY] Says [PERSON] to Lead [COMPANY] as CEO Relationship Probed
+Headline: [COMPANY] Demotes [COMPANY] Head for Improper Relationship
+Headline: [COMPANY] Names Executive Chairman for [COMPANY] as CEO's Relationship Reviewed
+Headline: [LEADER] Has Pay Cut After Probe in Latest [COMPANY] Setback
+Headline: [COMPANY] CEO Punished"
+P129,headlines,"Headline: [COMPANY] [LEADER] resigns after ethics investigation
+Headline: [COMPANY] CEO-elect [LEADER] resigns after ethics probe
+Headline: [COMPANY] Incoming CEO Resigns Over Relationship With Subordinate
+Headline: [COMPANY] ousts incoming CEO over alleged improper relationship"
+P130,headlines+8k,"Headline: [COMPANY] CEO [LEADER] Resigns Over Undisclosed Personal Relationships
+Headline: [COMPANY] Chairman & CEO [LEADER] Resigns Over Personal Relationships With Colleagues - [COMPANY] (BATS:[COMPANY])
+Headline: [COMPANY] CEO Resigns Over Undisclosed Personal Relationships
+Headline: [COMPANY] CEO resigns after failing to disclose personal relationships with colleagues
+Headline: [LEADER], [COMPANY] CEO, Resigns Over Undisclosed Relationships
+Company filing excerpt: [LEADER] also resigned from the Company’s Board of Directors (the “Board”), effective as of the Effective Date. [LEADER] resignation follows the conclusion of an investigation led by the Board and outside independent counsel that was launched in late August [DATE]. [LEADER] did not disclose personal relationships with colleagues, which violated Company policies, and stands in stark contrast to the Company’s values. The conduct was not related to and does not impact the Company’s strategy, financial performance, technology and market operations, reporting or internal controls. [LEADER] resignation without Good Reason. [LEADER] is otherwise contractually entitled to receive in connection with a voluntary termination of employment under the terms of his employment agreement and the award agreements governing his outstanding equity awards. [LEADER] resignation, the appointment of Fredric J. There are no"
+P131,headlines,"Headline: [COMPANY] CEO panned rival online
+Headline: [COMPANY] CEO [LEADER] wacky Web rants
+Headline: Using Pseudonym, [COMPANY] CEO Bashes [OTHER COMPANY]"
+P132,headlines,"Headline: [LEADER] waves a chainsaw and charms conservatives talking up Trump's cost-cutting efforts
+Headline: ""The chainsaw for bureaucracy"": [LEADER] waves power tool onstage at CPAC following mass IRS layoffs
+Headline: [LEADER] 'Cringe AF' CPAC Stunt Is Mercilessly Mocked Online"
+P133,headlines,"Headline: articles [COMPANY] s [LEADER] on misconduct leave [OTHER COMPANY] says
+Headline: nation world [COMPANY] [COMPANY] animation executive [LEADER] to take a leave of absence citing missteps
+Headline: newsy [COMPANY] exec [LEADER] steps aside amid sexual misconduct claims
+Headline: business wp [COMPANY] animation guru [LEADER] takes leave after sexual misconduct allegations
+Headline: currency [COMPANY] animation head takes leave amid misconduct allegations
+Headline: [LEADER] [COMPANY] animation [COMPANY] sexual misconduct allegations"
+P134,headlines,"Headline: entertainment [COMPANY] founder [LEADER] relationship [PERSON] estranged wife hollywood mogul
+Headline: lifestyle [COMPANY] ceo [LEADER] announces divorce to make his affair with tv anchor public
+Headline: science and technology [COMPANY] ceo [LEADER] worlds richest man set to divorce wife [PERSON] amid reports of his affair with a tv anchorc
+Headline: [COMPANY] [LEADER] affair wife divorce
+Headline: celebrity [LEADER] [COMPANY] divorce dick pics photos scandal
+Headline: world donald trump wishes [COMPANY] founder [LEADER] luck in his divorce amid affair buzz"
+P135,headlines,"Headline: Casino mogul [LEADER] resigns as CEO of [COMPANY] according to statement
+Headline: [LEADER] resigns as CEO of [COMPANY] after sexual misconduct allegations"
+P136,headlines,Headline: [LEADER] exec ousted over code of conduct violation
+P137,headlines,"Headline: Biting Criticism: Video of [COMPANY] CEO Nibbling New '[COMPANY] Burger Casts Doubts on '[COMPANY] – Twitchy
+Headline: [COMPANY] CEO [LEADER] Under Fire Following His Viral 'Reluctant' Burger Taste Test
+Headline: [COMPANY] CEO Goes Viral for How He Eats New Burger 'Product'
+Headline: Video of [COMPANY] CEO reluctantly nibbling new [COMPANY] burger and calling it a ""product"" has people screaming
+Headline: 'Never called it a product': Burger King chief's big Whopper bite goes viral after [COMPANY] CEO's awkward moment
+Headline: 20 Most Hilarious Reactions After Video Of [COMPANY] CEO Tasting Burger Went Viral In Worst Way"
+P138,headlines,"Headline: [LEADER] apologises for saying [COMPANY] will outlast China's Communist Party
+Headline: [COMPANY] CEO [LEADER] issues two grovelling apologies for joking about China's Community Party
+Headline: 'Apologies driven by fear are submission': [COMPANY] [LEADER] is slammed for groveling to china
+Headline: [LEADER] apologizes for saying [COMPANY] will outlast China's Communist Party
+Headline: [LEADER] apologises for joke about [COMPANY] outlasting CCP
+Headline: [COMPANY] CEO [LEADER] apologises for Chinese Communist Party joke | news.com.au — Australia's leading news site"
+P139,headlines,"Headline: [COMPANY] ceo leaves amid misconduct inquiry fourth chip boss this year to face such allegations
+Headline: [COMPANY] ceo leaves amid misconduct investigation
+Headline: [COMPANY] corporation announces [LEADER] resigns as chief executive officer [PERSON] appointed as president and chief executive officer
+Headline: articles [COMPANY] ceo resigns amid misconduct investigation
+Headline: [COMPANY] announces [LEADER] resigns as ceo
+Headline: dec misconduct allegations [COMPANY] ceo leaves qua"
+P140,headlines,"Headline: local [COMPANY] Co Founder [LEADER] Arrested in Las Vegas on Drug Trafficking Charges
+Headline: us [COMPANY] co founder arrested in las vegas on drug trafficking charges
+Headline: [COMPANY] co founder arrested in las vegas on drug trafficking charges
+Headline: en us crime [COMPANY] co founder [LEADER] arrested in las vegas on suspicion of drug trafficking ar BBLIYlw
+Headline: tech billionaire arrested [COMPANY] founder [LEADER] iii"
+P141,headlines,"Headline: [COMPANY] Refuses To Make Clothes For Large Women
+Headline: Why Doesn't [COMPANY] Sell Larger Sizes For Women?"
+P142,headlines,"Headline: [COMPANY] CEO apologizes for remark about lack of diverse talent
+Headline: [COMPANY] CEO apologizes for remark about diverse talent
+Headline: [COMPANY] CEO apologizes for comments about diversity
+Headline: [COMPANY] CEO apologizes for saying the Black talent pool is limited
+Headline: [COMPANY] CEO apologizes after disparaging Black talent pool
+Headline: [COMPANY] CEO apologizes for blaming lack of diversity on ""limited pool of Black talent"""
+P143,headlines,"Headline: [LEADER] admits he had affairs with two Russian women but insists they were not '[PERSON] victims' and he 'did nothing illicit' in apology to his employees
+Headline: [LEADER] apologizes to foundation for [PERSON] ties, says he 'saw nothing illicit'
+Headline: [LEADER] Apologizes to Staff Over [PERSON] Ties: 'Huge Mistake' – [OTHER COMPANY] | Latest Celebrity News, Pictures & Entertainment
+Headline: 'Did nothing illicit, saw nothing illicit': [LEADER] apologises over [PERSON] links
+Headline: [LEADER] apologizes over ties to [PERSON]
+Headline: 'Huge Mistake, I Apologize': [LEADER] Breaks Silence On Links With [PERSON], Billionaire Apologizes To Staff During Town Hall Meeting"
+P144,headlines,"Headline: [COMPANY] CEO accused of faking education
+Headline: [COMPANY] to review 'error' in CEO's background"
+P145,headlines,"Headline: [COMPANY] ceo [LEADER] accuses [OTHER COMPANY] publisher extortion
+Headline: high tech patron [COMPANY] [LEADER] accuse tabloid chantage sexpic
+Headline: world us [COMPANY] ceo [LEADER] accuses enquirer of blackmail over intimate photos articleshow
+Headline: us [COMPANY] founder [LEADER] accuses tabloid of extortion bid
+Headline: info monde detail [LEADER] le patron d [COMPANY] accuse le [OTHER COMPANY] de chantage
+Headline: en [COMPANY] ceo [LEADER] accuses [OTHER COMPANY] newspaper of blackmail a"

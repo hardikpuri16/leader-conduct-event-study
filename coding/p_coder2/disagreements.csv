@@ -1,0 +1,40 @@
+cand_id,role,type_1,type_2,gone_1,gone_2,conduct_2,comment_2,packet
+P8_0000016918-09-000061,unit_ceo,MEDLEAVE,MEDLEAVE,1,0,0,"CEO of the Constellation Wines North America unit began a leave of absence for personal medical reasons, with no diagnosis disclosed and no sign of leaving the role.","Company: CONSTELLATION BRANDS, INC.
+SEC filing excerpt: Fernandez, Chief Executive Officer, Constellation Wines North America is on a leave of absence from Constellation Brands, Inc. (“Constellation”) for personal medical reasons. Fernandez, chief executive officer (CEO) of CWNA, has begun a leave of absence due to personal medical reasons."
+P8_0000050863-10-000025,executive,MEDLEAVE,ILLNESS,0,0,0,"Executive suffered a stroke (a named, serious diagnosis) and is taking a temporary medical leave, so he stays in his role.","Company: INTEL CORP
+Headline: Intel's Sean Maloney to Take Medical Leave
+Headline: Intel Exec Sean Maloney Suffers Stroke
+SEC filing excerpt: (b) Attached hereto as Exhibit 99.1 and incorporated by reference herein is a press release of Intel Corporation (“Intel”) announcing that Sean Maloney, executive vice president and co-general manager (with David Perlmutter) of the Intel Architecture Group, will be taking a medical leave, and his duties in the interim will be assumed by Mr. Klafter Corporate Secretary [[EX-99.1]] EX-99.1 2 exh991.htm EXHIBIT 99.1 exh991.htm Exhibit 99.1 Maloney to Take Medical Leave SANTA CLARA, Calif., March 1, 2010 – Intel Corporation said today that Sean Maloney, executive vice president, is taking a medical leave of absence after suffering a stroke at his home."
+P8_0001193125-12-094382,ceo,MEDLEAVE,ILLNESS,0,0,0,"CEO takes medical leave while treated for newly diagnosed pancreatic cancer, a named serious diagnosis; he stays chairman and the leave is temporary.","Company: UNION PACIFIC CORP
+Headline: UP CEO Jim Young takes medical leave of absence EVP Koraleski to serve as interim CEO
+SEC filing excerpt: Young, President, Chairman and CEO, will take a medical leave of absence effective immediately. Michael Hemmer Senior Vice President — Law and General Counsel Exhibit Index 99.1 Press Release of Union Pacific Corporation, dated March 2, 2012 [[EX-99.1]] EX-99.1 2 d308717dex991.htm PRESS RELEASE OF UNION PACIFIC CORPORATION Press Release of Union Pacific Corporation Exhibit 99.1 UNION PACIFIC CEO TO TAKE MEDICAL LEAVE OF ABSENCE Omaha, Neb., March 2, 2012 — Union Pacific Corporation announced today that its chairman, president and chief executive officer James R. Young will take a medical leave of absence from his responsibilities as president and chief executive officer while he is being treated for recently diagnosed pancreatic cancer. He will remain chairman of the board during his treatment."
+P8_0001193125-18-176057,ceo,ILLNESS,ILLNESS,1,0,0,"Healey was diagnosed with ALS, a named life-threatening illness, and will seek treatment while staying in an active role.","Company: AFFILIATED MANAGERS GROUP, INC.
+SEC filing excerpt: Healey has been diagnosed with amyotrophic lateral sclerosis (a motor neuron disease otherwise known as ALS, or Lou Gehrig’s disease), and will pursue treatment while continuing to play an active role in the execution of the Company’s strategy. Healey has been diagnosed with amyotrophic lateral sclerosis (a motor neuron disease otherwise known as ALS, or Lou Gehrig’s disease), and will pursue treatment while continuing to play an active role in the execution of AMG’s strategy. While I undergo treatment, I look forward to actively supporting Nate and the rest of our executive team.” Mr. And, with a friendship spanning almost 25 years, I stand in resolute support of Sean as he pursues treatment in his fight against ALS.” Patrick T."
+PG01,ceo,ILLNESS,NONE,1,1,0,"Ordinary planned CEO retirement with a successor named; no illness, death, or other shock reported.","Company: NEWMONT MINING CORP
+Dataset description: Murdy will be succeeded by Richard T. O’Brien, 53, Newmont’s president and chief financial officer. The transition becomes effective July 1. Murdy will continue to serve as chairman of the board throu
+Headline: newmont ceo murdy set to retire
+Headline: Newmont Announces Retirement of Wayne Murdy as CEO Richard OBrien Appointed CEO Effective July 1 2007 Joseph Carrabba El"
+PG15,ceo,ILLNESS,MEDLEAVE,1,1,0,"CEO steps down from CEO/president role to address an undisclosed medical condition (no diagnosis named), staying as executive chairman.","Company: ROPER TECHNOLOGIES INC
+Dataset description: Brian Jellison, longtime president and chief executive officer at Roper Technologies Inc., step down to address a medical condition. He will remain executive chairman of the board of directors. Jellis
+Headline: roper technologies brian jellison ceo president neil hunn"
+PG29,ceo,ILLNESS,DEATH,0,1,0,"The chairman and CEO died after a stroke, so the type is DEATH.","Company: PROGRESS ENERGY INC
+Dataset description: Robert B. McGehee, chairman and chief executive officer of Progress Energy ,died today after suffering a stroke Sunday, Oct. 7, while on company business in London."
+PH05,chair,MEDLEAVE,NONE,0,0,0,"A back injury from a yachting accident is not a serious illness, medical leave, or hospitalisation as disclosed, and no leave or departure is reported.","Headline: rupert murdoch back injury
+Headline: media mogul rupert murdoch injures back while yachting n838536"
+PH10,unit_ceo,MEDLEAVE,UNCLEAR,0,0,0,Headlines only show an F-35 head temporarily taking over aeronautics; no reason such as illness or leave is given.,"Company: LOCKHEED MARTIN CORP
+Headline: exclusive lockheed names f 35
+Headline: lockheeds f 35 to temporarily take over aeronautics biz"
+PR01,ceo,ILLNESS,UNCLEAR,0,0,0,"Headlines show only a health note explaining the CEO's weight loss, with no diagnosis, leave or departure stated, so the packet is too thin to tell.","Company: Apple
+Headline: 05Letter from Apple CEO Steve Jobs
+Headline: steve jobs explains his weight loss in healthnote"
+PR05,ceo,ILLNESS,MEDLEAVE,0,0,0,"Emergency heart surgery is reported with no specific diagnosis disclosed, and the CEO is recovering and staying in the role.","Company: JPMorgan Chase
+Headline: jpmorgan ceo jamie dimon recovering from heart surgery
+Headline: jpmorgan ceo jamie dimon emergency heart surgery"
+PR14,unit_ceo,VIOLENCE,DEATH,1,1,0,"Headlines report the CEO was shot and killed, so the leader died (DEATH takes precedence over VIOLENCE).","Company: UnitedHealth Group
+Headline: unitedhealthcare ceo brian thompson killed shot
+Headline: brian thompson unitedhealthcare ceo manhattan shooting"
+PR18,unit_ceo,VIOLENCE,UNCLEAR,1,0,0,"Headlines report a mass shooting at Blackstone's office building but name no leader or say the leader was harmed, so the packet is too thin to tell.","Company: Blackstone
+Headline: new york city mass shooting 345 park avenue nfl blackstone shane tamura
+Headline: know victims nyc office building shooting rcna221713"
+PW066,founder_no_role,DEATH,UNCLEAR,1,0,0,"The headline only names Gordon Bowker as a co-founder of Starbucks and Redhook and doesn't report any shock, so the packet is too thin to code.","Company: Starbucks
+Headline: gordon bowker co founder of starbucks and redhook"

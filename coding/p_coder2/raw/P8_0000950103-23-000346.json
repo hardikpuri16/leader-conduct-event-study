@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000950103-23-000346",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "f0ae26aab9f235fb932e141f4ba8381e48c6fe467cd71b9dc0285f6514defbbd",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The filing reports a temporary medical leave of absence with no diagnosis disclosed, and the leader is not leaving the role."
+ },
+ "called_utc": "2026-12-18T16:16:58+00:00"
+}

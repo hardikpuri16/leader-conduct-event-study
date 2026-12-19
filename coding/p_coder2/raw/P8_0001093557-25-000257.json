@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001093557-25-000257",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "536e23e290df65efefb5fefb3e168a83d1def781a770c06baf78325b251dbee8",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO takes a temporary medical leave of absence with no diagnosis disclosed, and he is expected to return."
+ },
+ "called_utc": "2026-12-18T16:12:41+00:00"
+}

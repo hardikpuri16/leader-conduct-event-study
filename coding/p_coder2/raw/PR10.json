@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR10",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1e3793907e074445a40d848cc796609f91180d08a181acbd7c56a5c1201fc4fe",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The CEO publicly disclosed a cancer diagnosis, and the packet doesn't say he is leaving the role."
+ },
+ "called_utc": "2026-12-18T16:14:32+00:00"
+}

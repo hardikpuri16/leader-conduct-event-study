@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR05",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "76e428af069af6704c9fb7d8b3143705b68c81771632982eab18d4339e3c349e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Emergency heart surgery is reported with no specific diagnosis disclosed, and the CEO is recovering and staying in the role."
+ },
+ "called_utc": "2026-12-18T16:13:19+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW023",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "b72034344e4cb78965900c12a37518443471d973a396acc16046bc55de2d6495",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Comcast founder Ralph Roberts died at age 95."
+ },
+ "called_utc": "2026-12-18T16:15:51+00:00"
+}

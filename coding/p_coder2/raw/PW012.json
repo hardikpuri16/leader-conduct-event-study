@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW012",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "7717a8b430bf01f0225a36f31d2037f93ccb2da881bb831f246396d61796453e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports that Mattel co-founder Elliot Handler died at 95."
+ },
+ "called_utc": "2026-12-18T16:17:10+00:00"
+}

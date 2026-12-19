@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW063",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "6f7b8cbb79888098dabb8d5e89f224074c437465bb46cbfc53868a1b01234773",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Fastenal founder Bob Kierlin died at 85."
+ },
+ "called_utc": "2026-12-18T16:17:38+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR09",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "5d30a11a25bc82a02e9eab5b4cb65c7fd73b474aee0c186ffbbf536a2b9ad3aa",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The headline discloses a pancreatic cancer diagnosis, and it doesn't say the CEO is leaving."
+ },
+ "called_utc": "2026-12-18T16:12:12+00:00"
+}

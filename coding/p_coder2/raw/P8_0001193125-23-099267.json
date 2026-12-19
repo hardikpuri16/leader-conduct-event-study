@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-23-099267",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "4c42e3164177c31310d60e962993fcc38469e41c3946631aed5637271d2e7776",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Board Chair Dale Morrison died on April 8, 2023, per the headlines and the SEC filing."
+ },
+ "called_utc": "2026-12-18T16:13:54+00:00"
+}

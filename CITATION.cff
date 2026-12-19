@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Leader Conduct News and the Stock Prices of Large Firms: code and data"
+type: software
+authors:
+  - family-names: "Puri"
+    given-names: "Hardik"
+version: "1.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/hardikpuri16/leader-conduct-event-study"
+keywords: [event study, executive misconduct, CEO turnover, key-person risk, corporate governance]
+preferred-citation:
+  type: report
+  title: "Leader Conduct News and the Stock Prices of Large Firms"
+  authors:
+    - family-names: "Puri"
+      given-names: "Hardik"
+  year: 2026
+  month: 12
+  notes: "Working paper"
+  url: "https://github.com/hardikpuri16/leader-conduct-event-study/blob/main/paper/paper.pdf"

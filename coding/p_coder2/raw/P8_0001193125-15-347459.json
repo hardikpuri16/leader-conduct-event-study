@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-15-347459",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "26c62269c8ed3b9e1266dc0fe7d36e2f2052e370d3dca65a4ba973af0ac1cbd0",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO suffered a heart attack (named diagnosis, heart disease) and took a temporary medical leave, so he stays in the role."
+ },
+ "called_utc": "2026-12-18T16:11:57+00:00"
+}

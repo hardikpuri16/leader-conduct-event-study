@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW066",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1c2e7724da8ef275227bd7b8a4846e3d362492fad3c7b70e03929248815825d5",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "UNCLEAR",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The headline only names Gordon Bowker as a co-founder of Starbucks and Redhook and doesn't report any shock, so the packet is too thin to code."
+ },
+ "called_utc": "2026-12-18T16:17:53+00:00"
+}

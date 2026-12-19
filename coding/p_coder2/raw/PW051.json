@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW051",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3421b5e95535ee2f3dec284639ac958fb98fb58eba47932a51e557a76925008d",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports Adobe co-founder Charles Geshke died; no misconduct indicated."
+ },
+ "called_utc": "2026-12-18T16:17:32+00:00"
+}

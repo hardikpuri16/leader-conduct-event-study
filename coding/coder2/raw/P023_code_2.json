@@ -1,0 +1,134 @@
+{
+ "packet_id": "P023",
+ "task": "code_2",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "866001af7757613a2da94df8dfe92be9c72c666799d301be7802c7c8e2c71117",
+ "seconds": 3.6,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "HARASS",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 3,
+  "credibility": "anonymous",
+  "firm_response": "none",
+  "comment": "Packet reports dozens of accusers of sexual misconduct but no lawsuit or criminal charge; severity 3 assumes the accusations count as civil allegations. The sources are not clearly named or anonymous, and no firm response is shown."
+ },
+ "cost_usd_reported": 0.0044037,
+ "called_utc": "2026-11-23T09:56:38+00:00",
+ "cli_output": {
+  "duration_api_ms": 2248,
+  "stop_reason": "tool_use",
+  "session_id": "e1772259-8e3a-45e7-be66-5f53ab8f2c10",
+  "total_cost_usd": 0.0044037,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 339,
+   "cache_read_input_tokens": 2037,
+   "output_tokens": 284,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 339,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 284,
+     "cache_read_input_tokens": 2037,
+     "cache_creation_input_tokens": 339,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 339
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 284,
+    "cacheReadInputTokens": 2037,
+    "cacheCreationInputTokens": 339,
+    "webSearchRequests": 0,
+    "costUSD": 0.0044037,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 339,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"HARASS\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":3,\"credibility\":\"anonymous\",\"firm_response\":\"none\",\"comment\":\"Packet reports dozens of accusers of sexual misconduct but no lawsuit or criminal charge; severity 3 assumes the accusations count as civil allegations. The sources are not clearly named or anonymous, and no firm response is shown.\"}",
+  "structured_output": {
+   "conduct_type": "HARASS",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 3,
+   "credibility": "anonymous",
+   "firm_response": "none",
+   "comment": "Packet reports dozens of accusers of sexual misconduct but no lawsuit or criminal charge; severity 3 assumes the accusations count as civil allegations. The sources are not clearly named or anonymous, and no firm response is shown."
+  },
+  "ttft_ms": 2547,
+  "type": "result",
+  "duration_ms": 2570,
+  "uuid": "1c45d85d-c741-4dd7-b1ed-bf7793f69ed7",
+  "ttft_stream_ms": 1073,
+  "time_to_request_ms": 322,
+  "first_content_frame_ms": 1073,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

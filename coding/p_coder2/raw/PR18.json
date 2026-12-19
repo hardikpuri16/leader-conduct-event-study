@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR18",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "2737a8dff75c2bdb0e5f35559170080788952b0fc39d06cde980dc78fb04bb48",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "UNCLEAR",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headlines report a mass shooting at Blackstone's office building but name no leader or say the leader was harmed, so the packet is too thin to tell."
+ },
+ "called_utc": "2026-12-18T16:13:01+00:00"
+}

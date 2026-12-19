@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000922224-23-000004",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "5dee3395e61f69289414b25c26552a5a979ce21197b498f70cd29f0e90caa306",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "COO is on extended medical leave with no diagnosis disclosed and is replaced as COO in this announcement, not expected to return."
+ },
+ "called_utc": "2026-12-18T16:18:31+00:00"
+}

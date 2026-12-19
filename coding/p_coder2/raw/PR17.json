@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR17",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "935ce76544c0b1fa9dee3b51357249832f8180dee98686c8fa9e02cdcf19fbed",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline reports that Charlie Munger, Berkshire Hathaway's vice chairman, died at 99."
+ },
+ "called_utc": "2026-12-18T16:12:33+00:00"
+}

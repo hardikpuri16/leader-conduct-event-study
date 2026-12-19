@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-18-176057",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "46edc474ce40dcccfe2d3ef6974063a9e79aef16d3ebc20d67d9f80e56e4dfb1",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Healey was diagnosed with ALS, a named life-threatening illness, and will seek treatment while staying in an active role."
+ },
+ "called_utc": "2026-12-18T16:11:54+00:00"
+}

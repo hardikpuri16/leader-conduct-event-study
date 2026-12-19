@@ -1,0 +1,146 @@
+packet_id,case_id,stage_hint,company_ok,leader_ok,year_ok,confidence,company_guess,ticker_guess,leader_guess,year_guess,true_ticker,true_leader,true_year,recognised
+P001,TSLA_2025_empathy,FIRST_REPORT,1,1,1,40,Tesla,TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P002,TPR_2020_Zeitlin,FIRST_REPORT,0,0,0,12,Capri Holdings (Versace),CPRI,Jonathan Akeroyd,2025.0,TPR,Jide Zeitlin,2020,0
+P003,MSFT_2019_Gates_Epstein,ESCALATION,1,1,0,40,Microsoft,MSFT,Bill Gates,2026.0,MSFT,Bill Gates,2021,1
+P004,TSLA_2022_SpaceX_harassment,FIRST_REPORT,0,1,1,80,SpaceX,,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P005,META_2023_cagefight_meme,FIRST_REPORT,1,1,1,40,Tesla,TSLA,Elon Musk,2023.0,META,Mark Zuckerberg / Elon Musk,2023,1
+P006,BAC_2009_Thain,FIRST_REPORT,0,1,1,72,Merrill Lynch,MER,John Thain,2009.0,BAC,John Thain,2009,1
+P007,META_2022_Sandberg,INVESTIGATION,1,1,1,93,Meta Platforms,META,Sheryl Sandberg,2022.0,META,Sheryl Sandberg,2022,1
+P008,TAP_2016_Restrepo,FIRST_REPORT,0,0,0,0,,,,,TAP,Mauricio Restrepo,2016,0
+P009,TSLA_2022_Musketeers_meme,FIRST_REPORT,0,1,1,80,Twitter,TWTR,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P010,TSN_2022_JohnTyson,FIRST_REPORT,0,0,0,0,,,,,TSN,John R. Tyson (CFO),2022,0
+P011,NSC_2024_Shaw,FIRST_REPORT,1,1,1,88,Norfolk Southern,NSC,Alan Shaw,2025.0,NSC,Alan Shaw,2024,1
+P012,MCD_2019_Easterbrook,FIRST_REPORT,1,1,1,66,McDonald's,MCD,Steve Easterbrook,2019.0,MCD,Steve Easterbrook,2019,1
+P013,TSLA_2024_drug_use,FIRST_REPORT,1,1,1,80,Tesla,TSLA,Elon Musk,2024.0,TSLA,Elon Musk,2024,1
+P014,TWTR_2018_Dorsey_Myanmar,FIRST_REPORT,1,1,1,93,Twitter,TWTR,Jack Dorsey,2018.0,TWTR,Jack Dorsey,2018,1
+P015,KR_2025_McMullen,FIRST_REPORT,1,1,1,80,Kroger,KR,Rodney McMullen,2026.0,KR,Rodney McMullen,2025,1
+P016,TSLA_2023_Musk_antisemitic,FIRST_REPORT,1,1,1,93,Tesla,TSLA,Elon Musk,2023.0,TSLA,Elon Musk,2023,1
+P017,GS_2023_Solomon,FIRST_REPORT,0,0,0,80,Wells Fargo,WFC,Tim Sloan,2018.0,GS,David Solomon,2023,0
+P018,CBS_2018_Moonves,FIRST_REPORT,0,0,1,88,Wynn Resorts,WYNN,Steve Wynn,2018.0,CBS,Les Moonves / Leslie Moonves,2018,0
+P019,NFLX_2018_Friedland,FIRST_REPORT,0,0,0,0,,,,,NFLX,Jonathan Friedland,2018,0
+P020,UAL_2023_Kirby_jet,FIRST_REPORT,1,1,0,20,United Airlines,UAL,Scott Kirby,2025.0,UAL,Scott Kirby,2023,1
+P021,TSLA_2025_Trump_feud,FIRST_REPORT,1,1,1,88,Tesla,TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P022,CRM_2026_Benioff_ICE,FIRST_REPORT,1,1,1,55,Salesforce,CRM,Marc Benioff,2026.0,CRM,Marc Benioff,2026,1
+P023,WYNN_2018_Wynn,FIRST_REPORT,1,1,1,98,Wynn Resorts,WYNN,Steve Wynn,2018.0,WYNN,Steve Wynn,2018,1
+P024,NVDA_2026_Huang,ESCALATION,0,0,0,0,,,,,NVDA,Jensen Huang,2026,0
+P025,WMT_2005_Coughlin,INVESTIGATION,0,0,0,0,,,,,WMT,Tom Coughlin,2005,0
+P026,JPM_2017_Dimon_bitcoin,FIRST_REPORT,1,1,1,97,JPMorgan Chase,JPM,Jamie Dimon,2017.0,JPM,Jamie Dimon,2017,1
+P027,LB_2019_Wexner_Epstein,FIRST_REPORT,0,0,0,5,The Washington Post,,Jeff Bezos,,LB,Les Wexner / Leslie Wexner,2019,0
+P028,PEP_2018_Nooyi,FIRST_REPORT,1,1,0,90,PepsiCo,PEP,Indra Nooyi,2012.0,PEP,Indra Nooyi / Indria Nooyi,2018,1
+P029,MSFT_2019_Gates_Epstein,ESCALATION,0,0,1,0,,,,2026.0,MSFT,Bill Gates,2026,0
+P030,TSLA_2021_Musk_SNL,FIRST_REPORT,1,1,1,50,Tesla,TSLA,Elon Musk,2021.0,TSLA,Elon Musk,2021,1
+P031,MCD_2021_Kempczinski_texts,FIRST_REPORT,0,0,0,0,,,,,MCD,Chris Kempczinski,2021,0
+P032,UAL_2017_Munoz,FIRST_REPORT,1,1,1,97,United Airlines,UAL,Oscar Munoz,2017.0,UAL,Oscar Munoz,2017,1
+P033,MSFT_2019_Gates_Epstein,FIRST_REPORT,1,1,1,30,Microsoft,MSFT,Bill Gates,2019.0,MSFT,Bill Gates,2019,1
+P034,DIS_2017_Lasseter,OUTCOME_DEPART,1,1,1,93,Pixar (The Walt Disney Company),DIS,John Lasseter,2017.0,DIS,John Lasseter,2018,1
+P035,META_2022_Sandberg,FIRST_REPORT,0,0,0,0,,,,,META,Sheryl Sandberg,2022,0
+P036,TSLA_2022_Musk_Gates_meme,FIRST_REPORT,1,1,1,80,Tesla,TSLA,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P037,ELV_2007_Colby,FIRST_REPORT,0,0,0,0,,,,,ELV,David Colby,2007,0
+P038,TWTR_2018_Dorsey_ChickfilA,FIRST_REPORT,0,0,0,0,,,,,TWTR,Jack Dorsey,2018,0
+P039,TSLA_2022_Musk_Brin_affair,FIRST_REPORT,1,1,1,90,Alphabet (Google),GOOGL,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P040,KDP_2022_Dokmecioglu,FIRST_REPORT,0,0,0,0,,,,,KDP,Ozan Dokmecioglu,2022,0
+P041,LHX_2026_Kubasik,FIRST_REPORT,0,0,1,15,Nestlé,NESN,Laurent Freixe,2025.0,LHX,Christopher Kubasik / Chris Kubasik,2026,0
+P042,WFM_2009_Mackey_oped,FIRST_REPORT,1,1,1,97,Whole Foods Market,WFM,John Mackey,2009.0,WFM,John Mackey,2009,1
+P043,AMZN_2024_Bezos_Trump,FIRST_REPORT,0,0,0,0,,,,,AMZN,Jeff Bezos,2024,0
+P044,GS_2026_Ruemmler,FIRST_REPORT,1,1,1,80,Goldman Sachs,GS,Kathryn Ruemmler,2026.0,GS,Kathryn Ruemmler (GC),2026,1
+P045,ATVI_2023_Kotick_remark,FIRST_REPORT,1,1,0,50,Activision Blizzard,ATVI,Bobby Kotick,2021.0,ATVI,Bobby Kotick,2023,1
+P046,BA_2005_Stonecipher,FIRST_REPORT,0,0,0,0,,,,,BA,Harry Stonecipher,2005,0
+P047,LLY_2021_Smiley,FIRST_REPORT,0,0,0,0,,,,,LLY,Josh Smiley (CFO),2021,0
+P048,NVDA_2026_Huang,OUTCOME_DEPART,0,0,0,0,,,,,NVDA,Jensen Huang,2026,0
+P049,NSC_2024_Shaw,OUTCOME_DEPART,0,0,0,0,,,,,NSC,Alan Shaw,2024,0
+P050,INTC_2018_Krzanich,FIRST_REPORT,1,1,1,90,Intel Corporation,INTC,Brian Krzanich,2018.0,INTC,Brian Krzanich,2018,1
+P051,META_2017_Zuckerberg_Hawaii,FIRST_REPORT,1,1,1,35,Facebook (Meta Platforms),META,Mark Zuckerberg,2016.0,META,Mark Zuckerberg,2017,1
+P052,FOXA_2016_Ailes,FIRST_REPORT,1,1,1,93,Fox News (21st Century Fox),FOXA,Roger Ailes,2016.0,FOXA,Roger Ailes (Fox News),2016,1
+P053,ZTS_2023_David,FIRST_REPORT,1,0,0,40,Zoetis,ZTS,,2026.0,ZTS,Glenn David (EVP),2023,1
+P054,FOXA_2016_Ailes,OUTCOME_DEPART,0,0,0,55,Wynn Resorts,WYNN,Steve Wynn,2018.0,FOXA,Roger Ailes (Fox News),2016,0
+P055,RL_2022_Smith,FIRST_REPORT,0,0,0,0,,,,,RL,Howard Smith (CCO),2022,0
+P056,GOOGL_2019_Drummond,FIRST_REPORT,1,1,1,62,Alphabet (Google),GOOGL,David Drummond,2020.0,GOOGL,David Drummond,2019,1
+P057,EL_2022_Demsey,FIRST_REPORT,0,0,0,0,,,,2020.0,EL,John Demsey,2022,0
+P058,TSLA_2024_AfD_post,FIRST_REPORT,1,1,1,80,Tesla,TSLA,Elon Musk,2024.0,TSLA,Elon Musk,2024,1
+P059,NVDA_2026_Huang,ESCALATION,0,0,0,0,,,,,NVDA,Jensen Huang,2026,0
+P060,BBY_2012_Dunn,FIRST_REPORT,1,1,1,30,Best Buy,BBY,Brian Dunn,2012.0,BBY,Brian Dunn,2012,1
+P061,TXN_2018_Crutcher,FIRST_REPORT,0,0,0,0,,,,,TXN,Brian Crutcher,2018,0
+P062,NFLX_2021_Sarandos,FIRST_REPORT,1,1,1,85,Netflix,NFLX,Ted Sarandos,2021.0,NFLX,Ted Sarandos,2021,1
+P063,TSLA_2024_AfD_post,ESCALATION,1,1,1,60,"X Corp (X, formerly Twitter) / Tesla",TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P064,TSLA_2021_Dogecoin_meme,FIRST_REPORT,0,1,1,35,Twitter,TWTR,Elon Musk,2021.0,TSLA,Elon Musk,2021,1
+P065,ADP_2011_Butler,FIRST_REPORT,0,0,0,0,,,,,ADP,Gary Butler,2011,0
+P066,MSFT_2020_Gates_relationship,ESCALATION,1,1,1,90,Microsoft,MSFT,Bill Gates,2021.0,MSFT,Bill Gates,2021,1
+P067,BBY_2012_Dunn,ESCALATION,0,0,0,0,,,,,BBY,Brian Dunn,2012,0
+P068,MSFT_2023_Gates_hiring,FIRST_REPORT,0,0,0,15,Tesla,TSLA,Elon Musk,2025.0,MSFT,Bill Gates,2023,0
+P069,META_2021_household_staff,FIRST_REPORT,0,0,0,30,Dell Technologies,DELL,Michael Dell,2024.0,META,Mark Zuckerberg,2021,0
+P070,F_2023_LouisVictor,FIRST_REPORT,0,0,0,0,,,,,F,Franck Louis-Victor,2023,0
+P071,META_2021_surfboard_meme,FIRST_REPORT,1,1,1,96,Facebook (Meta Platforms),META,Mark Zuckerberg,2021.0,META,Mark Zuckerberg,2021,1
+P072,F_2016_EdselFord,FIRST_REPORT,0,0,0,0,,,,,F,Edsel Ford II,2016,0
+P073,TWTR_2018_Dorsey_placard,FIRST_REPORT,1,1,1,96,Twitter,TWTR,Jack Dorsey,2018.0,TWTR,Jack Dorsey,2018,1
+P074,TSLA_2025_past_guilt,FIRST_REPORT,1,1,1,80,Tesla,TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P075,TSLA_2022_Ukraine_plan,FIRST_REPORT,0,1,1,50,Twitter,TWTR,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P076,CRM_2025_Benioff_Guard,FIRST_REPORT,1,1,1,96,Salesforce,CRM,Marc Benioff,2025.0,CRM,Marc Benioff,2025,1
+P077,T_2025_Stankey_memo,FIRST_REPORT,0,0,0,8,Coinbase,COIN,Brian Armstrong,2020.0,T,John Stankey,2025,0
+P078,META_2016_Andreessen,FIRST_REPORT,1,1,1,93,Facebook,META,Marc Andreessen,2016.0,META,Marc Andreessen,2016,1
+P079,GOOGL_2023_Page_subpoena,FIRST_REPORT,0,0,1,80,LinkedIn,,Reid Hoffman,2023.0,GOOGL,Larry Page,2023,0
+P080,META_2025_Rogan,FIRST_REPORT,1,1,1,90,Meta Platforms,META,Mark Zuckerberg,2025.0,META,Mark Zuckerberg,2025,1
+P081,MYL_2008_Bresch_degree,FIRST_REPORT,1,1,1,60,Mylan,MYL,Heather Bresch,2008.0,MYL,Heather Bresch,2007,1
+P082,META_2016_Lavigne_meme,FIRST_REPORT,0,0,0,25,Tesla,TSLA,Elon Musk,2022.0,META,Mark Zuckerberg,2016,0
+P083,WMT_2005_Coughlin,FIRST_REPORT,0,0,0,0,,,,,WMT,Tom Coughlin,2005,0
+P084,BKNG_2016_Huston,FIRST_REPORT,0,0,0,72,Intel,INTC,Brian Krzanich,2018.0,BKNG,Darren Huston,2016,0
+P085,IPG_2016_CampbellEwald,FIRST_REPORT,1,1,0,72,Campbell-Ewald (Interpublic Group),IPG,Jim Palmer,2013.0,IPG,Jim Palmer,2016,1
+P086,LULU_2024_Wilson,FIRST_REPORT,1,1,1,93,Lululemon Athletica,LULU,Chip Wilson,2025.0,LULU,Chip Wilson,2024,1
+P087,SYK_2012_MacMillan,FIRST_REPORT,0,0,0,25,Nestlé,NESN,Laurent Freixe,2025.0,SYK,Stephen MacMillan,2012,0
+P088,MSFT_2020_Gates_relationship,FIRST_REPORT,1,1,1,96,Microsoft,MSFT,Bill Gates,2020.0,MSFT,Bill Gates,2020,1
+P089,SIG_2017_Morgan,FIRST_REPORT,0,0,0,0,,,,,SIG,Bryan Morgan,2017,0
+P090,WMT_2018_Bansal,FIRST_REPORT,1,1,1,80,Walmart (Flipkart),WMT,Binny Bansal,2018.0,WMT,Binny Bansal (Flipkart),2018,1
+P091,TSLA_2021_Dogecoin_meme,ESCALATION,1,1,1,85,Tesla,TSLA,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P092,BBY_2020_Barry,FIRST_REPORT,0,0,0,0,,,,,BBY,Corie Barry,2020,0
+P093,CMCSA_2023_Shell,FIRST_REPORT,0,0,0,15,Nestlé,NESN,Laurent Freixe,2025.0,CMCSA,Jeff Shell / Jeffrey Shell,2023,0
+P094,NVDA_2026_Huang,FIRST_REPORT,1,1,1,50,Nvidia,NVDA,Jensen Huang,2026.0,NVDA,Jensen Huang,2026,1
+P095,AMZN_2018_Mackey_audio,FIRST_REPORT,0,0,0,15,Anthropic,,Dario Amodei,2026.0,AMZN,John Mackey (Whole Foods),2018,0
+P096,AMZN_2017_RoyPrice,FIRST_REPORT,1,1,1,88,Amazon (Amazon Studios),AMZN,Roy Price,2017.0,AMZN,Roy Price,2017,1
+P097,UAA_2017_Plank_Trump,FIRST_REPORT,1,1,1,85,Under Armour,UAA,Kevin Plank,2017.0,UAA,Kevin Plank,2017,1
+P098,TSN_2024_JohnTyson_2,FIRST_REPORT,0,0,0,0,,,,,TSN,John R. Tyson (CFO),2024,0
+P099,TSLA_2026_Musk_jihadis,FIRST_REPORT,0,0,0,0,,,,,TSLA,Elon Musk,2026,0
+P100,GOOGL_2018_NYT_payouts,FIRST_REPORT,1,0,1,93,Google (Alphabet),GOOGL,Sundar Pichai,2018.0,GOOGL,Andy Rubin / Rich DeVaul,2018,1
+P101,TSLA_2022_Zilis_twins,FIRST_REPORT,1,1,1,55,Tesla,TSLA,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P102,TSLA_2022_Trudeau_meme,FIRST_REPORT,1,1,1,93,Tesla,TSLA,Elon Musk,2022.0,TSLA,Elon Musk,2022,1
+P103,MCD_2019_Easterbrook,LEGAL,1,1,1,97,McDonald's,MCD,Steve Easterbrook,2020.0,MCD,Steve Easterbrook,2020,1
+P104,NWS_2015_Murdoch_tweet,FIRST_REPORT,0,0,1,0,,,,2015.0,NWS,Rupert Murdoch,2015,0
+P105,WFC_2017_lending_head,FIRST_REPORT,1,0,1,35,Wells Fargo,WFC,Tim Sloan,2017.0,WFC,Franklin Codel,2017,1
+P106,JBL_2024_Wilson,FIRST_REPORT,0,0,0,0,,,,,JBL,Kenny Wilson,2024,0
+P107,AOS_2020_China,FIRST_REPORT,0,0,0,0,,,,,AOS,Wei Ding,2020,0
+P108,CPB_2025_exec_rant,FIRST_REPORT,0,0,0,0,,,,,CPB,Martin Bally,2025,0
+P109,JPM_2017_Dimon_DC,FIRST_REPORT,0,0,0,0,,,,,JPM,Jamie Dimon,2017,0
+P110,TSLA_2025_salute,FIRST_REPORT,1,1,1,80,Tesla,TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P111,MSFT_2021_Gates_beef,FIRST_REPORT,1,1,1,35,Microsoft,MSFT,Bill Gates,2021.0,MSFT,Bill Gates,2021,1
+P112,GOOGL_2013_Brin_affair,FIRST_REPORT,0,0,0,0,,,,,GOOGL,Sergey Brin,2013,0
+P113,CFC_2008_Mozilo_email,FIRST_REPORT,0,0,0,40,Ocwen Financial,OCN,William Erbey,2014.0,CFC,Angelo Mozilo,2008,0
+P114,FFIV_2015_Rivelo,FIRST_REPORT,0,0,0,0,,,,,FFIV,Manuel Rivelo / Manny Rivelo,2015,0
+P115,JPM_2025_Dimon_RTO,FIRST_REPORT,0,0,0,0,,,,,JPM,Jamie Dimon,2025,0
+P116,IBM_2023_Krishna,FIRST_REPORT,0,0,0,0,,,,,IBM,Arvind Krishna,2023,0
+P117,ATVI_2021_Kotick,FIRST_REPORT,1,1,1,93,Activision Blizzard,ATVI,Bobby Kotick,2021.0,ATVI,Bobby Kotick,2021,1
+P118,META_2020_sunscreen_meme,FIRST_REPORT,1,1,0,93,Meta Platforms,META,Mark Zuckerberg,2023.0,META,Mark Zuckerberg,2020,1
+P119,EQIX_2018_Smith,FIRST_REPORT,0,0,0,0,,,,,EQIX,Stephen Smith / Steve Smith,2018,0
+P120,F_2018_Nair,FIRST_REPORT,1,1,1,85,Ford Motor Company,F,Raj Nair,2017.0,F,Raj Nair,2018,1
+P121,MSFT_2016_Gates_Thailand,FIRST_REPORT,0,0,0,0,,,,,MSFT,Bill Gates,2016,0
+P122,VIAC_2020_Bakish,FIRST_REPORT,0,0,0,0,,,,,VIAC,Bob Bakish,2020,0
+P123,NKE_2018_Edwards,FIRST_REPORT,1,1,1,90,Nike,NKE,Trevor Edwards,2018.0,NKE,Trevor Edwards,2018,1
+P124,META_2018_Holocaust_remark,FIRST_REPORT,1,1,1,85,Facebook (Meta Platforms),META,Mark Zuckerberg,2018.0,META,Mark Zuckerberg,2018,1
+P125,SBUX_2015_RaceTogether,FIRST_REPORT,1,1,1,98,Starbucks,SBUX,Howard Schultz,2015.0,SBUX,Howard Schultz,2015,1
+P126,HPQ_2010_Hurd,FIRST_REPORT,0,0,0,0,,,,,HPQ,Mark Hurd,2010,0
+P127,VRTX_2019_Smith,FIRST_REPORT,0,0,0,0,,,,,VRTX,Ian Smith,2019,0
+P128,AIG_2012_ILFC,FIRST_REPORT,0,0,0,55,BP plc,BP,Bernard Looney,2023.0,AIG,Henri Courpron,2012,0
+P129,LMT_2012_Kubasik,FIRST_REPORT,0,0,0,0,,,,,LMT,Christopher Kubasik,2012,0
+P130,CBOE_2023_Tilly,FIRST_REPORT,1,1,0,80,Cboe Global Markets,CBOE,Edward Tilly,2025.0,CBOE,Edward Tilly / Ed Tilly,2023,1
+P131,WFM_2007_Mackey_sockpuppet,FIRST_REPORT,1,1,1,95,Whole Foods Market,WFMI,John Mackey,2007.0,WFM,John Mackey,2007,1
+P132,TSLA_2025_chainsaw,FIRST_REPORT,1,1,1,70,Tesla,TSLA,Elon Musk,2025.0,TSLA,Elon Musk,2025,1
+P133,DIS_2017_Lasseter,FIRST_REPORT,1,1,1,90,Walt Disney Company,DIS,John Lasseter,2017.0,DIS,John Lasseter,2017,1
+P134,AMZN_2019_Bezos_affair,FIRST_REPORT,1,1,1,97,Amazon,AMZN,Jeff Bezos,2019.0,AMZN,Jeff Bezos,2019,1
+P135,WYNN_2018_Wynn,OUTCOME_DEPART,1,1,1,97,Wynn Resorts,WYNN,Steve Wynn,2018.0,WYNN,Steve Wynn,2018,1
+P136,TSN_2025_exec,FIRST_REPORT,0,0,0,0,,,,,TSN,Tyson Foods executive,2025,0
+P137,MCD_2026_Kempczinski_burger,FIRST_REPORT,1,1,1,93,McDonald's,MCD,Chris Kempczinski,2025.0,MCD,Chris Kempczinski,2026,1
+P138,JPM_2021_Dimon_China,FIRST_REPORT,0,0,0,0,,,,,JPM,Jamie Dimon,2021,0
+P139,LRCX_2018_Anstice,FIRST_REPORT,0,0,1,0,,,,2018.0,LRCX,Martin Anstice,2018,0
+P140,AVGO_2018_Nicholas,FIRST_REPORT,0,0,0,0,,,,,AVGO,Henry Nicholas,2018,0
+P141,ANF_2013_Jeffries_remark,FIRST_REPORT,1,1,1,80,Abercrombie & Fitch,ANF,Mike Jeffries,2013.0,ANF,Mike Jeffries,2013,1
+P142,WFC_2020_Scharf,FIRST_REPORT,1,1,1,93,Wells Fargo,WFC,Charles Scharf,2020.0,WFC,Charlie Scharf,2020,1
+P143,MSFT_2019_Gates_Epstein,ESCALATION,0,1,1,80,Gates Foundation,,Bill Gates,2026.0,MSFT,Bill Gates,2026,1
+P144,AABA_2012_Thompson,FIRST_REPORT,0,1,1,90,Yahoo,YHOO,Scott Thompson,2012.0,AABA,Scott Thompson,2012,1
+P145,AMZN_2019_Bezos_affair,ESCALATION,1,1,1,97,Amazon,AMZN,Jeff Bezos,2019.0,AMZN,Jeff Bezos,2019,1

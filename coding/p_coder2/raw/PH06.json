@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH06",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "643de00572339b54b62c9bc60d7e0a0b098e161575cf5d27b74979167de9239a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline reports the CEO is battling colon cancer, a named life-threatening diagnosis, and nothing says he is leaving the role."
+ },
+ "called_utc": "2026-12-18T16:15:35+00:00"
+}

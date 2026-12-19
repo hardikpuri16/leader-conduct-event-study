@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000008818-24-000019",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "d50f86bb1d609ba1b0a278d83bf3ca70606b245839219287ce3cf05fe9d21099",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The CFO began a medical leave of absence with no diagnosis disclosed, and the packet doesn't say he is leaving the role."
+ },
+ "called_utc": "2026-12-18T16:18:08+00:00"
+}

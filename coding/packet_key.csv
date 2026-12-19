@@ -1,0 +1,146 @@
+packet_id,event_id,case_id,stage_hint,packet_kind,sources
+P001,E156,TSLA_2025_empathy,FIRST_REPORT,headlines,hand: headlines found by search
+P002,E094,TPR_2020_Zeitlin,FIRST_REPORT,headlines,D2:TPR_2020-07-21
+P003,E105,MSFT_2019_Gates_Epstein,ESCALATION,headlines,D2:MSFT_2021-08-03
+P004,E119,TSLA_2022_SpaceX_harassment,FIRST_REPORT,headlines,D2E:TSLA_2022-05-20e
+P005,E137,META_2023_cagefight_meme,FIRST_REPORT,headlines,D2:META_2023-08-09
+P006,E020,BAC_2009_Thain,FIRST_REPORT,headlines,hand: headlines found by search
+P007,E120,META_2022_Sandberg,INVESTIGATION,headlines,D2:META_2022-06-09
+P008,E049,TAP_2016_Restrepo,FIRST_REPORT,headlines,hand: headlines found by search
+P009,E126,TSLA_2022_Musketeers_meme,FIRST_REPORT,headlines,D2E:TWTR_2022-10-18e
+P010,E127,TSN_2022_JohnTyson,FIRST_REPORT,headlines,D2:TSN_2022-11-07
+P011,E146,NSC_2024_Shaw,FIRST_REPORT,headlines,D2:NSC_2024-09-08
+P012,E089,MCD_2019_Easterbrook,FIRST_REPORT,headlines+8k,D2:MCD_2019-10-19 | D3:2019-11-04:63908
+P013,E142,TSLA_2024_drug_use,FIRST_REPORT,headlines,hand: headlines found by search
+P014,E082,TWTR_2018_Dorsey_Myanmar,FIRST_REPORT,headlines,D2E:TWTR_2018-12-10e
+P015,E157,KR_2025_McMullen,FIRST_REPORT,headlines+8k,D3:2025-03-03:56873 | D2:KR_2025-03-03
+P016,E139,TSLA_2023_Musk_antisemitic,FIRST_REPORT,headlines,D2:TSLA_2023-11-14
+P017,E136,GS_2023_Solomon,FIRST_REPORT,headlines,D2:GS_2023-08-08
+P018,E076,CBS_2018_Moonves,FIRST_REPORT,headlines,D2:CBS_2018-07-27
+P019,E073,NFLX_2018_Friedland,FIRST_REPORT,headlines,hand: headlines found by search
+P020,E134,UAL_2023_Kirby_jet,FIRST_REPORT,headlines,D2:UAL_2023-07-01
+P021,E160,TSLA_2025_Trump_feud,FIRST_REPORT,headlines,D2E:TSLA_2025-06-05e
+P022,E167,CRM_2026_Benioff_ICE,FIRST_REPORT,headlines,D2:CRM_2026-02-02
+P023,E063,WYNN_2018_Wynn,FIRST_REPORT,headlines,D2:WYNN_2018-01-26
+P024,E177,NVDA_2026_Huang,ESCALATION,headlines,hand: headlines found by search
+P025,E004,WMT_2005_Coughlin,INVESTIGATION,8k,D3:2005-06-10:104169
+P026,E058,JPM_2017_Dimon_bitcoin,FIRST_REPORT,headlines,hand: headlines found by search
+P027,E086,LB_2019_Wexner_Epstein,FIRST_REPORT,headlines,hand: headlines found by search
+P028,E064,PEP_2018_Nooyi,FIRST_REPORT,headlines,D2:PEP_2018-02-06
+P029,E166,MSFT_2019_Gates_Epstein,ESCALATION,headlines,D2:MSFT_2026-01-15
+P030,E102,TSLA_2021_Musk_SNL,FIRST_REPORT,headlines,hand: headlines found by search
+P031,E109,MCD_2021_Kempczinski_texts,FIRST_REPORT,headlines,D2:MCD_2021-10-25
+P032,E054,UAL_2017_Munoz,FIRST_REPORT,headlines,D2:UAL_2017-04-10
+P033,E088,MSFT_2019_Gates_Epstein,FIRST_REPORT,headlines,D2:MSFT_2019-09-21
+P034,E069,DIS_2017_Lasseter,OUTCOME_DEPART,headlines,D2E:DIS_2018-06-09e
+P035,E117,META_2022_Sandberg,FIRST_REPORT,headlines,D2:FB_2022-04-11
+P036,E118,TSLA_2022_Musk_Gates_meme,FIRST_REPORT,headlines,D2:MSFT_2022-04-23
+P037,E014,ELV_2007_Colby,FIRST_REPORT,headlines,hand: headlines found by search
+P038,E070,TWTR_2018_Dorsey_ChickfilA,FIRST_REPORT,headlines,D2E:TWTR_2018-06-11e
+P039,E123,TSLA_2022_Musk_Brin_affair,FIRST_REPORT,headlines,D2:GOOG_2022-07-24
+P040,E128,KDP_2022_Dokmecioglu,FIRST_REPORT,headlines,D2:KDP_2022-11-10
+P041,E174,LHX_2026_Kubasik,FIRST_REPORT,headlines+8k,D3:2026-08-17:202058 | D2:LHX_2026-08-17
+P042,E022,WFM_2009_Mackey_oped,FIRST_REPORT,headlines,hand: headlines found by search
+P043,E148,AMZN_2024_Bezos_Trump,FIRST_REPORT,headlines,D2:AMZN_2024-11-22
+P044,E168,GS_2026_Ruemmler,FIRST_REPORT,headlines,D2:GS_2026-02-07
+P045,E132,ATVI_2023_Kotick_remark,FIRST_REPORT,headlines,D2:ATVI_2023-05-31
+P046,E001,BA_2005_Stonecipher,FIRST_REPORT,8k,D3:2005-03-10:12927
+P047,E100,LLY_2021_Smiley,FIRST_REPORT,8k,D3:2021-02-09:59478
+P048,E179,NVDA_2026_Huang,OUTCOME_DEPART,headlines,hand: headlines found by search
+P049,E147,NSC_2024_Shaw,OUTCOME_DEPART,headlines,hand: headlines found by search
+P050,E072,INTC_2018_Krzanich,FIRST_REPORT,headlines,D2:INTC_2018-06-21
+P051,E052,META_2017_Zuckerberg_Hawaii,FIRST_REPORT,headlines,D2E:FB_2017-01-27e
+P052,E047,FOXA_2016_Ailes,FIRST_REPORT,headlines,hand: headlines found by search
+P053,E129,ZTS_2023_David,FIRST_REPORT,8k,D3:2023-02-07:1555280
+P054,E048,FOXA_2016_Ailes,OUTCOME_DEPART,headlines,hand: headlines found by search
+P055,E114,RL_2022_Smith,FIRST_REPORT,headlines+8k,D3:2022-03-02:1037038 | D2:RL_2022-03-02
+P056,E087,GOOGL_2019_Drummond,FIRST_REPORT,headlines,hand: headlines found by search
+P057,E113,EL_2022_Demsey,FIRST_REPORT,headlines,D2:EL_2022-02-28
+P058,E149,TSLA_2024_AfD_post,FIRST_REPORT,headlines,hand: headlines found by search
+P059,E178,NVDA_2026_Huang,ESCALATION,headlines,hand: headlines found by search
+P060,E028,BBY_2012_Dunn,FIRST_REPORT,headlines,hand: headlines found by search
+P061,E075,TXN_2018_Crutcher,FIRST_REPORT,headlines,D2:TXN_2018-07-17
+P062,E107,NFLX_2021_Sarandos,FIRST_REPORT,headlines,D2:NFLX_2021-10-12
+P063,E151,TSLA_2024_AfD_post,ESCALATION,headlines,hand: headlines found by search
+P064,E099,TSLA_2021_Dogecoin_meme,FIRST_REPORT,headlines,D2:TSLA_2021-01-18
+P065,E027,ADP_2011_Butler,FIRST_REPORT,headlines,hand: headlines found by search
+P066,E103,MSFT_2020_Gates_relationship,ESCALATION,headlines,D2:MSFT_2021-05-03
+P067,E030,BBY_2012_Dunn,ESCALATION,8k,D3:2012-05-14:764478
+P068,E133,MSFT_2023_Gates_hiring,FIRST_REPORT,headlines,D2:MSFT_2023-06-29
+P069,E108,META_2021_household_staff,FIRST_REPORT,headlines,D2E:FB_2021-10-27e
+P070,E135,F_2023_LouisVictor,FIRST_REPORT,headlines,D2:F_2023-07-11
+P071,E104,META_2021_surfboard_meme,FIRST_REPORT,headlines,D2:FB_2021-07-05
+P072,E046,F_2016_EdselFord,FIRST_REPORT,headlines,D2:F_2016-07-05
+P073,E080,TWTR_2018_Dorsey_placard,FIRST_REPORT,headlines,D2E:TWTR_2018-11-20e
+P074,E153,TSLA_2025_past_guilt,FIRST_REPORT,headlines,hand: headlines found by search
+P075,E125,TSLA_2022_Ukraine_plan,FIRST_REPORT,headlines,hand: headlines found by search
+P076,E164,CRM_2025_Benioff_Guard,FIRST_REPORT,headlines,D2:CRM_2025-10-16
+P077,E162,T_2025_Stankey_memo,FIRST_REPORT,headlines,hand: headlines found by search
+P078,E043,META_2016_Andreessen,FIRST_REPORT,headlines,D2E:FB_2016-02-11e
+P079,E131,GOOGL_2023_Page_subpoena,FIRST_REPORT,headlines,D2:GOOG_2023-05-04
+P080,E150,META_2025_Rogan,FIRST_REPORT,headlines,hand: headlines found by search
+P081,E016,MYL_2008_Bresch_degree,FIRST_REPORT,headlines,hand: headlines found by search
+P082,E051,META_2016_Lavigne_meme,FIRST_REPORT,headlines,D2:FB_2016-12-08
+P083,E003,WMT_2005_Coughlin,FIRST_REPORT,headlines,hand: headlines found by search
+P084,E044,BKNG_2016_Huston,FIRST_REPORT,headlines,D2:BKNG_2016-04-28
+P085,E042,IPG_2016_CampbellEwald,FIRST_REPORT,headlines,D2:CPB_2016-01-08
+P086,E141,LULU_2024_Wilson,FIRST_REPORT,headlines,D2:LULU_2024-01-04
+P087,E031,SYK_2012_MacMillan,FIRST_REPORT,headlines,hand: headlines found by search
+P088,E092,MSFT_2020_Gates_relationship,FIRST_REPORT,headlines,D2:MSFT_2020-03-13
+P089,E056,SIG_2017_Morgan,FIRST_REPORT,headlines,hand: headlines found by search
+P090,E079,WMT_2018_Bansal,FIRST_REPORT,headlines,D2:WMT_2018-11-13
+P091,E121,TSLA_2021_Dogecoin_meme,ESCALATION,headlines,hand: headlines found by search
+P092,E090,BBY_2020_Barry,FIRST_REPORT,headlines,D2:BBY_2020-01-17
+P093,E130,CMCSA_2023_Shell,FIRST_REPORT,headlines+8k,D2:CMCSA_2023-04-23 | D3:2023-04-24:1166691
+P094,E176,NVDA_2026_Huang,FIRST_REPORT,headlines,D2:NVDA_2026-10-20
+P095,E071,AMZN_2018_Mackey_audio,FIRST_REPORT,headlines,D2:AMZN_2018-06-13
+P096,E059,AMZN_2017_RoyPrice,FIRST_REPORT,headlines,D2:AMZN_2017-10-12
+P097,E053,UAA_2017_Plank_Trump,FIRST_REPORT,headlines,hand: headlines found by search
+P098,E144,TSN_2024_JohnTyson_2,FIRST_REPORT,headlines,D2:TSN_2024-06-13
+P099,E175,TSLA_2026_Musk_jihadis,FIRST_REPORT,headlines,D2:TSLA_2026-10-03
+P100,E078,GOOGL_2018_NYT_payouts,FIRST_REPORT,headlines,D2E:GOOGL_2018-10-25e
+P101,E122,TSLA_2022_Zilis_twins,FIRST_REPORT,headlines,hand: headlines found by search
+P102,E112,TSLA_2022_Trudeau_meme,FIRST_REPORT,headlines,D2E:TSLA_2022-02-17e
+P103,E095,MCD_2019_Easterbrook,LEGAL,headlines,D2:MCD_2020-07-29
+P104,E040,NWS_2015_Murdoch_tweet,FIRST_REPORT,headlines,D2:NWS_2015-10-08
+P105,E060,WFC_2017_lending_head,FIRST_REPORT,headlines,D2E:WFC_2017-11-17e
+P106,E143,JBL_2024_Wilson,FIRST_REPORT,8k,D3:2024-04-18:898293
+P107,E091,AOS_2020_China,FIRST_REPORT,8k,D3:2020-02-24:91142
+P108,E165,CPB_2025_exec_rant,FIRST_REPORT,headlines,D2:CPB_2025-11-26
+P109,E057,JPM_2017_Dimon_DC,FIRST_REPORT,headlines,D2:JPM_2017-07-14
+P110,E152,TSLA_2025_salute,FIRST_REPORT,headlines,hand: headlines found by search
+P111,E101,MSFT_2021_Gates_beef,FIRST_REPORT,headlines,D2:MSFT_2021-01-27
+P112,E036,GOOGL_2013_Brin_affair,FIRST_REPORT,headlines,hand: headlines found by search
+P113,E017,CFC_2008_Mozilo_email,FIRST_REPORT,headlines,hand: headlines found by search
+P114,E041,FFIV_2015_Rivelo,FIRST_REPORT,headlines,D2:FFIV_2015-12-14
+P115,E154,JPM_2025_Dimon_RTO,FIRST_REPORT,headlines,D2:JPM_2025-02-11
+P116,E140,IBM_2023_Krishna,FIRST_REPORT,headlines,D2:IBM_2023-12-13
+P117,E110,ATVI_2021_Kotick,FIRST_REPORT,headlines,D2:ATVI_2021-11-16
+P118,E093,META_2020_sunscreen_meme,FIRST_REPORT,headlines,D2E:FB_2020-07-20e
+P119,E062,EQIX_2018_Smith,FIRST_REPORT,headlines,D2:EQIX_2018-01-25
+P120,E066,F_2018_Nair,FIRST_REPORT,headlines,D2:F_2018-02-19
+P121,E045,MSFT_2016_Gates_Thailand,FIRST_REPORT,headlines,D2:MSFT_2016-06-27
+P122,E097,VIAC_2020_Bakish,FIRST_REPORT,headlines,D2:VIAC_2020-09-24
+P123,E068,NKE_2018_Edwards,FIRST_REPORT,headlines,D2:NKE_2018-03-16
+P124,E074,META_2018_Holocaust_remark,FIRST_REPORT,headlines,hand: headlines found by search
+P125,E038,SBUX_2015_RaceTogether,FIRST_REPORT,headlines,D2:SBUX_2015-03-18
+P126,E023,HPQ_2010_Hurd,FIRST_REPORT,8k,D3:2010-08-06:47217
+P127,E084,VRTX_2019_Smith,FIRST_REPORT,headlines,hand: headlines found by search
+P128,E032,AIG_2012_ILFC,FIRST_REPORT,headlines,hand: headlines found by search
+P129,E033,LMT_2012_Kubasik,FIRST_REPORT,headlines,hand: headlines found by search
+P130,E138,CBOE_2023_Tilly,FIRST_REPORT,headlines+8k,D3:2023-09-19:1374310 | D2:CBOE_2023-09-19
+P131,E015,WFM_2007_Mackey_sockpuppet,FIRST_REPORT,headlines,hand: headlines found by search
+P132,E155,TSLA_2025_chainsaw,FIRST_REPORT,headlines,hand: headlines found by search
+P133,E061,DIS_2017_Lasseter,FIRST_REPORT,headlines,D2:DIS_2017-11-02
+P134,E083,AMZN_2019_Bezos_affair,FIRST_REPORT,headlines,D2:AMZN_2019-01-10
+P135,E065,WYNN_2018_Wynn,OUTCOME_DEPART,headlines,hand: headlines found by search
+P136,E163,TSN_2025_exec,FIRST_REPORT,headlines,D2:TSN_2025-09-04
+P137,E170,MCD_2026_Kempczinski_burger,FIRST_REPORT,headlines,D2:MCD_2026-03-02
+P138,E111,JPM_2021_Dimon_China,FIRST_REPORT,headlines,D2:JPM_2021-11-24
+P139,E081,LRCX_2018_Anstice,FIRST_REPORT,headlines,D2:LRCX_2018-12-05
+P140,E077,AVGO_2018_Nicholas,FIRST_REPORT,headlines,D2:AVGO_2018-08-10
+P141,E035,ANF_2013_Jeffries_remark,FIRST_REPORT,headlines,hand: headlines found by search
+P142,E096,WFC_2020_Scharf,FIRST_REPORT,headlines,D2:WFC_2020-09-21
+P143,E169,MSFT_2019_Gates_Epstein,ESCALATION,headlines,D2E:MSFT_2026-02-25e
+P144,E029,AABA_2012_Thompson,FIRST_REPORT,headlines,hand: headlines found by search
+P145,E085,AMZN_2019_Bezos_affair,ESCALATION,headlines,D2E:AMZN_2019-02-08e

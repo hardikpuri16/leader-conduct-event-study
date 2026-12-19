@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-21-350816",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "923cc75241af0e6ef4f5c903777c5d4251e98f35fd9654d38c51aa0165c12e88",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO was hospitalized for an unspecified injury with no diagnosis, and an interim CEO was named, so the leader is temporarily away and not leaving the role."
+ },
+ "called_utc": "2026-12-18T16:13:04+00:00"
+}

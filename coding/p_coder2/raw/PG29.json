@@ -1,0 +1,17 @@
+{
+ "packet_id": "PG29",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "c0b481a8abac9017bdbac58a3dd1f1a2ceb1a6d70d14604f8f3643a81bda50d3",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The chairman and CEO died after a stroke, so the type is DEATH."
+ },
+ "called_utc": "2026-12-18T16:12:44+00:00"
+}

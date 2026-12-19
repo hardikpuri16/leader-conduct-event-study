@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR14",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "82fe889d3ddb944f72a273e463c8ba6cf70f3cc3426ce939ee6ab0520463bfed",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report the CEO was shot and killed, so the leader died (DEATH takes precedence over VIOLENCE)."
+ },
+ "called_utc": "2026-12-18T16:14:23+00:00"
+}

@@ -1,0 +1,2 @@
+wrds  # separate venv .venv-wrds: wrds pins pandas<2.3, the main .venv uses pandas 3.1.1
+pyarrow

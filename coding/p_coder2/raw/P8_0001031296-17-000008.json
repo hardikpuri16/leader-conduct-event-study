@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001031296-17-000008",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "4a1ba1a3a70832ff0d4f1f3c507223998c12211cf17bd1203c29d48db5dca152",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Director Heisler leaves the board due to health reasons, which counts as ILLNESS even without a named diagnosis."
+ },
+ "called_utc": "2026-12-18T16:15:46+00:00"
+}

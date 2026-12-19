@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-21-186774",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "234ddf456874647f205a4d9723dda62609f6fa19dceb4ad509e408bc8a30fcf6",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The earliest report in the packet, the SEC filing, discloses that Wallace is receiving cancer treatments and is moving from EVP to special projects. The later headline reports his death from cancer."
+ },
+ "called_utc": "2026-12-18T16:16:36+00:00"
+}

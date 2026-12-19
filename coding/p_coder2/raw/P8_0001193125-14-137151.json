@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-14-137151",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "af0a3de74ffc29ee5cab237c367b3fff0375913db0c613e920f38ae170639593",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CFO announces retirement by Aug 31, 2014 for health reasons (orthopedic issues), which counts as ILLNESS under the departure-for-health rule."
+ },
+ "called_utc": "2026-12-18T16:18:48+00:00"
+}

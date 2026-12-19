@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000006281-13-000010",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "5472985a1fcc9b5463cd6aa5cbbe12aabc00bf340c368719f3ed9355121d263e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO Jerry Fishman died suddenly of an apparent heart attack, per the press release and headlines."
+ },
+ "called_utc": "2026-12-18T16:14:10+00:00"
+}

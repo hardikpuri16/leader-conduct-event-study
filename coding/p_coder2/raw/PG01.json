@@ -1,0 +1,17 @@
+{
+ "packet_id": "PG01",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "c001cabe393cc4384900d756793f0f1623fc591d9b4299b10f4d236d2d9eed2b",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "NONE",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Ordinary planned CEO retirement with a successor named; no illness, death, or other shock reported."
+ },
+ "called_utc": "2026-12-18T16:12:51+00:00"
+}

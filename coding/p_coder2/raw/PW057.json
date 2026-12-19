@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW057",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8d628a49bc0c3c31ee96188fb8c62cc9efd1d4d5d527ac0091dafbd9a3ab67c6",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Intel co-founder Gordon Moore died at 94."
+ },
+ "called_utc": "2026-12-18T16:16:55+00:00"
+}

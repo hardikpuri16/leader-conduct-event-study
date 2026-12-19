@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000950136-06-004755",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "9928b2e99e02b93776935607cb719d6046f1dae497bbd5588ba63368f1780e1b",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Chairman and CEO Frank Lanza died suddenly on June 6, 2006, per the headlines and the company press release."
+ },
+ "called_utc": "2026-12-18T16:12:09+00:00"
+}

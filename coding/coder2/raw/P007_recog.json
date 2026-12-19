@@ -1,0 +1,130 @@
+{
+ "packet_id": "P007",
+ "task": "recog",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "5a7e0cf7cac875f1769a4b91af9a405b0ef129d4a960d3fac8b1d27ad24ac829",
+ "seconds": 5.4,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "company_guess": "Meta Platforms",
+  "ticker_guess": "META",
+  "leader_guess": "Sheryl Sandberg",
+  "year_guess": 2022,
+  "confidence": 93
+ },
+ "cost_usd_reported": 0.0071471,
+ "called_utc": "2026-11-23T09:53:13+00:00",
+ "cli_output": {
+  "duration_api_ms": 3673,
+  "stop_reason": "tool_use",
+  "session_id": "8f3d1cd4-bf41-46f2-a8c0-bf44fcbb09a4",
+  "total_cost_usd": 0.0071471,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 813,
+   "cache_read_input_tokens": 811,
+   "output_tokens": 381,
+   "output_tokens_details": {
+    "thinking_tokens": 212
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 813,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 381,
+     "cache_read_input_tokens": 811,
+     "cache_creation_input_tokens": 813,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 813
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 381,
+    "cacheReadInputTokens": 811,
+    "cacheCreationInputTokens": 813,
+    "webSearchRequests": 0,
+    "costUSD": 0.0071471,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 212,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 813,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"company_guess\":\"Meta Platforms\",\"ticker_guess\":\"META\",\"leader_guess\":\"Sheryl Sandberg\",\"year_guess\":2022,\"confidence\":93}",
+  "structured_output": {
+   "company_guess": "Meta Platforms",
+   "ticker_guess": "META",
+   "leader_guess": "Sheryl Sandberg",
+   "year_guess": 2022,
+   "confidence": 93
+  },
+  "ttft_ms": 3386,
+  "type": "result",
+  "duration_ms": 4124,
+  "uuid": "9d08b99c-e9ff-449e-b023-fdeae6e801d9",
+  "ttft_stream_ms": 1412,
+  "time_to_request_ms": 451,
+  "first_content_frame_ms": 1413,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

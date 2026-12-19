@@ -1,0 +1,130 @@
+{
+ "packet_id": "P042",
+ "task": "recog",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "12a35b5a17ab377c79a967bcbf90e15b241ed802fb9d538bcf849ad7c286842a",
+ "seconds": 3.3,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "company_guess": "Whole Foods Market",
+  "ticker_guess": "WFM",
+  "leader_guess": "John Mackey",
+  "year_guess": 2009,
+  "confidence": 97
+ },
+ "cost_usd_reported": 0.0044571,
+ "called_utc": "2026-11-23T10:01:00+00:00",
+ "cli_output": {
+  "duration_api_ms": 1698,
+  "stop_reason": "tool_use",
+  "session_id": "036828fc-a5fe-41d4-9357-bb72f45740ea",
+  "total_cost_usd": 0.0044571,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 678,
+   "cache_read_input_tokens": 811,
+   "output_tokens": 166,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 678,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 166,
+     "cache_read_input_tokens": 811,
+     "cache_creation_input_tokens": 678,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 678
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 166,
+    "cacheReadInputTokens": 811,
+    "cacheCreationInputTokens": 678,
+    "webSearchRequests": 0,
+    "costUSD": 0.0044571,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 678,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"company_guess\":\"Whole Foods Market\",\"ticker_guess\":\"WFM\",\"leader_guess\":\"John Mackey\",\"year_guess\":2009,\"confidence\":97}",
+  "structured_output": {
+   "company_guess": "Whole Foods Market",
+   "ticker_guess": "WFM",
+   "leader_guess": "John Mackey",
+   "year_guess": 2009,
+   "confidence": 97
+  },
+  "ttft_ms": 2287,
+  "type": "result",
+  "duration_ms": 2310,
+  "uuid": "5db4ce07-a265-4887-84fc-7fda33e54ede",
+  "ttft_stream_ms": 1623,
+  "time_to_request_ms": 612,
+  "first_content_frame_ms": 1623,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

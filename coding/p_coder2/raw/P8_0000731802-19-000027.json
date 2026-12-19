@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000731802-19-000027",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "aa81fd1f877b3902075c06ef5eac9edef079aa9332ec3a480236ea003304669b",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO steps down effective Sept 30, 2019 due to health considerations/a recent health issue, which counts as ILLNESS even without a named diagnosis."
+ },
+ "called_utc": "2026-12-18T16:14:26+00:00"
+}

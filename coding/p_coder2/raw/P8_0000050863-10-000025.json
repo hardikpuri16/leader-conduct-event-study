@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000050863-10-000025",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3ee090cb5b4608fe55b8e56d426791b90b2a2e56dfe9a93ac33a767cd515318a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Executive suffered a stroke (a named, serious diagnosis) and is taking a temporary medical leave, so he stays in his role."
+ },
+ "called_utc": "2026-12-18T16:16:52+00:00"
+}

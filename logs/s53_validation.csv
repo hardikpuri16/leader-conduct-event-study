@@ -1,0 +1,41 @@
+model,n,firms,severity_effect,term,rej_cluster_t,rej_wcb
+H2 primary (2015-07+),47,24,0.0,severity,0.068,0.05
+H2 primary (2015-07+),47,24,0.0,founder_ceo,0.091,0.054
+H2 primary (2015-07+),47,24,0.0,ceo_media_share,0.193,0.086
+H2 primary (2015-07+),47,24,0.0,ln_mktcap,0.067,0.045
+H2 primary (2015-07+),47,24,-0.015,severity,0.286,0.199
+H2 primary (2015-07+),47,24,-0.015,founder_ceo,0.101,0.059
+H2 primary (2015-07+),47,24,-0.015,ceo_media_share,0.216,0.09
+H2 primary (2015-07+),47,24,-0.015,ln_mktcap,0.078,0.063
+"H2 all years, no media share",55,31,0.0,severity,0.087,0.048
+"H2 all years, no media share",55,31,0.0,founder_ceo,0.082,0.058
+"H2 all years, no media share",55,31,0.0,ln_mktcap,0.062,0.055
+"H2 all years, no media share",55,31,-0.015,severity,0.374,0.242
+"H2 all years, no media share",55,31,-0.015,founder_ceo,0.076,0.037
+"H2 all years, no media share",55,31,-0.015,ln_mktcap,0.082,0.059
+H3 all attention,37,14,0.0,severity,0.059,0.056
+H3 all attention,37,14,0.0,founder_ceo,0.107,0.064
+H3 all attention,37,14,0.0,ceo_media_share,0.251,0.078
+H3 all attention,37,14,0.0,ln_mktcap,0.107,0.052
+H3 all attention,37,14,0.0,news_z_log,0.082,0.051
+H3 all attention,37,14,0.0,wiki_z_firm_log,0.14,0.076
+H3 all attention,37,14,0.0,wiki_z_leader_log,0.13,0.065
+H3 all attention,37,14,-0.015,severity,0.24,0.141
+H3 all attention,37,14,-0.015,founder_ceo,0.108,0.056
+H3 all attention,37,14,-0.015,ceo_media_share,0.226,0.074
+H3 all attention,37,14,-0.015,ln_mktcap,0.092,0.052
+H3 all attention,37,14,-0.015,news_z_log,0.071,0.053
+H3 all attention,37,14,-0.015,wiki_z_firm_log,0.109,0.045
+H3 all attention,37,14,-0.015,wiki_z_leader_log,0.094,0.046
+H6 exploratory (2015-07+),47,24,0.0,severity,0.078,0.047
+H6 exploratory (2015-07+),47,24,0.0,founder_ceo,0.116,0.069
+H6 exploratory (2015-07+),47,24,0.0,ceo_media_share,0.186,0.063
+H6 exploratory (2015-07+),47,24,0.0,ln_mktcap,0.084,0.058
+H6 exploratory (2015-07+),47,24,0.0,sev_x_founder,0.103,0.055
+H6 exploratory (2015-07+),47,24,0.0,sev_x_media,0.176,0.042
+H6 exploratory (2015-07+),47,24,-0.015,severity,0.174,0.114
+H6 exploratory (2015-07+),47,24,-0.015,founder_ceo,0.124,0.068
+H6 exploratory (2015-07+),47,24,-0.015,ceo_media_share,0.179,0.065
+H6 exploratory (2015-07+),47,24,-0.015,ln_mktcap,0.081,0.051
+H6 exploratory (2015-07+),47,24,-0.015,sev_x_founder,0.12,0.07
+H6 exploratory (2015-07+),47,24,-0.015,sev_x_media,0.193,0.043

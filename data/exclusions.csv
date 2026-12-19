@@ -1,0 +1,14 @@
+event_id,reason,rule
+E125,"rule 6: 115 valid estimation returns, 0 missing in [-1, +20]",8.6
+E126,"rule 6: 115 valid estimation returns, 0 missing in [-1, +20]",8.6
+E166,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E167,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E168,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E169,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E170,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E174,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E175,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E176,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E177,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E178,price_data_pending: day 0 after CRSP end 2025-12-31,8.6
+E179,price_data_pending: day 0 after CRSP end 2025-12-31,8.6

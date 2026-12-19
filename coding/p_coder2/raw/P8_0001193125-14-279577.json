@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-14-279577",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "fb2dbff42a6f3c89ed2bf590dd64f4267c2fe690f77cf95424d91405412682f5",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Director Schiro retired from the board to undergo treatment after a multiple myeloma diagnosis."
+ },
+ "called_utc": "2026-12-18T16:18:22+00:00"
+}

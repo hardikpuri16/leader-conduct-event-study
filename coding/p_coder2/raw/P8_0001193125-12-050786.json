@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-12-050786",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "b1554cc8613f3130c3b3889081f82deb45012575e3eedb9423de509979c2779c",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Chairman/CEO takes a temporary medical leave with no diagnosis disclosed and stays on the board."
+ },
+ "called_utc": "2026-12-18T16:15:09+00:00"
+}

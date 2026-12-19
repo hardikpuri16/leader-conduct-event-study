@@ -1,0 +1,42 @@
+\begin{table}[tbp]
+\centering\linespread{1}\selectfont
+{\normalsize Table 1: Sample Construction}\par\medskip
+\footnotesize
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lr}
+\toprule
+Step & Events \\
+\midrule
+\multicolumn{2}{l}{\textit{Panel A: Conduct sample, 2005--2025}} \\
+Screened events on the locked list & 179 \\
+\hspace{1em}Excluded: outside the scope rules & 18 \\
+\hspace{1em}Excluded: borderline case, ruled out by the author & 9 \\
+\hspace{1em}Excluded: firm not in the S\&P 500 on day 0 & 4 \\
+\hspace{1em}Excluded: fails the two-source rule & 3 \\
+\hspace{1em}Excluded: split into separate events & 1 \\
+\hspace{1em}Excluded: withdrawn & 1 \\
+Included events & 143 \\
+\hspace{1em}Dated in 2026, after the end of CRSP data & 11 \\
+\hspace{1em}Fewer than 120 estimation-window returns & 2 \\
+Events with returns, all stages & 130 \\
+First reports with returns & 113 \\
+\hspace{1em}Core tier, core leader & 55 \\
+\hspace{1em}Headline sample (core tier, core leader, clean) & 33 \\
+\addlinespace
+\multicolumn{2}{l}{\textit{Panel B: Comparison sample of ordinary CEO departures, 2005--2023}} \\
+S\&P 500 CEO departures in the Gentry et al. (2021) data, codes 1--3, 5 and 6 & 782 \\
+\hspace{1em}Excluded: planned, or timing unknown & 70 \\
+\hspace{1em}Excluded: outside 2005--2023 & 15 \\
+\hspace{1em}Excluded by hand check: interim or returning CEO & 4 \\
+\hspace{1em}Excluded by hand check: exit under a pending takeover & 4 \\
+\hspace{1em}Excluded by hand check: data error & 1 \\
+\hspace{1em}Excluded: already in the conduct sample & 1 \\
+Included departures & 687 \\
+\hspace{1em}Linked to CRSP & 686 \\
+Departures with returns & 683 \\
+\hspace{1em}Of which forced & 229 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize The table traces both samples from the screened lists to the events with abnormal returns. Conduct events with day 0 on or before 31 December 2025 enter the tests; events dated in 2026 wait for the next CRSP update. An event needs at least 120 valid returns in the estimation window (trading days \textminus{}250 to \textminus{}30). Core leaders are CEOs, chairs and founders who hold a role; core-tier events involve personal conduct not tied to the firm's business; clean events have no other firm news within two trading days.\end{minipage}
+\end{table}

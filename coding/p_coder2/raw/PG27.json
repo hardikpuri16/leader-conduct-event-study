@@ -1,0 +1,17 @@
+{
+ "packet_id": "PG27",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8ea4cfd4a6accce8b9e8c25947c55f082b04e8e78d0963972efb9b7008bcd011",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The chairman and CEO died unexpectedly, as reported in the company's announcement."
+ },
+ "called_utc": "2026-12-18T16:13:38+00:00"
+}

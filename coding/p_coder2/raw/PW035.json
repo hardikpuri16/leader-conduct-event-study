@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW035",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "bcd5f56ce681a84c37764e1c9bd9ec2456d17df78c46ed2afcead50dbd8786b0",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that company founder William Pulte died at age 85."
+ },
+ "called_utc": "2026-12-18T16:17:41+00:00"
+}

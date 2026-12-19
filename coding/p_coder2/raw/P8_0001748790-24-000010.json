@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001748790-24-000010",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1af432a9f069b8c8561cd0b8f3372fc5e437f9acc352a97e9007545f8729b664",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "CEO retires from the CEO and board roles for health reasons, which counts as ILLNESS even though no diagnosis is named."
+ },
+ "called_utc": "2026-12-18T16:13:12+00:00"
+}

@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering\linespread{1}\selectfont
+{\normalsize Table 8: Headline Tests Adjusted for Multiple Testing}\par\medskip
+\footnotesize
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrr}
+\toprule
+Hypothesis & Test & p & p Holm \\
+\midrule
+H1 & Headline mean CAR[\textminus{}1, +1], KP test & 0.169 & 0.847 \\
+H2 & Severity, primary regression & 0.055 & 0.331 \\
+H3 & Three attention terms, Bonferroni-combined & 0.410 & 1.000 \\
+H4 & Stayed minus departed, CAR[+2, +20] & 0.588 & 1.000 \\
+H5 & Conduct versus all unplanned exits, difference in means & 0.616 & 1.000 \\
+H6 & Two interactions, Bonferroni-combined & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize One test per hypothesis: the pre-set test of the primary specification. H2 to H6 use the wild-cluster restricted bootstrap. For H3 and H6, which test several coefficients, the smallest p-value times the number of coefficients (capped at 1) is the hypothesis's p. p Holm applies the Holm (1979) step-down adjustment across the six tests. The adjustment was chosen after all results were known; the unadjusted p-values are the pre-set tests.\end{minipage}
+\end{table}

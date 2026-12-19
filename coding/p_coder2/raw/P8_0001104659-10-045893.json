@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001104659-10-045893",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "aa1010dd1f259e4c8da868a669d3ea122c8439ae4b5eeb5dae565fabd299263a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Chairman and CEO takes a temporary medical leave of absence with no diagnosis disclosed, and he stays in the role."
+ },
+ "called_utc": "2026-12-18T16:14:43+00:00"
+}

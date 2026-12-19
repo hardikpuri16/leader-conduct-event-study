@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-17-032681",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "ab64c296b6659c56ec7cd652e098ebf877518c2083b5e6d481e75225f3501865",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The non-executive chairman of the board died, as reported in the headline and company press release."
+ },
+ "called_utc": "2026-12-18T16:17:49+00:00"
+}

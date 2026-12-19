@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH05",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "a58798bf7ca8121f33efbadca48fe7abffedd1fe30a261094f8ed5a56f408ce1",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "NONE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "A back injury from a yachting accident is not a serious illness, medical leave, or hospitalisation as disclosed, and no leave or departure is reported."
+ },
+ "called_utc": "2026-12-18T16:15:32+00:00"
+}

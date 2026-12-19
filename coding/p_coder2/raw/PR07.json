@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR07",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8a8942a1838a411b69e0d0a606dfb04a9d54b184e29741d023b15fdb0508d26a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline names lymphoma cancer diagnosis for the leader; no sign he leaves the role in this announcement."
+ },
+ "called_utc": "2026-12-18T16:14:56+00:00"
+}

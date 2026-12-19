@@ -1,0 +1,134 @@
+{
+ "packet_id": "P015",
+ "task": "code_1",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "77446f8f04d18267fc75f556da5848a6aedee153e5b1ad0262233ab715ee08a5",
+ "seconds": 3.3,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "POLICY",
+  "conduct_type_2": null,
+  "conduct_unspecified": 1,
+  "severity": 2,
+  "credibility": "named",
+  "firm_response": "investigate",
+  "comment": "Conduct is never described, only \"personal conduct\"; filing says it did not involve company associates and was unrelated to financial performance."
+ },
+ "cost_usd_reported": 0.0068609,
+ "called_utc": "2026-11-23T09:54:48+00:00",
+ "cli_output": {
+  "duration_api_ms": 1852,
+  "stop_reason": "tool_use",
+  "session_id": "64d4096d-d927-420d-aca8-c7958087d116",
+  "total_cost_usd": 0.0068609,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1064,
+   "cache_read_input_tokens": 1509,
+   "output_tokens": 245,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1064,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 245,
+     "cache_read_input_tokens": 1509,
+     "cache_creation_input_tokens": 1064,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1064
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 245,
+    "cacheReadInputTokens": 1509,
+    "cacheCreationInputTokens": 1064,
+    "webSearchRequests": 0,
+    "costUSD": 0.0068609,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1064,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"POLICY\",\"conduct_type_2\":null,\"conduct_unspecified\":1,\"severity\":2,\"credibility\":\"named\",\"firm_response\":\"investigate\",\"comment\":\"Conduct is never described, only \\\"personal conduct\\\"; filing says it did not involve company associates and was unrelated to financial performance.\"}",
+  "structured_output": {
+   "conduct_type": "POLICY",
+   "conduct_type_2": null,
+   "conduct_unspecified": 1,
+   "severity": 2,
+   "credibility": "named",
+   "firm_response": "investigate",
+   "comment": "Conduct is never described, only \"personal conduct\"; filing says it did not involve company associates and was unrelated to financial performance."
+  },
+  "ttft_ms": 2032,
+  "type": "result",
+  "duration_ms": 2051,
+  "uuid": "62ebfca2-71f5-4cf4-aece-89bcfbee4079",
+  "ttft_stream_ms": 925,
+  "time_to_request_ms": 201,
+  "first_content_frame_ms": 925,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

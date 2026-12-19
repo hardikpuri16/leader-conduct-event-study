@@ -1,0 +1,134 @@
+{
+ "packet_id": "P035",
+ "task": "code_1",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "8dd956e2a07b630bebcf204630d8af8e59f1a79cdceca2c5142ebdfbe3715bbd",
+ "seconds": 3.2,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "POLICY",
+  "conduct_type_2": "REL",
+  "conduct_unspecified": 0,
+  "severity": 2,
+  "credibility": "named",
+  "firm_response": "investigate",
+  "comment": "Misuse of company resources to suppress news about a then-boyfriend (an outside CEO); the relationship was not with an employee, so REL is only a weak secondary fit."
+ },
+ "cost_usd_reported": 0.0058569,
+ "called_utc": "2026-11-23T09:59:11+00:00",
+ "cli_output": {
+  "duration_api_ms": 1869,
+  "stop_reason": "tool_use",
+  "session_id": "b87e7a26-9a47-4d35-864d-aa34d86b0ac2",
+  "total_cost_usd": 0.0058569,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 773,
+   "cache_read_input_tokens": 1509,
+   "output_tokens": 261,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 773,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 261,
+     "cache_read_input_tokens": 1509,
+     "cache_creation_input_tokens": 773,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 773
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 261,
+    "cacheReadInputTokens": 1509,
+    "cacheCreationInputTokens": 773,
+    "webSearchRequests": 0,
+    "costUSD": 0.0058569,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 773,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"POLICY\",\"conduct_type_2\":\"REL\",\"conduct_unspecified\":0,\"severity\":2,\"credibility\":\"named\",\"firm_response\":\"investigate\",\"comment\":\"Misuse of company resources to suppress news about a then-boyfriend (an outside CEO); the relationship was not with an employee, so REL is only a weak secondary fit.\"}",
+  "structured_output": {
+   "conduct_type": "POLICY",
+   "conduct_type_2": "REL",
+   "conduct_unspecified": 0,
+   "severity": 2,
+   "credibility": "named",
+   "firm_response": "investigate",
+   "comment": "Misuse of company resources to suppress news about a then-boyfriend (an outside CEO); the relationship was not with an employee, so REL is only a weak secondary fit."
+  },
+  "ttft_ms": 2155,
+  "type": "result",
+  "duration_ms": 2171,
+  "uuid": "4b4c8337-e2a8-4710-b689-29fafde45450",
+  "ttft_stream_ms": 962,
+  "time_to_request_ms": 303,
+  "first_content_frame_ms": 962,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

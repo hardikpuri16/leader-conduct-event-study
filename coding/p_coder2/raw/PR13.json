@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR13",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "7d9ddf2462f542865dcd28fcc9662ace57c325b205bb875ac84df998a8ea6a3c",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline reports the leader disclosed a cancer diagnosis; the truncated \"plans t...\" doesn't show a departure, so he is coded as staying."
+ },
+ "called_utc": "2026-12-18T16:14:19+00:00"
+}

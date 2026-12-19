@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-10-004865",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "fd05a6cff1f3aec39e7f056139cfe8b1bf9f34dc4b37de21ad3d95af4843a760",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headline and SEC filing report the CEO and co-founder died at 67."
+ },
+ "called_utc": "2026-12-18T16:12:06+00:00"
+}

@@ -1,0 +1,134 @@
+{
+ "packet_id": "P050",
+ "task": "code_1",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "bef3d6b21a9cdd0d473c782e3d071bad840cbd62e7a8b5730282397825713a52",
+ "seconds": 3.7,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "REL",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 2,
+  "credibility": "named",
+  "firm_response": "investigate",
+  "comment": "Probe found consensual relationship with an employee violating non-fraternization policy; CEO resigned, interim CEO appointed."
+ },
+ "cost_usd_reported": 0.0059669,
+ "called_utc": "2026-11-23T10:02:30+00:00",
+ "cli_output": {
+  "duration_api_ms": 1905,
+  "stop_reason": "tool_use",
+  "session_id": "851dac2f-fd4f-4fb8-827b-10caa9a23df1",
+  "total_cost_usd": 0.0059669,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 843,
+   "cache_read_input_tokens": 1509,
+   "output_tokens": 244,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 843,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 244,
+     "cache_read_input_tokens": 1509,
+     "cache_creation_input_tokens": 843,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 843
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 244,
+    "cacheReadInputTokens": 1509,
+    "cacheCreationInputTokens": 843,
+    "webSearchRequests": 0,
+    "costUSD": 0.0059669,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 843,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"REL\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":2,\"credibility\":\"named\",\"firm_response\":\"investigate\",\"comment\":\"Probe found consensual relationship with an employee violating non-fraternization policy; CEO resigned, interim CEO appointed.\"}",
+  "structured_output": {
+   "conduct_type": "REL",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 2,
+   "credibility": "named",
+   "firm_response": "investigate",
+   "comment": "Probe found consensual relationship with an employee violating non-fraternization policy; CEO resigned, interim CEO appointed."
+  },
+  "ttft_ms": 2582,
+  "type": "result",
+  "duration_ms": 2607,
+  "uuid": "ae53dc89-5c1b-4fdd-9643-c647dbe4e5f9",
+  "ttft_stream_ms": 1444,
+  "time_to_request_ms": 702,
+  "first_content_frame_ms": 1444,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

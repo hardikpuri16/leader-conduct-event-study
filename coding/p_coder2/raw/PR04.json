@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR04",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "ebf354fe8e3350c0649281a5df9113e8cb6b339612afcbfe71641818bd27db9e",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headlines report a named cancer diagnosis (throat cancer) for the CEO, with no sign he is leaving the role."
+ },
+ "called_utc": "2026-12-18T16:13:16+00:00"
+}

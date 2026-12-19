@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000950124-05-001303",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3b5b3cd0f965a910cba09161b8d01c4e9ef22d306d759c29cbc2251b78fa696f",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The SEC filing says Fisher, a Comerica director, passed away."
+ },
+ "called_utc": "2026-12-18T16:16:38+00:00"
+}

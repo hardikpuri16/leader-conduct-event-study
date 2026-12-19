@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH02",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "c7777335661c7972fef06093479242f8971535b4f58b79eb3f76d0f0393c1d5f",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline says the CEO, a cancer survivor, is getting medical treatment, which points to a serious illness (cancer). The report doesn't say he leaves the role."
+ },
+ "called_utc": "2026-12-18T16:15:26+00:00"
+}

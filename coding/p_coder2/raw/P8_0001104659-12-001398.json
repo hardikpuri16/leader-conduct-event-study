@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001104659-12-001398",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "cb4d0fac6847597ad2323c9c38092ff5a1974309d30f170174220914521c3427",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "The Chairman, Walter Helmerich III, died on January 10, 2012, as the filing and headlines report."
+ },
+ "called_utc": "2026-12-18T16:13:50+00:00"
+}

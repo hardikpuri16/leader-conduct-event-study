@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR15",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "3f1dd554f051c67c0e4af965de63e64a181f63a213c987d7f5505a54006b045b",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "A back injury from a yachting accident is a medical event with no diagnosis of a serious illness, and he stays in his role. It is not clearly hospitalisation or leave, but MEDLEAVE is the closest category."
+ },
+ "called_utc": "2026-12-18T16:13:08+00:00"
+}

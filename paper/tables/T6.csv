@@ -1,0 +1,25 @@
+Leader outcome,N,Firms,"CAR[−1, +1]","Mean CAR[+2, +20]","Median CAR[+2, +20]",Reversing,p clustered t,p bootstrap
+Panel A: Primary,,,,,,,,
+Departed,16,16,−1.75,−0.87,+0.23,0.38,0.621,
+Open,1,1,−2.15,−18.10,−18.10,0.00,,
+Outside H4,2,2,−0.30,+4.05,+4.05,0.50,0.157,
+Stayed,27,15,−0.98,−4.45,−2.53,0.52,0.286,
+Stayed minus departed,43,29,,−3.58,,,0.418,0.588
+"Panel B: Primary, without same-day exits",,,,,,,,
+Departed,2,2,−4.42,−4.05,−4.05,0.50,0.772,
+Open,1,1,−2.15,−18.10,−18.10,0.00,,
+Outside H4,2,2,−0.30,+4.05,+4.05,0.50,0.157,
+Stayed,27,15,−0.98,−4.45,−2.53,0.52,0.286,
+Stayed minus departed,29,17,,−0.40,,,0.965,0.974
+Panel C: All first reports,,,,,,,,
+Departed,44,42,−1.07,−0.13,−0.56,0.43,0.931,
+Open,4,3,−4.63,−6.85,−8.56,0.00,0.528,
+Outside H4,7,5,−0.81,−2.38,−2.53,0.43,0.567,
+Stayed,47,26,−0.34,−2.09,−2.34,0.47,0.426,
+Stayed minus departed,91,58,,−1.96,,,0.502,0.622
+"Panel D: All first reports, without same-day exits",,,,,,,,
+Departed,9,8,−2.88,+2.90,+3.73,0.56,0.486,
+Open,4,3,−4.63,−6.85,−8.56,0.00,0.528,
+Outside H4,7,5,−0.81,−2.38,−2.53,0.43,0.567,
+Stayed,47,26,−0.34,−2.09,−2.34,0.47,0.426,
+Stayed minus departed,56,30,,−4.99,,,0.273,0.322

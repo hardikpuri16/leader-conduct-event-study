@@ -1,0 +1,134 @@
+{
+ "packet_id": "P111",
+ "task": "code_2",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "e7664b6edbef9691b4c4601134e86d68dca4d3f4d884d45aa957467af11fd0e5",
+ "seconds": 3.0,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "VIRAL",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 1,
+  "credibility": "documented",
+  "firm_response": "none",
+  "comment": "Leader's own public suggestion drew backlash; no firm response or rule breach shown."
+ },
+ "cost_usd_reported": 0.0038747,
+ "called_utc": "2026-11-23T10:15:11+00:00",
+ "cli_output": {
+  "duration_api_ms": 1678,
+  "stop_reason": "tool_use",
+  "session_id": "1218762a-aa17-4246-af31-0d3cfadae573",
+  "total_cost_usd": 0.0038747,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 340,
+   "cache_read_input_tokens": 1807,
+   "output_tokens": 233,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 340,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 233,
+     "cache_read_input_tokens": 1807,
+     "cache_creation_input_tokens": 340,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 340
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 233,
+    "cacheReadInputTokens": 1807,
+    "cacheCreationInputTokens": 340,
+    "webSearchRequests": 0,
+    "costUSD": 0.0038747,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 340,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"VIRAL\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":1,\"credibility\":\"documented\",\"firm_response\":\"none\",\"comment\":\"Leader's own public suggestion drew backlash; no firm response or rule breach shown.\"}",
+  "structured_output": {
+   "conduct_type": "VIRAL",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 1,
+   "credibility": "documented",
+   "firm_response": "none",
+   "comment": "Leader's own public suggestion drew backlash; no firm response or rule breach shown."
+  },
+  "ttft_ms": 1967,
+  "type": "result",
+  "duration_ms": 1992,
+  "uuid": "6e19c70a-c876-43ae-a16d-9fb5330d5cbb",
+  "ttft_stream_ms": 939,
+  "time_to_request_ms": 314,
+  "first_content_frame_ms": 939,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001437749-24-024134",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "cce01681df4e162d20089dfc545f24b83de1364e74395350d0a87b06fa9ff2fc",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Reports and filing state that Patrick Ottensmeyer, a former CEO, passed away on July 28, 2024."
+ },
+ "called_utc": "2026-12-18T16:17:22+00:00"
+}

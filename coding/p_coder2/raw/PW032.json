@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW032",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "707e4e12c9d67f609e0bf1f6b1e918b5cd5250b32c828f50a39ddbd8f82dd013",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Costco co-founder Jeffrey Brotman died at 74."
+ },
+ "called_utc": "2026-12-18T16:18:25+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-09-131375",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "a432f83bc60984453f9730b07fdc66fad3522cc0852a865747f83f6ff5e7f504",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Temporary medical leave following back surgery with no diagnosis disclosed; he remains Chairman."
+ },
+ "called_utc": "2026-12-18T16:13:41+00:00"
+}

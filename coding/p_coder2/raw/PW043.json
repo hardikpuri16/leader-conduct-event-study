@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW043",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "6c6c166ed1039208687179a0deb2a02a3136c9a7d374507ea4e820468a3dfbb1",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report the co-founder Henry Bloch died at 96."
+ },
+ "called_utc": "2026-12-18T16:15:54+00:00"
+}

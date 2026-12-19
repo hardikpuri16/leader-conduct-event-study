@@ -1,0 +1,134 @@
+{
+ "packet_id": "P018",
+ "task": "code_1",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "04c89e3d31f570a3908778029f2e55a2cd81b11a5293b132a756a552ad0a1eca",
+ "seconds": 3.4,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "HARASS",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 3,
+  "credibility": "named",
+  "firm_response": "investigate",
+  "comment": "Sexual misconduct/harassment allegations; \"amid legal battle\" suggests a lawsuit but the nature is unclear. Board investigation announced."
+ },
+ "cost_usd_reported": 0.0060289,
+ "called_utc": "2026-11-23T09:55:31+00:00",
+ "cli_output": {
+  "duration_api_ms": 1981,
+  "stop_reason": "tool_use",
+  "session_id": "0d8c20a2-052a-4841-9137-544fd66561c5",
+  "total_cost_usd": 0.0060289,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 831,
+   "cache_read_input_tokens": 1509,
+   "output_tokens": 255,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 831,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 255,
+     "cache_read_input_tokens": 1509,
+     "cache_creation_input_tokens": 831,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 831
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 255,
+    "cacheReadInputTokens": 1509,
+    "cacheCreationInputTokens": 831,
+    "webSearchRequests": 0,
+    "costUSD": 0.0060289,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 831,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"HARASS\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":3,\"credibility\":\"named\",\"firm_response\":\"investigate\",\"comment\":\"Sexual misconduct/harassment allegations; \\\"amid legal battle\\\" suggests a lawsuit but the nature is unclear. Board investigation announced.\"}",
+  "structured_output": {
+   "conduct_type": "HARASS",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 3,
+   "credibility": "named",
+   "firm_response": "investigate",
+   "comment": "Sexual misconduct/harassment allegations; \"amid legal battle\" suggests a lawsuit but the nature is unclear. Board investigation announced."
+  },
+  "ttft_ms": 2229,
+  "type": "result",
+  "duration_ms": 2246,
+  "uuid": "98f76042-d219-48c3-bd46-431b7fff6067",
+  "ttft_stream_ms": 1055,
+  "time_to_request_ms": 264,
+  "first_content_frame_ms": 1055,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

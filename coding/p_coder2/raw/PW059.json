@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW059",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "f2129a51d3f1e7b356701709924df7d8ae25878f3ca451f175421dde9497a36d",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Adobe co-founder John Warnock died at 82."
+ },
+ "called_utc": "2026-12-18T16:17:35+00:00"
+}

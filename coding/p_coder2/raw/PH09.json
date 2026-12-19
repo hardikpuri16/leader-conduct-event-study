@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH09",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1ba8ec14c5a10d28d9cc1417314fe560ddb59abb1ffcc4ddbd6d542ae4157699",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report the death of Allstate's legal chief Rhonda Ferguson, with no sign of misconduct."
+ },
+ "called_utc": "2026-12-18T16:19:01+00:00"
+}

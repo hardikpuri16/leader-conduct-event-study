@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001104659-11-007968",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "8ac59bbac851db89ce97d3647dee6fb75469b3de31ef2b9f6063e48a18cb4553",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Executive vice president Don Becker died unexpectedly of an aneurysm, per the company's press release."
+ },
+ "called_utc": "2026-12-18T16:17:06+00:00"
+}

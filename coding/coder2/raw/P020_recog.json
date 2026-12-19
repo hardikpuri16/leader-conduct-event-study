@@ -1,0 +1,130 @@
+{
+ "packet_id": "P020",
+ "task": "recog",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "b7f7c63a46e21881ee704645ecb866e2bd83f129690e0f4efc7eddbfc08fb297",
+ "seconds": 7.1,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "company_guess": "United Airlines",
+  "ticker_guess": "UAL",
+  "leader_guess": "Scott Kirby",
+  "year_guess": 2025,
+  "confidence": 20
+ },
+ "cost_usd_reported": 0.010379099999999999,
+ "called_utc": "2026-11-23T09:56:08+00:00",
+ "cli_output": {
+  "duration_api_ms": 5855,
+  "stop_reason": "tool_use",
+  "session_id": "aff1239f-f455-4565-b26f-ce03b3917f38",
+  "total_cost_usd": 0.010379099999999999,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 826,
+   "cache_read_input_tokens": 811,
+   "output_tokens": 699,
+   "output_tokens_details": {
+    "thinking_tokens": 533
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 826,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 699,
+     "cache_read_input_tokens": 811,
+     "cache_creation_input_tokens": 826,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 826
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 699,
+    "cacheReadInputTokens": 811,
+    "cacheCreationInputTokens": 826,
+    "webSearchRequests": 0,
+    "costUSD": 0.010379099999999999,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 533,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 826,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"company_guess\":\"United Airlines\",\"ticker_guess\":\"UAL\",\"leader_guess\":\"Scott Kirby\",\"year_guess\":2025,\"confidence\":20}",
+  "structured_output": {
+   "company_guess": "United Airlines",
+   "ticker_guess": "UAL",
+   "leader_guess": "Scott Kirby",
+   "year_guess": 2025,
+   "confidence": 20
+  },
+  "ttft_ms": 5757,
+  "type": "result",
+  "duration_ms": 6422,
+  "uuid": "3d8950aa-af96-46d3-97c2-824586bb2277",
+  "ttft_stream_ms": 1460,
+  "time_to_request_ms": 568,
+  "first_content_frame_ms": 1460,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

@@ -1,0 +1,4 @@
+event_id,reason,rule
+C04801,"rule 6: 221 valid estimation returns, 20 missing in [-1, +20]",8.6
+C00669,"rule 6: 221 valid estimation returns, 19 missing in [-1, +20]",8.6
+C10644,"rule 6: 221 valid estimation returns, 20 missing in [-1, +20]",8.6

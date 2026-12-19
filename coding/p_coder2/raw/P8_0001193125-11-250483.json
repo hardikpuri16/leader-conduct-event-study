@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-11-250483",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "e33d918c616dad2eb3e724cab71e6a709a9953a7d2a70efaa3b6f0fe653971c8",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO takes a medical leave of absence for continuing issues from prior medical conditions, with no diagnosis named and no departure."
+ },
+ "called_utc": "2026-12-18T16:13:44+00:00"
+}

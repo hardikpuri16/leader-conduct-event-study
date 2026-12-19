@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-12-094382",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "0cb48246cd951541c5ec648cf346e59408044213d23f58fc5c77993a3e97d86a",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO takes medical leave while treated for newly diagnosed pancreatic cancer, a named serious diagnosis; he stays chairman and the leave is temporary."
+ },
+ "called_utc": "2026-12-18T16:12:02+00:00"
+}

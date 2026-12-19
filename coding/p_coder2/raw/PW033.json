@@ -1,0 +1,17 @@
+{
+ "packet_id": "PW033",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "75e887816ad143210066284943f11219b74eb3fa1bf11e64a0291d92736a2842",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "DEATH",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Headlines report that Dollar Tree co-founder Macon Brock died at 75."
+ },
+ "called_utc": "2026-12-18T16:15:16+00:00"
+}

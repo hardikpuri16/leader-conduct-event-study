@@ -1,0 +1,17 @@
+{
+ "packet_id": "PR06",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "1efe4fe90786a4e51c828acb4842bbc81ea7e61e9543f16a97ab91cf2ea0a292",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "Headline discloses a named cancer diagnosis (early-stage prostate cancer), with no sign the leader is leaving the role."
+ },
+ "called_utc": "2026-12-18T16:12:30+00:00"
+}

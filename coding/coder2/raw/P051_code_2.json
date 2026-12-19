@@ -1,0 +1,134 @@
+{
+ "packet_id": "P051",
+ "task": "code_2",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "8b2b931acf1c2c0a0d5e97c22a76e0c9aad4bbbe9410b052d3c45cce09b241c3",
+ "seconds": 3.6,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "conduct_type": "POLICY",
+  "conduct_type_2": null,
+  "conduct_unspecified": 0,
+  "severity": 3,
+  "credibility": "anonymous",
+  "firm_response": "none",
+  "comment": "Headline mentions a land lawsuit and environment only; the conduct is not clearly personal and fits no category well. Coded as POLICY with a civil lawsuit (severity 3). The source is not stated, so credibility is a default."
+ },
+ "cost_usd_reported": 0.004343,
+ "called_utc": "2026-11-23T10:02:48+00:00",
+ "cli_output": {
+  "duration_api_ms": 2231,
+  "stop_reason": "tool_use",
+  "session_id": "b00aec66-736e-4140-a55d-8cbe09f37047",
+  "total_cost_usd": 0.004343,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 340,
+   "cache_read_input_tokens": 1790,
+   "output_tokens": 280,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 340,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 280,
+     "cache_read_input_tokens": 1790,
+     "cache_creation_input_tokens": 340,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 340
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 280,
+    "cacheReadInputTokens": 1790,
+    "cacheCreationInputTokens": 340,
+    "webSearchRequests": 0,
+    "costUSD": 0.004343,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 340,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"conduct_type\":\"POLICY\",\"conduct_type_2\":null,\"conduct_unspecified\":0,\"severity\":3,\"credibility\":\"anonymous\",\"firm_response\":\"none\",\"comment\":\"Headline mentions a land lawsuit and environment only; the conduct is not clearly personal and fits no category well. Coded as POLICY with a civil lawsuit (severity 3). The source is not stated, so credibility is a default.\"}",
+  "structured_output": {
+   "conduct_type": "POLICY",
+   "conduct_type_2": null,
+   "conduct_unspecified": 0,
+   "severity": 3,
+   "credibility": "anonymous",
+   "firm_response": "none",
+   "comment": "Headline mentions a land lawsuit and environment only; the conduct is not clearly personal and fits no category well. Coded as POLICY with a civil lawsuit (severity 3). The source is not stated, so credibility is a default."
+  },
+  "ttft_ms": 2553,
+  "type": "result",
+  "duration_ms": 2569,
+  "uuid": "f76b8a1e-9bd5-4c4e-b72e-9409c41a63d1",
+  "ttft_stream_ms": 1062,
+  "time_to_request_ms": 339,
+  "first_content_frame_ms": 1063,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

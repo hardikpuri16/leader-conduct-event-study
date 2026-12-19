@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0001193125-14-003558",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "415b43deca6dee78238dbc5a08051549e91d3cdfae752b6ed8e723e001499c08",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "Vice Chairman resigned for health reasons due to a serious medical condition requiring treatment, which counts as ILLNESS."
+ },
+ "called_utc": "2026-12-18T16:16:47+00:00"
+}

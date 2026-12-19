@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000950134-06-004390",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "eb7291ae31c9d761c8ee825407b312ed884f118b923a177f20da5ff9212c14c1",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The CEO and chairman was hospitalized after a heart attack, which is a named serious diagnosis. The packet doesn't say he leaves the role."
+ },
+ "called_utc": "2026-12-18T16:13:23+00:00"
+}

@@ -1,0 +1,31 @@
+\begin{table}[tbp]
+\centering\linespread{1}\selectfont
+{\normalsize Table 5: Attention (H3) and Leader Centrality (H6)}\par\medskip
+\footnotesize
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Term & N & Coefficient (pp) & p bootstrap & Added R\textsuperscript{2} \\
+\midrule
+\multicolumn{5}{l}{\textit{Panel A1: H3, all three measures (log)}} \\
+\hspace{1em}Abnormal news volume & 37 & +0.31 & 0.137 & 0.028 \\
+\hspace{1em}Firm pageviews & 37 & +0.25 & 0.375 & 0.028 \\
+\hspace{1em}Leader pageviews & 37 & \textminus{}0.09 & 0.579 & 0.028 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Panel A2: H3, without leader pageviews (log)}} \\
+\hspace{1em}Abnormal news volume & 45 & +0.26 & 0.228 & 0.011 \\
+\hspace{1em}Firm pageviews & 45 & +0.01 & 0.956 & 0.011 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Panel A3: H3, all three measures (raw)}} \\
+\hspace{1em}Abnormal news volume & 37 & +0.41 & 0.063 & 0.025 \\
+\hspace{1em}Firm pageviews & 37 & +0.02 & 0.824 & 0.025 \\
+\hspace{1em}Leader pageviews & 37 & \textminus{}0.00 & 0.697 & 0.025 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Panel B: H6, interactions (exploratory)}} \\
+\hspace{1em}Severity $\times$ founder CEO & 47 & \textminus{}0.77 & 0.543 &  \\
+\hspace{1em}Severity $\times$ media share & 47 & +0.02 & 0.977 &  \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize Panel A regresses the absolute market-model CAR[\textminus{}1, +1] on the H2 terms plus abnormal attention, from 2015. Abnormal attention is the mean over days \textminus{}1 to +1 less the mean over trading days \textminus{}250 to \textminus{}30, divided by the standard deviation over those days, for news articles naming the firm and for Wikipedia pageviews of the firm's and the leader's articles; the log versions compute the same z-score on log(1 + daily count). Added R\textsuperscript{2} is the gain over the same model without the attention terms. Panel B adds the two interactions to the primary H2 model of Table 4, column (1). Wild-cluster restricted bootstrap p-values, clustered by firm. p-values are two-sided. \end{minipage}
+\end{table}

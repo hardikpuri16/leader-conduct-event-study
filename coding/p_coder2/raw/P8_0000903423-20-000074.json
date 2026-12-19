@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000903423-20-000074",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "f6156773a06e7087965c35078c131f4cdddbbf77a0305a56f4abdcbb87d3d1a7",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "ILLNESS",
+  "leaves_role_day0": 1,
+  "conduct_related": 0,
+  "comment": "General counsel retires after a Parkinson's diagnosis, a named serious illness, and leaves the role in the same announcement."
+ },
+ "called_utc": "2026-12-18T16:17:13+00:00"
+}

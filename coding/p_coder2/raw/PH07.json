@@ -1,0 +1,17 @@
+{
+ "packet_id": "PH07",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "62f36dd0f9b39c896d4d30755d58f425203f5edc8911cb8f29783157ca59f563",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "The CFO is reported out on leave with no diagnosis given, so this is a temporary medical-type leave and not a departure."
+ },
+ "called_utc": "2026-12-18T16:18:54+00:00"
+}

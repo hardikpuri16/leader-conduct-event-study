@@ -1,0 +1,130 @@
+{
+ "packet_id": "P127",
+ "task": "recog",
+ "prompt_version": "v1",
+ "model_requested": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "packet_sha256": "8e8c4987ec12c78d734063dc00ef46602a4a3099c790124b63c4c36ebad2d25d",
+ "seconds": 8.8,
+ "attempts": 1,
+ "valid": true,
+ "answer": {
+  "company_guess": null,
+  "ticker_guess": null,
+  "leader_guess": null,
+  "year_guess": null,
+  "confidence": 0
+ },
+ "cost_usd_reported": 0.012813100000000003,
+ "called_utc": "2026-11-23T10:19:30+00:00",
+ "cli_output": {
+  "duration_api_ms": 7832,
+  "stop_reason": "tool_use",
+  "session_id": "c54ac957-f0b1-4dea-b0e1-2561dc850566",
+  "total_cost_usd": 0.012813100000000003,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 677,
+   "cache_read_input_tokens": 811,
+   "output_tokens": 1002,
+   "output_tokens_details": {
+    "thinking_tokens": 783
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 677,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1002,
+     "cache_read_input_tokens": 811,
+     "cache_creation_input_tokens": 677,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 677
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1002,
+    "cacheReadInputTokens": 811,
+    "cacheCreationInputTokens": 677,
+    "webSearchRequests": 0,
+    "costUSD": 0.012813100000000003,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 783,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 677,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"company_guess\":null,\"ticker_guess\":null,\"leader_guess\":null,\"year_guess\":null,\"confidence\":0}",
+  "structured_output": {
+   "company_guess": null,
+   "ticker_guess": null,
+   "leader_guess": null,
+   "year_guess": null,
+   "confidence": 0
+  },
+  "ttft_ms": 6864,
+  "type": "result",
+  "duration_ms": 8151,
+  "uuid": "1bf14396-af1b-44d3-a5a7-5cdc14cb46be",
+  "ttft_stream_ms": 1110,
+  "time_to_request_ms": 320,
+  "first_content_frame_ms": 1110,
+  "queued_turn_count": 0,
+  "result_index": 0
+ }
+}

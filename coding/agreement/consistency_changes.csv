@@ -1,0 +1,3 @@
+packet_id,field,before,after,reason
+P043,severity,1,2,A6: conduct_unspecified = 1 means severity 2
+P088,severity,1,2,A6: conduct_unspecified = 1 means severity 2

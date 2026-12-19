@@ -1,0 +1,17 @@
+{
+ "packet_id": "P8_0000016918-09-000061",
+ "model_requested": "claude-sonnet-5-5",
+ "packet_sha256": "e11a739ddc8b5605e5bbef277e1735c72adc2e4906e1f5056d04f105a9ba7fbf",
+ "valid": true,
+ "attempts": 1,
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "answer": {
+  "shock_type": "MEDLEAVE",
+  "leaves_role_day0": 0,
+  "conduct_related": 0,
+  "comment": "CEO of the Constellation Wines North America unit began a leave of absence for personal medical reasons, with no diagnosis disclosed and no sign of leaving the role."
+ },
+ "called_utc": "2026-12-18T16:16:13+00:00"
+}
